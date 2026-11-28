@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T15:36:08Z",
+  "updatedAt": "2026-11-28T23:42:16Z",
   "failed": [],
   "categories": [
     {
@@ -129,17 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "monst-f8b715d8a4",
-      "game": "monst",
-      "title": "タイムシフトの方法はトラベルベル、オーブ、CM視聴のいずれも対象！",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-11-23T19:00:00Z",
-      "end": "2026-11-28T18:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261112_3.html"
-    },
     {
       "id": "umamusume-9f657a9bf7",
       "game": "umamusume",
