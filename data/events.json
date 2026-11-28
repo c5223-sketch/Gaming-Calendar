@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-27T16:41:48Z",
+  "updatedAt": "2026-11-28T15:33:06Z",
   "failed": [],
   "categories": [
     {
@@ -114,83 +114,6 @@
     }
   ],
   "events": [
-    {
-      "id": "nyanko-15c0f706ab",
-      "game": "nyanko",
-      "title": "その他の14周年記念イベントも引き続き開催中！",
-      "cat": "campaign",
-      "reward": true,
-      "start": "2026-11-12T02:00:00Z",
-      "end": "2026-11-28T01:59:00Z",
-      "image": "https://battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261126_chosenbatsu/"
-    },
-    {
-      "id": "nyanko-6cd613a9d9",
-      "game": "nyanko",
-      "title": "開催期間は2026年11月12日（木）11:00 ～ 2027年3月16日（火）10:59予定！",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-11-12T02:00:00Z",
-      "end": "2026-11-28T01:59:00Z",
-      "image": "https://battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261112_14th/"
-    },
-    {
-      "id": "umamusume-a5ee7d1061",
-      "game": "umamusume",
-      "title": "レースイベント「リーグ オブ ヒーローズ」チーム編成期間開始！｜メインステージ開催期間",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-22T03:00:00Z",
-      "end": "2026-11-28T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3544/Thumbnail/banner_EV_20261119_041.png?c=20261111110927",
-      "url": "https://umamusume.jp/news/detail?id=3544"
-    },
-    {
-      "id": "umamusume-c6badcd16d",
-      "game": "umamusume",
-      "title": "レースイベント「リーグ オブ ヒーローズ」開催！｜メインステージ開催期間",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-22T03:00:00Z",
-      "end": "2026-11-28T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3545/Thumbnail/banner_EV_20261122_041.png?c=20261111111251",
-      "url": "https://umamusume.jp/news/detail?id=3545"
-    },
-    {
-      "id": "umamusume-aaf372ba6d",
-      "game": "umamusume",
-      "title": "メインステージ ランキング集計期間",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-28T03:00:00Z",
-      "end": "2026-11-28T04:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3545/Thumbnail/banner_EV_20261122_041.png?c=20261111111251",
-      "url": "https://umamusume.jp/news/detail?id=3545"
-    },
-    {
-      "id": "granblue-a105eebd50",
-      "game": "granblue",
-      "title": "「闇属性キャラ強化セット」販売のお知らせ",
-      "cat": "shop",
-      "reward": false,
-      "start": "2026-11-16T03:00:00Z",
-      "end": "2026-11-28T14:59:00Z",
-      "image": "",
-      "url": "https://granbluefantasy.com/ja/news/9793/"
-    },
-    {
-      "id": "monst-9f6dc567e1",
-      "game": "monst",
-      "title": "消費ポイントを気にせず「追憶の書庫」をプレイするチャンス！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-23T15:00:00Z",
-      "end": "2026-11-28T14:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261112_3.html"
-    },
     {
       "id": "monst-f8b715d8a4",
       "game": "monst",
@@ -1652,6 +1575,17 @@
       "start": "2026-11-02T04:00:00Z",
       "end": "2026-12-13T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/26/d2fcdb18adebe74d023b8f2bc78ca7a9_5405639628541242444_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-21992",
+      "game": "genshin",
+      "title": "「輝く星々の漫遊・随想」に参加して多彩なサプライズボックスの通貨「煌めく結晶」を獲得しよう",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-11-28T04:00:00Z",
+      "end": "2026-12-13T19:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/26/f9e92faa0b644fa01b14fdb95908bb60_7486577082117344560_transformed.jpg",
       "url": ""
     },
     {
