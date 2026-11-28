@@ -116,8 +116,10 @@ $junkLabelRx = New-Object regex '^[\u2192\u203B\u25CE\u30FB]|\u3002$|\u66F4\u65B
 $genericLabelRx = New-Object regex '^[\u3010\[\u300C]?.{0,8}(\u671F\u9593|\u65E5\u6642|\u6982\u8981)[\u3011\]\u300D]?(\(.{1,8}\))?[\u2460-\u2469]?$'
 $headingMark = [char]1
 $trimChars = @([char]0x25BC, [char]0x25A0, [char]0x25C6, [char]0xFF1C, [char]0xFF1E, [char]0x226A, [char]0x226B, [char]0xFF1A, [char]0x25CF, [char]0x30FB, ':', ' ')
+# Labels that say nothing about the event: "How to play", "How to apply", "Also,", "Details", "Rewards", "Notes".
+$vagueLabelRx = New-Object regex '^(\u904A\u3073\u65B9|\u7533\u8FBC\u65B9\u6CD5|\u3055\u3089\u306B|\u8A73\u7D30|\u5831\u916C|\u6CE8\u610F\u4E8B\u9805)[\u3001\u3002!\uFF01]?$'
 function Test-BadLabel($label) {
-  return ($label.Length -lt 3 -or $label.Length -gt 70 -or $junkLabelRx.IsMatch($label) -or $genericLabelRx.IsMatch($label))
+  return ($label.Length -lt 3 -or $label.Length -gt 70 -or $junkLabelRx.IsMatch($label) -or $genericLabelRx.IsMatch($label) -or $vagueLabelRx.IsMatch($label))
 }
 
 function Get-PageLines($html) {
@@ -187,7 +189,10 @@ function Get-PagePeriods($lines, $pageTitle, $baseDate, $tzHours) {
       }
     }
     # A short section label alone ("Login bonus") is hard to place, so lead with the article title.
-    $title = if ($label -ne $pageTitle -and $label.Length -le 14 -and $pageTitle) { "$pageTitle" + [char]0xFF5C + "$label$mark" } else { $label + $mark }
+    # If the article title already contains the label, the title alone says it.
+    $title = if ($label -ne $pageTitle -and $label.Length -le 14 -and $pageTitle) {
+      if ($pageTitle.Contains($label)) { "$pageTitle$mark" } else { "$pageTitle" + [char]0xFF5C + "$label$mark" }
+    } else { $label + $mark }
 
     $key ="$title|$($start.Ticks)|$($end.Ticks)"
     if ($seen.ContainsKey($key)) { continue }

@@ -5,20 +5,26 @@
   },
   "categories": [
     { "id": "endgame", "name": "高難度・定期", "defaultOn": true },
-    { "id": "event", "name": "イベント", "defaultOn": true },
+    { "id": "ranked", "name": "ランキング・対人", "defaultOn": true },
+    { "id": "event", "name": "期間限定イベント", "defaultOn": true },
+    { "id": "collab", "name": "コラボ", "defaultOn": true },
+    { "id": "rerun", "name": "復刻", "defaultOn": true },
     { "id": "campaign", "name": "配布・キャンペーン", "defaultOn": true },
     { "id": "gacha", "name": "ガチャ", "defaultOn": true },
     { "id": "shop", "name": "販売・パス", "defaultOn": false },
-    { "id": "other", "name": "その他", "defaultOn": false }
+    { "id": "other", "name": "ブースト・その他", "defaultOn": false }
   ],
   "defaults": {
     "maxDays": 70,
     "exclude": "アップデート|メンテナンス|最新情報|不具合|修正|調整|アンケート|フィッシング|ご注意|注意事項|規約|ルール|HoYoLAB|公平|補填|予告|既知の問題|問題について|正式リリース|事前ダウンロード|コミュニティ|創作|コンテスト|公式放送|返金|セキュリティ|プライバシー|お問い合わせ|カスタマー|ログインボーナス機能|Discord|特設ページ|発売|^EP：|対応に関する|ご案内|ご招待|新規ストーリー|新ステージ|獣神化|コミックス|グッズ|^遊び方$|運極状態|放送局|データ更新",
     "rules": [
-      { "cat": "gacha", "pattern": "祈願|跳躍|変調|確率UP|ピックアップ|ガチャ|チャンネル|集録|獣神祭|ゴッドフェス|召喚|スカウト|募集|レジェンドフェス|グランデフェス" },
-      { "cat": "shop", "pattern": "パック|紀行|勲功|ファンド|セット販売|ショップ|ストア|パス|おしゃれアイテム|交換所|入荷|強化セット|販売" },
+      { "cat": "gacha", "pattern": "祈願|跳躍|変調|確率UP|ピックアップ|ガチャ|チャンネル|集録|獣神祭|ゴッドフェス|スカウト|募集|レジェンドフェス|グランデフェス" },
+      { "cat": "shop", "pattern": "パック|紀行|勲功|ファンド|セット販売|ショップ|ストア|パス|おしゃれアイテム|入荷|強化セット|販売" },
       { "cat": "campaign", "pattern": "ログイン|キャンペーン|プレゼント|配布|スタンプ|Webイベント|ミッション|贈り物|記念" },
-      { "cat": "other", "pattern": "ボーナス|消費スタミナ|経験値|倍" }
+      { "cat": "other", "pattern": "ボーナス|消費スタミナ|経験値|倍|出現確率|消費が0|ノーコンテニュー報酬|ドロップ|交換|ラインナップ" },
+      { "cat": "ranked", "pattern": "ランキング|マッチング|出走登録|集計期間|対戦|トーナメント|ランクマッチ|バトルリーグ|リーグ ?オブ ?ヒーローズ|チャンピオンズ ?ミーティング" },
+      { "cat": "rerun", "pattern": "復刻" },
+      { "cat": "collab", "pattern": "コラボ" }
     ],
     "fallbackCategory": "event"
   },
@@ -90,8 +96,9 @@
       "color": "#5fd3a6",
       "currency": "魔法石",
       "rules": [
-        { "cat": "endgame", "pattern": "チャレンジ|称号|ランキング|カップ|ラッシュ" },
-        { "cat": "event", "pattern": "クエスト|降臨|コラボ" }
+        { "cat": "endgame", "pattern": "チャレンジ|称号|ラッシュ" },
+        { "cat": "ranked", "pattern": "ランキング|カップ|対戦" },
+        { "cat": "event", "pattern": "クエスト|降臨" }
       ],
       "source": {
         "type": "pad",
@@ -121,7 +128,7 @@
       "color": "#ff8fc7",
       "currency": "ジュエル",
       "rules": [
-        { "cat": "endgame", "pattern": "チャンピオンズミーティング|リーグオブヒーローズ|マスターズチャレンジ|レーシングカーニバル" }
+        { "cat": "ranked", "pattern": "チャンピオンズ ?ミーティング|リーグ ?オブ ?ヒーローズ|マスターズ ?チャレンジ|レーシング ?カーニバル|エクストラステージ" }
       ],
       "source": {
         "type": "articles",
@@ -139,7 +146,8 @@
       "color": "#e8c15a",
       "currency": "聖晶石",
       "rules": [
-        { "cat": "endgame", "pattern": "高難易度|レイド|聖杯戦線" }
+        { "cat": "endgame", "pattern": "高難易度|レイド|聖杯戦線" },
+        { "cat": "gacha", "pattern": "召喚" }
       ],
       "source": {
         "type": "articles",
@@ -205,7 +213,7 @@
         "listUrls": ["https://pokemongo.com/ja/news"],
         "base": "https://pokemongo.com",
         "linkPattern": "href=\"(?<url>/ja/news/[\\w\\-]+)\"",
-        "titleTrim": "\\s*[–|｜-]\\s*Pok.*$",
+        "titleTrim": "\\s*[–—|｜-]\\s*Pok.*$",
         "loose": true, "maxPages": 15
       }
     },
@@ -214,6 +222,9 @@
       "name": "にゃんこ大戦争",
       "color": "#f4e04d",
       "currency": "ネコカン",
+      "rules": [
+        { "cat": "campaign", "pattern": "スロット" }
+      ],
       "source": {
         "type": "articles",
         "listUrls": ["https://battlecats.club/news/"],

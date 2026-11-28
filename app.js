@@ -13,11 +13,14 @@ const DEFAULTS = {
 // Used until events.json loads, and for manual events when it cannot be loaded.
 const FALLBACK_CATEGORIES = [
   { id: 'endgame', name: '高難度・定期', defaultOn: true },
-  { id: 'event', name: 'イベント', defaultOn: true },
+  { id: 'ranked', name: 'ランキング・対人', defaultOn: true },
+  { id: 'event', name: '期間限定イベント', defaultOn: true },
+  { id: 'collab', name: 'コラボ', defaultOn: true },
+  { id: 'rerun', name: '復刻', defaultOn: true },
   { id: 'campaign', name: '配布・キャンペーン', defaultOn: true },
   { id: 'gacha', name: 'ガチャ', defaultOn: true },
   { id: 'shop', name: '販売・パス', defaultOn: false },
-  { id: 'other', name: 'その他', defaultOn: false },
+  { id: 'other', name: 'ブースト・その他', defaultOn: false },
 ];
 
 let state = loadState();
@@ -54,7 +57,8 @@ const games = () => [...data.games, ...state.customGames];
 const gameOf = (id) => games().find((g) => g.id === id) || { id, name: id, color: '#8a90a2' };
 const allEvents = () => [...data.events, ...state.manual.map((m) => ({ ...m, manual: true }))];
 const catName = (id) => (data.categories.find((c) => c.id === id) || { name: id }).name;
-const currencyOf = (ev) => gameOf(ev.game).currency || '石';
+// currency is a regex in games.json ("A|B"); show it as "A・B".
+const currencyOf = (ev) => (gameOf(ev.game).currency || '石').split('|').join('・');
 
 // Make every category's on/off explicit in state so the service worker sees the same filter.
 function syncCategories() {
