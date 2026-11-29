@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-28T23:42:16Z",
+  "updatedAt": "2026-11-29T07:29:02Z",
   "failed": [],
   "categories": [
     {
@@ -129,50 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "umamusume-9f657a9bf7",
-      "game": "umamusume",
-      "title": "エクストラステージ 出走登録期間",
-      "cat": "ranked",
-      "reward": false,
-      "start": "2026-11-28T05:00:00Z",
-      "end": "2026-11-29T00:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3545/Thumbnail/banner_EV_20261122_041.png?c=20261111111251",
-      "url": "https://umamusume.jp/news/detail?id=3545"
-    },
-    {
-      "id": "monst-5695b84e91",
-      "game": "monst",
-      "title": "なお、開催期間中は、特定のキャラクターの排出確率がUP！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-25T03:00:00Z",
-      "end": "2026-11-29T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261124_1.html"
-    },
-    {
-      "id": "monst-879d2f38ef",
-      "game": "monst",
-      "title": "前回の「未開の幻洞」出現ステージを全てクリアしていると、新たに「拠点8」が追加され、「拠点4」からの挑戦となります！",
-      "cat": "endgame",
-      "reward": true,
-      "start": "2026-11-14T03:00:00Z",
-      "end": "2026-11-29T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261112_4.html"
-    },
-    {
-      "id": "umamusume-4d815b7b0a",
-      "game": "umamusume",
-      "title": "エクストラステージ マッチング期間",
-      "cat": "ranked",
-      "reward": false,
-      "start": "2026-11-29T01:00:00Z",
-      "end": "2026-11-29T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3545/Thumbnail/banner_EV_20261122_041.png?c=20261111111251",
-      "url": "https://umamusume.jp/news/detail?id=3545"
-    },
     {
       "id": "pjsekai-event-227",
       "game": "pjsekai",
