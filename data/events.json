@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T07:29:02Z",
+  "updatedAt": "2026-11-29T20:32:32Z",
   "failed": [],
   "categories": [
     {
@@ -129,160 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "pjsekai-event-227",
-      "game": "pjsekai",
-      "title": "Leo/need Memories",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-11-25T06:00:00Z",
-      "end": "2026-11-29T11:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
-      "id": "pad-7043fbacba",
-      "game": "pad",
-      "title": "ランキングダンジョン「大感謝祭2026杯」登場！",
-      "cat": "ranked",
-      "reward": false,
-      "start": "2026-11-23T03:00:00Z",
-      "end": "2026-11-29T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/event/2610_pad_thanks/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/event/2610_pad_thanks/"
-    },
-    {
-      "id": "arknights-2c41cf4e2f",
-      "game": "arknights",
-      "title": "アークナイツ × モンスターハンター コラボ開催！｜泡影踏破",
-      "cat": "collab",
-      "reward": false,
-      "start": "2026-11-23T07:00:00Z",
-      "end": "2026-11-29T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5088"
-    },
-    {
-      "id": "arknights-80750aabad",
-      "game": "arknights",
-      "title": "10日目：モジュールデータ × 1、アーツ学Ⅲ × 8",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-11-16T07:00:00Z",
-      "end": "2026-11-29T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5088"
-    },
-    {
-      "id": "arknights-9136b0bc06",
-      "game": "arknights",
-      "title": "アークナイツ × モンスターハンター コラボ開催！｜碧雷を狩れ",
-      "cat": "collab",
-      "reward": false,
-      "start": "2026-11-16T07:00:00Z",
-      "end": "2026-11-29T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5088"
-    },
-    {
-      "id": "arknights-be26ee2eba",
-      "game": "arknights",
-      "title": "★5 ジンオウSカタパルト（期間限定）",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-16T07:00:00Z",
-      "end": "2026-11-29T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5088"
-    },
-    {
-      "id": "arknights-e702775be9",
-      "game": "arknights",
-      "title": "常設生息演算「新たな礎」",
-      "cat": "endgame",
-      "reward": true,
-      "start": "2026-11-01T19:00:00Z",
-      "end": "2026-11-29T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/4977"
-    },
-    {
-      "id": "monst-bbe7985284",
-      "game": "monst",
-      "title": "【13周年感謝キャンペーン】「よりどりガチャマーケット」が10/24より開催！｜「よりどりメダル」配布期間",
-      "cat": "campaign",
-      "reward": false,
-      "start": "2026-10-23T19:00:00Z",
-      "end": "2026-11-29T18:59:00Z",
-      "image": "https://www.monster-strike.com/assets_mt/upload/KuJaebTY20260927ogp.png",
-      "url": "https://www.monster-strike.com/news/20261022_2.html"
-    },
-    {
-      "id": "zzz-1345",
-      "game": "zzz",
-      "title": "「ホブリング・クロウ奇踪録」イベント詳細",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-11-09T06:15:00Z",
-      "end": "2026-11-29T19:59:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/06/3ab7bc2cfc2aed21ddc0fbde694161d5_2488809283928393968_transformed.png",
-      "url": ""
-    },
-    {
-      "id": "zzz-1346",
-      "game": "zzz",
-      "title": "「よみがえれ！漂流イラスト集」イベント詳細",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-11-13T04:00:00Z",
-      "end": "2026-11-29T19:59:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/06/544c726699b296b9c2ca52eda24ab697_7860208973663788581_transformed.jpg",
-      "url": ""
-    },
-    {
-      "id": "zzz-1347",
-      "game": "zzz",
-      "title": "「データ懸賞-模擬実戦」イベント詳細",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-23T04:00:00Z",
-      "end": "2026-11-29T19:59:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/7f07b21e21628ce215c111a2518c798a_4726457921088886176_transformed.jpg",
-      "url": ""
-    },
-    {
-      "id": "genshin-21978",
-      "game": "genshin",
-      "title": "イベント「ブロックスマッシュ・リフレッシュ」：掘り進みチャレンジ",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-18T04:00:00Z",
-      "end": "2026-11-29T19:59:59Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/df99ec415554c2179fa3bd6843b93d23_312512173717253754_transformed.png",
-      "url": ""
-    },
-    {
-      "id": "zzz-1331",
-      "game": "zzz",
-      "title": "Ver.3.3「エリーファンド」詳細",
-      "cat": "shop",
-      "reward": false,
-      "start": "2026-10-20T06:00:00Z",
-      "end": "2026-11-29T19:59:59Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/16/76d940c42ae98db8ba125c4d3962e6c7_646482373081861923_transformed.png",
-      "url": ""
-    },
-    {
-      "id": "zzz-254",
-      "game": "zzz",
-      "title": "「あやかしおどかしオバケ屋敷」イベント詳細",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-10-20T06:30:00Z",
-      "end": "2026-11-29T19:59:59Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/16/acaa86ff47b5ea17be594d4988999568_4978619577966535577_transformed.png",
-      "url": ""
-    },
     {
       "id": "umamusume-9656911f09",
       "game": "umamusume",
@@ -1054,6 +900,17 @@
       "url": "https://www.arknights.jp/news/5088"
     },
     {
+      "id": "pjsekai-gacha-4057",
+      "game": "pjsekai",
+      "title": "カラフルパスガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-11-01T19:00:00Z",
+      "end": "2026-12-06T18:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
       "id": "starrail-1453",
       "game": "starrail",
       "title": "イベント「次元界分裂」：期間限定で次元界オーナメントのドロップが2倍に！",
@@ -1175,6 +1032,28 @@
       "url": "https://www.monster-strike.com/news/20261126_2.html"
     },
     {
+      "id": "pjsekai-gacha-4074",
+      "game": "pjsekai",
+      "title": "[日野森雫]HAPPY BIRTHDAY2026ガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-01T15:00:00Z",
+      "end": "2026-12-08T14:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
+      "id": "pjsekai-gacha-4075",
+      "game": "pjsekai",
+      "title": "[日野森雫]HAPPY BIRTHDAYメモリーズガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-01T15:00:00Z",
+      "end": "2026-12-08T14:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
       "id": "bluearchive-c18203a429",
       "game": "bluearchive",
       "title": "（4）総力戦 「屋内・ホド」開催",
@@ -1228,6 +1107,17 @@
       "end": "2026-12-09T03:59:00Z",
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
       "url": "https://news.fate-go.jp/2026/11/2026_grand_berserker_saber_archer_lancer/"
+    },
+    {
+      "id": "pjsekai-event-228",
+      "game": "pjsekai",
+      "title": "Spark the Pulse",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-11-30T06:00:00Z",
+      "end": "2026-12-09T11:59:59Z",
+      "image": "",
+      "url": ""
     },
     {
       "id": "fgo-66fd076e11",
@@ -1349,6 +1239,28 @@
       "end": "2026-12-11T01:59:00Z",
       "image": "https://battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
       "url": "https://battlecats.club/news/game/20261126_14th-event/"
+    },
+    {
+      "id": "umamusume-a5c08c61c7",
+      "game": "umamusume",
+      "title": "ストーリーイベント「寒星、灯るインバリアント」開催決定！",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-11-30T03:00:00Z",
+      "end": "2026-12-11T02:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3582/Thumbnail/banner_EV_20261129_011.png?c=20261125174711",
+      "url": "https://umamusume.jp/news/detail?id=3582"
+    },
+    {
+      "id": "pjsekai-gacha-4073",
+      "game": "pjsekai",
+      "title": "Back to Backガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-11-30T03:00:00Z",
+      "end": "2026-12-11T02:59:59Z",
+      "image": "",
+      "url": ""
     },
     {
       "id": "nyanko-2e92d71843",
@@ -2053,17 +1965,6 @@
       "end": "2026-12-25T14:59:00Z",
       "image": "https://battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
       "url": "https://battlecats.club/news/game/20261112_14th/"
-    },
-    {
-      "id": "umamusume-6a0396f8da",
-      "game": "umamusume",
-      "title": "セレクトピックアップ スタンプシートガチャ開催！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-10T03:00:00Z",
-      "end": "2026-12-28T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3536/Thumbnail/announce_banner_5254.png?c=20261105120608",
-      "url": "https://umamusume.jp/news/detail?id=3536"
     },
     {
       "id": "fgo-3689ceb4e0",
