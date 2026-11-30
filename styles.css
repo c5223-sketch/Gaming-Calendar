@@ -159,6 +159,7 @@ dialog input, dialog select {
 .copyrow { display: flex; gap: 8px; margin: 8px 0; }
 .copyrow input { margin: 0; min-width: 0; }
 .rowbtns { display: flex; flex-wrap: wrap; gap: 8px; }
+[hidden] { display: none !important; }
 .error { color: var(--hot); font-size: 13px; }
 
 .toast {

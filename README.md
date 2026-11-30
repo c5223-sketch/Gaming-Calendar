@@ -31,6 +31,11 @@ powershell -ExecutionPolicy Bypass -File scripts/fetch-events.ps1
 `.github/workflows/update-events.yml` が6時間ごとにイベントを取得し、`data/events.json` と `calendar.ics` を更新します。
 公開後、アプリの「設定」に表示されるURLをGoogleカレンダーの「URLで追加」に貼ると購読できます。
 
+## 端末間の同期
+
+「設定 → 端末間の自動同期」に、`gist` 権限だけのGitHubトークンを貼ると、完了・非表示・手動イベント・追加ゲーム・ゲームの絞り込みが非公開Gist（`gaming-calendar-sync.json`）経由で同期されます。
+トークンは各端末の localStorage（`gc-sync`）にだけ保存され、リポジトリには含まれません。処理は `sync.js`（キーごとに更新時刻を持ち、新しい方を採用）にあります。
+
 ## ゲームを追加する
 
 `data/games.json` の `games` に追記します。取得元タイプは次の3つです。

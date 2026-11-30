@@ -23,9 +23,14 @@ const FALLBACK_CATEGORIES = [
   { id: 'other', name: 'ブースト・その他', defaultOn: false },
 ];
 
+const GCSync = self.GCSync;
+const SYNC_KEY = 'gc-sync';
+
 let state = loadState();
+let sync = loadSync();
 let data = { games: [], events: [], categories: FALLBACK_CATEGORIES, updatedAt: null, failed: [] };
 let loadError = null;
+let dataLoaded = false;
 
 // ---------- state ----------
 function loadState() {
@@ -37,6 +42,13 @@ function loadState() {
 }
 
 function save() {
+  GCSync.stamp(sync.entries, state, Date.now(), prunedTest());
+  saveSync();
+  persist();
+  scheduleSync();
+}
+
+function persist() {
   try { localStorage.setItem(STORE_KEY, JSON.stringify(state)); } catch { /* private mode */ }
   // Mirror for the service worker, which cannot read localStorage.
   if ('caches' in self) {
@@ -44,6 +56,86 @@ function save() {
       .then((c) => c.put('gc-state.json', new Response(JSON.stringify(state))))
       .catch(() => {});
   }
+}
+
+// ---------- cross-device sync (GitHub Gist) ----------
+// Kept apart from state so the token never ends up in exports or the worker mirror.
+function loadSync() {
+  try {
+    return { token: null, gistId: null, entries: {}, lastSync: null, lastError: null, ...JSON.parse(localStorage.getItem(SYNC_KEY) || '{}') };
+  } catch {
+    return { token: null, gistId: null, entries: {}, lastSync: null, lastError: null };
+  }
+}
+
+function saveSync() {
+  try { localStorage.setItem(SYNC_KEY, JSON.stringify(sync)); } catch { /* private mode */ }
+}
+
+// A done/hidden mark whose event is gone was removed by prune(), not by the
+// user, so it must not be erased on other devices (which may still know it).
+function prunedTest() {
+  if (!dataLoaded) return () => false;
+  const ids = new Set(allEvents().map((e) => e.id));
+  return (key) => (key.startsWith('done:') || key.startsWith('hiddenEv:')) && !ids.has(key.slice(key.indexOf(':') + 1));
+}
+
+const canonical = (entries) => JSON.stringify(Object.keys(entries).sort().map((k) => [k, entries[k].v, entries[k].t]));
+
+let syncTimer;
+let syncing = null;
+let syncAgain = false;
+
+function scheduleSync() {
+  if (!sync.token) return;
+  clearTimeout(syncTimer);
+  syncTimer = setTimeout(runSync, 2000);
+}
+
+function runSync() {
+  if (!sync.token) return Promise.resolve();
+  if (syncing) { syncAgain = true; return syncing; }
+  syncing = (async () => {
+    try {
+      if (!sync.gistId) sync.gistId = await GCSync.findOrCreate(sync.token);
+      const remote = await GCSync.pull(sync.token, sync.gistId);
+      // No awaits from here until the push, so edits made meanwhile cannot be lost.
+      const now = Date.now();
+      const pruned = prunedTest();
+      GCSync.stamp(sync.entries, state, now, pruned);
+      sync.entries = GCSync.merge(sync.entries, remote, now, pruned);
+      GCSync.apply(sync.entries, state);
+      if (dataLoaded) {
+        prune();
+        GCSync.stamp(sync.entries, state, now, pruned);
+      }
+      persist();
+      saveSync();
+      render();
+      if (canonical(sync.entries) !== canonical(remote)) await GCSync.push(sync.token, sync.gistId, sync.entries);
+      sync.lastSync = Date.now();
+      sync.lastError = null;
+    } catch (err) {
+      sync.lastError = err.message || String(err);
+    } finally {
+      saveSync();
+      syncing = null;
+      renderSyncControls();
+      if (syncAgain) { syncAgain = false; scheduleSync(); }
+    }
+  })();
+  renderSyncControls();
+  return syncing;
+}
+
+function renderSyncControls() {
+  const on = !!sync.token;
+  $('#sync-off').hidden = on;
+  $('#sync-on').hidden = !on;
+  $('#sync-status').textContent = syncing ? '同期中…'
+    : sync.lastError ? `同期エラー：${sync.lastError}`
+    : on && sync.lastSync ? `同期中の端末です。最終同期：${formatDate(sync.lastSync)}`
+    : '';
 }
 
 async function mergeWorkerState() {
@@ -472,7 +564,38 @@ function setupUi() {
   $('#btn-settings').addEventListener('click', () => {
     $('#ics-url').value = new URL('calendar.ics', location.href).href;
     renderNotifyControls();
+    renderSyncControls();
     $('#dlg-settings').showModal();
+  });
+
+  $('#btn-sync-connect').addEventListener('click', async () => {
+    const token = $('#sync-token').value.trim();
+    if (!token) { toast('トークンを貼り付けてください'); return; }
+    $('#sync-token').value = '';
+    sync.token = token;
+    sync.gistId = null;
+    saveSync();
+    await runSync();
+    if (sync.lastError) {
+      sync.token = null;
+      saveSync();
+      renderSyncControls();
+      toast('接続できませんでした');
+    } else {
+      toast('同期を開始しました');
+    }
+  });
+  $('#btn-sync-now').addEventListener('click', async () => {
+    await runSync();
+    toast(sync.lastError ? '同期できませんでした' : '同期しました');
+  });
+  $('#btn-sync-disconnect').addEventListener('click', () => {
+    sync.token = null;
+    sync.gistId = null;
+    sync.lastError = null;
+    saveSync();
+    renderSyncControls();
+    toast('この端末の同期を解除しました（データは残ります）');
   });
 
   $('#btn-notify').addEventListener('click', async () => {
@@ -530,6 +653,7 @@ async function loadData() {
       updatedAt: json.updatedAt, failed: json.failed || [],
     };
     loadError = null;
+    dataLoaded = true;
     syncCategories();
     prune();
     save();
@@ -547,14 +671,17 @@ async function init() {
   await loadData();
   render();
   checkNotifications();
+  runSync();
   setInterval(render, 60e3);
   setInterval(checkNotifications, 10 * 60e3);
-  // Pick up fresh data when the app is brought back to the foreground.
+  setInterval(() => { if (document.visibilityState === 'visible') runSync(); }, 5 * 60e3);
+  // Pick up fresh data (and other devices' progress) when the app is brought back to the foreground.
   document.addEventListener('visibilitychange', async () => {
     if (document.visibilityState !== 'visible') return;
     await loadData();
     render();
     checkNotifications();
+    runSync();
   });
 }
 

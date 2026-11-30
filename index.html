@@ -83,6 +83,21 @@
       </div>
       <p class="muted small">個別のイベントは、カードの「カレンダー」ボタンからも追加できます。</p>
 
+      <h3>端末間の自動同期</h3>
+      <p class="muted">完了チェック・非表示・手動で追加したイベント・ゲームの絞り込みを、GitHubの非公開Gistに保存して自動で同期します。同じトークンを入れた端末どうしで同じ進捗になります。</p>
+      <div id="sync-off">
+        <p class="muted small"><a href="https://github.com/settings/tokens/new?scopes=gist&amp;description=Gaming%20Calendar%20sync" target="_blank" rel="noopener">GitHubのトークン作成ページ</a>で「gist」だけにチェックを入れてトークンを作成し、下に貼り付けてください（有効期限は長めがおすすめです）。トークンはこの端末のブラウザ内にだけ保存されます。</p>
+        <div class="copyrow">
+          <input id="sync-token" type="password" autocomplete="off" spellcheck="false" placeholder="ghp_…">
+          <button id="btn-sync-connect" class="btn primary">接続</button>
+        </div>
+      </div>
+      <div id="sync-on" class="rowbtns" hidden>
+        <button id="btn-sync-now" class="btn">今すぐ同期</button>
+        <button id="btn-sync-disconnect" class="btn">この端末の同期を解除</button>
+      </div>
+      <p id="sync-status" class="muted small"></p>
+
       <h3>別の端末に引き継ぐ</h3>
       <p class="muted">完了チェック・非表示・手動で追加したイベント・絞り込みをファイルに書き出し、別の端末で読み込めます。読み込みは今の内容に追加する形で、この端末の内容は消えません。</p>
       <div class="rowbtns">
@@ -106,6 +121,7 @@
   <div id="toast" class="toast" hidden></div>
 
   <script src="notify-core.js"></script>
+  <script src="sync.js"></script>
   <script type="module" src="app.js"></script>
 </body>
 </html>
