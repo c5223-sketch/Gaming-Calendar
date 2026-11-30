@@ -12,6 +12,18 @@
     return `あと${Math.max(1, Math.floor(ms / 60e3))}分`;
   }
 
+  // An event that bundles several deadlines (one article = one event) counts down
+  // to the next one that has not passed yet, so nothing inside it ends unnoticed.
+  // Returns { end (ms), label, last } where last = this is the event's final deadline.
+  function nextDeadline(ev, now) {
+    const final = Date.parse(ev.end);
+    for (const d of ev.deadlines || []) {
+      const end = Date.parse(d.end);
+      if (end > now && end < final) return { end, label: d.label || '', last: false };
+    }
+    return { end: final, label: '', last: true };
+  }
+
   // Returns { due: [{event, hours}], notified } where `notified` is the updated map.
   // Only the tightest newly-crossed threshold fires, so opening the app after a
   // long break produces one reminder per event instead of three.
@@ -25,14 +37,17 @@
       if (state.hiddenGames && state.hiddenGames[ev.game]) continue;
       if (state.cats && state.cats[ev.cat] === false) continue;
       if (state.rewardOnly && !ev.reward) continue;
-      const left = Date.parse(ev.end) - now;
+      const next = nextDeadline(ev, now);
+      const left = next.end - now;
       if (left <= 0 || Date.parse(ev.start) > now) continue;
       const crossed = enabled.filter((h) => left <= h * HOUR);
       if (!crossed.length) continue;
       const tightest = Math.min(...crossed);
-      const fresh = !notified[`${ev.id}:${tightest}`];
-      for (const h of crossed) notified[`${ev.id}:${h}`] = 1;
-      if (fresh) due.push({ event: ev, hours: tightest, left });
+      // Each intermediate deadline gets its own reminders ("id~endMs:hours").
+      const key = next.last ? ev.id : `${ev.id}~${next.end}`;
+      const fresh = !notified[`${key}:${tightest}`];
+      for (const h of crossed) notified[`${key}:${h}`] = 1;
+      if (fresh) due.push({ event: ev, hours: tightest, left, label: next.label });
     }
     due.sort((a, b) => a.left - b.left);
     return { due, notified };
@@ -44,16 +59,18 @@
       const first = due[0];
       return [{
         title: `もうすぐ終了するイベントが${due.length}件`,
-        body: due.slice(0, 4).map((d) => `${remainingLabel(d.left)}：${gameName(d.event.game)} ${d.event.title}`).join('\n'),
+        body: due.slice(0, 4).map((d) => `${remainingLabel(d.left)}：${gameName(d.event.game)} ${titleOf(d)}`).join('\n'),
         tag: `gc-summary-${first.event.id}`,
       }];
     }
     return due.map((d) => ({
       title: `${remainingLabel(d.left)}：${gameName(d.event.game)}`,
-      body: d.event.title,
+      body: titleOf(d),
       tag: `gc-${d.event.id}`,
     }));
   }
 
-  root.GCNotify = { THRESHOLDS, remainingLabel, collectDue, buildNotifications };
+  const titleOf = (d) => (d.label ? `${d.event.title}（${d.label}）` : d.event.title);
+
+  root.GCNotify = { THRESHOLDS, remainingLabel, nextDeadline, collectDue, buildNotifications };
 })(self);

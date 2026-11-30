@@ -50,6 +50,7 @@ powershell -ExecutionPolicy Bypass -File scripts/fetch-events.ps1
 
 `articles` は設定だけで増やせます。HTML一覧なら `listUrls` と `linkPattern`、JSON APIなら `rows`・`id`・`title`・`date` と、本文の場所（`content`、または `detailUrl` + `detailPath`）を指定します。
 「11/16 12:00 ～ 12/21 11:59」のように曜日なしで期間を書くサイトは `"loose": true` を付けます。
+`"onePerArticle": true` を付けると、記事1つを1件（タイトル＝記事の見出し、期間＝記事内の期間の最初〜最後）にまとめます（`monst` / `pad` / `articles` で有効）。
 
 別の取得元を増やす場合は `scripts/fetch-events.ps1` の `switch ($game.source.type)` に分岐を追加してください。
 `recurring` には、お知らせに載らない毎月リセットのコンテンツ（深境螺旋・幻想シアター）を日付ルールで登録しています。

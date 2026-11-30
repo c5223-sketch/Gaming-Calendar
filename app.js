@@ -1,4 +1,4 @@
-const { remainingLabel, collectDue, buildNotifications } = self.GCNotify;
+const { remainingLabel, nextDeadline, collectDue, buildNotifications } = self.GCNotify;
 
 const HOUR = 3600e3;
 const DAY = 24 * HOUR;
@@ -163,7 +163,7 @@ function visibleEvents(now) {
       && !state.hiddenGames[e.game] && !state.hiddenEv[e.id]
       && state.cats[e.cat] !== false
       && (!state.rewardOnly || e.reward))
-    .sort((a, b) => Date.parse(a.end) - Date.parse(b.end));
+    .sort((a, b) => nextDeadline(a, now).end - nextDeadline(b, now).end);
 }
 
 // Drop bookkeeping for events that no longer exist so storage does not grow forever.
@@ -175,7 +175,8 @@ function prune() {
     for (const id of Object.keys(state[key])) if (!ids.has(id)) delete state[key][id];
   }
   for (const k of Object.keys(state.notified)) {
-    if (!ids.has(k.slice(0, k.lastIndexOf(':')))) delete state.notified[k];
+    // Keys are "id:hours" or, for an earlier deadline inside an event, "id~endMs:hours".
+    if (!ids.has(k.slice(0, k.lastIndexOf(':')).split('~')[0])) delete state.notified[k];
   }
   const used = new Set(state.manual.map((m) => m.game));
   state.customGames = state.customGames.filter((g) => used.has(g.id));
@@ -212,11 +213,12 @@ function toast(msg) {
 }
 
 function googleCalendarUrl(ev) {
-  const end = Date.parse(ev.end);
+  const next = nextDeadline(ev, Date.now());
+  const end = next.end;
   const fmt = (ms) => new Date(ms).toISOString().replace(/[-:]|\.\d{3}/g, '');
   const params = new URLSearchParams({
     action: 'TEMPLATE',
-    text: `【${gameOf(ev.game).name}】${ev.title} 終了`,
+    text: `【${gameOf(ev.game).name}】${ev.title}${next.label ? `（${next.label}）` : ''} 終了`,
     dates: `${fmt(end - 30 * 60e3)}/${fmt(end)}`,
   });
   return `https://calendar.google.com/calendar/render?${params}`;
@@ -250,7 +252,7 @@ function render() {
 
 function renderSummary(events, now) {
   const active = events.filter((e) => !state.done[e.id] && Date.parse(e.start) <= now);
-  const within = (hours) => active.filter((e) => Date.parse(e.end) - now <= hours * HOUR).length;
+  const within = (hours) => active.filter((e) => nextDeadline(e, now).end - now <= hours * HOUR).length;
   const tile = (n, label, cls) => h('div', { class: `stat ${n ? cls : ''}` }, h('b', null, String(n)), h('span', null, label));
   $('#summary').replaceChildren(
     tile(within(24), '24時間以内に終了', 'hot'),
@@ -303,7 +305,7 @@ function renderList(events, now) {
   ];
   const done = [];
   for (const e of events) {
-    const left = Date.parse(e.end) - now;
+    const left = nextDeadline(e, now).end - now;
     if (state.done[e.id]) done.push(e);
     else if (Date.parse(e.start) > now) groups[4].items.push(e);
     else if (left <= DAY) groups[0].items.push(e);
@@ -333,6 +335,7 @@ function card(ev, now) {
   const game = gameOf(ev.game);
   const start = Date.parse(ev.start);
   const end = Date.parse(ev.end);
+  const next = nextDeadline(ev, now);
   const upcoming = start > now;
   const isDone = !!state.done[ev.id];
   const img = /^https:\/\//.test(ev.image || '')
@@ -350,8 +353,11 @@ function card(ev, now) {
         ? h('a', { href: ev.url, target: '_blank', rel: 'noopener' }, ev.title)
         : ev.title),
       h('div', { class: 'when' },
-        h('b', { class: 'left' }, upcoming ? `開始まで${remainingLabel(start - now).replace('あと', '')}` : remainingLabel(end - now)),
-        h('span', null, upcoming ? `${formatDate(start)} 〜 ${formatDate(end)}` : `${formatDate(end)} まで`))),
+        h('b', { class: 'left' }, upcoming ? `開始まで${remainingLabel(start - now).replace('あと', '')}` : remainingLabel(next.end - now)),
+        h('span', null, upcoming ? `${formatDate(start)} 〜 ${formatDate(end)}` : `${formatDate(next.end)} まで`)),
+      // Something inside this event closes before the event itself: say what and when.
+      !upcoming && !next.last && h('div', { class: 'next-deadline' },
+        `次の締切：${next.label || '記事内の期間'}（全体は${formatDate(end)}まで）`)),
     h('div', { class: 'card-actions' },
       h('button', {
         class: `btn small ${isDone ? '' : 'primary'}`,

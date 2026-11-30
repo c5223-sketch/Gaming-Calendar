@@ -212,8 +212,34 @@ function Convert-PageToEvents($html, $url, $pageTitle, $baseDate, $image, $bodyR
     $bm = [regex]::Match($html, $bodyRx)
     if ($bm.Success) { $html = $bm.Value }
   }
+  $periods = @(Get-PagePeriods (Get-PageLines $html) $pageTitle $baseDate 9) | Select-Object -First 14
+  # onePerArticle: the whole article becomes one event titled like the article,
+  # spanning its periods (ignoring ones too long to be the event itself, e.g. claim deadlines).
+  # Digest articles (maintenance / update notes) bundle unrelated content and are
+  # excluded by title, so they keep one event per period and are filtered per label.
+  if ($script:onePerArticle -and $pageTitle -and -not ($script:articleExclude -and $pageTitle -match $script:articleExclude)) {
+    $main = @($periods | Where-Object { ($_.end - $_.start).TotalDays -le $script:articleMaxDays })
+    if (-not $main.Count) { return @() }
+    $start = ($main | Measure-Object -Property start -Minimum).Minimum
+    $end = ($main | Measure-Object -Property end -Maximum).Maximum
+    # Every distinct end inside the article, so the app can count down to the
+    # next one instead of only the last (a gacha may close before the event).
+    $deadlines = @()
+    foreach ($grp in @($main | Group-Object { $_.end.Ticks } | Sort-Object { [long]$_.Name })) {
+      $p = $grp.Group[0]
+      $label = if ($p.label -and $p.label -ne $pageTitle) { $p.label } else { '' }
+      $deadlines += [pscustomobject]@{ label = $label; end = $p.end }
+    }
+    return , [pscustomobject]@{
+      # Some sources share one URL for every article (JSON APIs), so the title is part of the key.
+      key = Get-ShortHash "$url|$pageTitle"
+      title = $pageTitle; label = $pageTitle; start = $start; end = $end; image = $image; url = $url
+      text = ($main | ForEach-Object { $_.text }) -join ' '
+      deadlines = $deadlines
+    }
+  }
   $out = @()
-  foreach ($p in @(Get-PagePeriods (Get-PageLines $html) $pageTitle $baseDate 9) | Select-Object -First 14) {
+  foreach ($p in $periods) {
     $out += [pscustomobject]@{
       key = Get-ShortHash "$url|$($p.title)|$($p.start.Ticks)"
       title = $p.title; label = $p.label; start = $p.start; end = $p.end; image = $image; url = $url; text = $p.text
@@ -397,6 +423,9 @@ foreach ($p in $previous) {
   foreach ($f in 'start', 'end') {
     if ($p.$f -is [datetime]) { $p.$f = $p.$f.ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ', $inv) }
   }
+  foreach ($d in @($p.deadlines)) {
+    if ($d -and $d.end -is [datetime]) { $d.end = $d.end.ToUniversalTime().ToString('yyyy-MM-ddTHH:mm:ssZ', $inv) }
+  }
 }
 
 $now = [datetime]::UtcNow
@@ -408,6 +437,9 @@ foreach ($game in $config.games) {
   $maxDays = if ($game.maxDays) { $game.maxDays } else { $config.defaults.maxDays }
   $rules = @($game.rules) + @($config.defaults.rules) | Where-Object { $_ }
   $recurring = @(Get-RecurringEvents $game $now)
+  $script:onePerArticle = [bool]$game.source.onePerArticle
+  $script:articleMaxDays = $maxDays
+  $script:articleExclude = $exclude
   try {
     switch ($game.source.type) {
       'hoyoverse' { $items = @(Get-HoyoverseEvents $game) }
@@ -470,7 +502,7 @@ foreach ($game in $config.games) {
     if (-not $reward -and $cat -ne 'gacha' -and $cat -ne 'shop') {
       $reward = ($cat -eq 'endgame') -or ($game.currency -and ("$($it.title) $($it.text)" -match $game.currency))
     }
-    $events += [pscustomobject]@{
+    $ev = [pscustomobject]@{
       id     = "$($game.id)-$($it.key)"
       game   = $game.id
       title  = $it.title
@@ -481,6 +513,14 @@ foreach ($game in $config.games) {
       image  = $it.image
       url    = $it.url
     }
+    # Earlier deadlines inside the event (the final one is "end" itself).
+    $inner = @($it.deadlines | Where-Object { $_ -and $_.end -gt $now -and $_.end -lt $it.end })
+    if ($inner.Count) {
+      $ev | Add-Member -NotePropertyName deadlines -NotePropertyValue @($inner | ForEach-Object {
+        [pscustomobject]@{ label = $_.label; end = $_.end.ToString('yyyy-MM-ddTHH:mm:ssZ', $inv) }
+      })
+    }
+    $events += $ev
   }
   Write-Host "$($game.id): $kept events (of $($items.Count + $recurring.Count) candidates)"
 }
@@ -531,18 +571,25 @@ $icsCount = 0
 foreach ($e in $events) {
   if (-not $defaultCats.ContainsKey($e.cat)) { continue }
   $icsCount++
-  $end = [datetime]::ParseExact($e.end, 'yyyy-MM-ddTHH:mm:ssZ', $inv, [System.Globalization.DateTimeStyles]'AssumeUniversal,AdjustToUniversal')
   $summary = $config.ics.summaryFormat.Replace('{game}', [string]$nameById[$e.game]).Replace('{title}', $e.title)
-  $lines += @(
-    'BEGIN:VEVENT',
-    "UID:$($e.id)@gaming-calendar",
-    "DTSTAMP:$stamp",
-    ('DTSTART:' + $end.AddMinutes(-30).ToString('yyyyMMddTHHmmssZ', $inv)),
-    ('DTEND:' + $end.ToString('yyyyMMddTHHmmssZ', $inv)),
-    ('SUMMARY:' + (Escape-Ics $summary))
-  )
-  if ($e.url) { $lines += ('URL:' + $e.url) }
-  $lines += @('TRANSP:TRANSPARENT', 'END:VEVENT')
+  # One marker per deadline: earlier ones inside the event, then the final end.
+  $marks = @($e.deadlines | Where-Object { $_ } | ForEach-Object { @{ end = $_.end; label = $_.label } }) + @(@{ end = $e.end; label = '' })
+  for ($n = 0; $n -lt $marks.Count; $n++) {
+    $end = [datetime]::ParseExact($marks[$n].end, 'yyyy-MM-ddTHH:mm:ssZ', $inv, [System.Globalization.DateTimeStyles]'AssumeUniversal,AdjustToUniversal')
+    $last = $n -eq $marks.Count - 1
+    $uid = if ($last) { "$($e.id)@gaming-calendar" } else { "$($e.id)-d$($end.ToString('yyyyMMddHHmm', $inv))@gaming-calendar" }
+    $text = if ($marks[$n].label) { "$summary ($($marks[$n].label))" } else { $summary }
+    $lines += @(
+      'BEGIN:VEVENT',
+      "UID:$uid",
+      "DTSTAMP:$stamp",
+      ('DTSTART:' + $end.AddMinutes(-30).ToString('yyyyMMddTHHmmssZ', $inv)),
+      ('DTEND:' + $end.ToString('yyyyMMddTHHmmssZ', $inv)),
+      ('SUMMARY:' + (Escape-Ics $text))
+    )
+    if ($e.url) { $lines += ('URL:' + $e.url) }
+    $lines += @('TRANSP:TRANSPARENT', 'END:VEVENT')
+  }
 }
 $lines += 'END:VCALENDAR'
 Write-Text (Join-Path $root 'calendar.ics') ((($lines | ForEach-Object { Fold-Ics $_ }) -join "`r`n") + "`r`n")
