@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:32:32Z",
+  "updatedAt": "2026-11-30T08:25:25Z",
   "failed": [],
   "categories": [
     {
@@ -130,204 +130,6 @@
   ],
   "events": [
     {
-      "id": "umamusume-9656911f09",
-      "game": "umamusume",
-      "title": "セレクトピックアップ サポートカードガチャ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-16T03:00:00Z",
-      "end": "2026-11-30T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3547/Thumbnail/announce_banner_3484.png?c=20261111180734",
-      "url": "https://umamusume.jp/news/detail?id=3547"
-    },
-    {
-      "id": "umamusume-f68874052e",
-      "game": "umamusume",
-      "title": "エクストラステージ ウマいね！受付期間",
-      "cat": "ranked",
-      "reward": false,
-      "start": "2026-11-29T03:00:00Z",
-      "end": "2026-11-30T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3545/Thumbnail/banner_EV_20261122_041.png?c=20261111111251",
-      "url": "https://umamusume.jp/news/detail?id=3545"
-    },
-    {
-      "id": "pjsekai-gacha-4068",
-      "game": "pjsekai",
-      "title": "Leo/need Memoriesガチャ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-25T03:00:00Z",
-      "end": "2026-11-30T02:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
-      "id": "pjsekai-gacha-4069",
-      "game": "pjsekai",
-      "title": "[100回限定]Leo/need Memories 育成応援プライズガチャ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-25T03:00:00Z",
-      "end": "2026-11-30T02:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
-      "id": "pjsekai-gacha-4070",
-      "game": "pjsekai",
-      "title": "[初心者応援]Leo/need Memories グローアップギフトガチャ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-25T03:00:00Z",
-      "end": "2026-11-30T02:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
-      "id": "pad-23a17712da",
-      "game": "pad",
-      "title": "大感謝祭クエスト【前半】｜11月の決戦！EXラッシュ！",
-      "cat": "endgame",
-      "reward": true,
-      "start": "2026-11-07T03:00:00Z",
-      "end": "2026-11-30T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/event/2610/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/event/2610/"
-    },
-    {
-      "id": "pad-3173ef45fd",
-      "game": "pad",
-      "title": "大感謝祭クエスト【前半】",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-10-31T15:00:00Z",
-      "end": "2026-11-30T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/event/2610/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/event/2610/"
-    },
-    {
-      "id": "pad-4cf1189225",
-      "game": "pad",
-      "title": "新降臨ダンジョン「ブーディカ 降臨！」｜ブーディカ 降臨！【超重力】",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-11-13T03:00:00Z",
-      "end": "2026-11-30T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/advent/2611/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/advent/2611/"
-    },
-    {
-      "id": "pad-4f2ee48a9b",
-      "game": "pad",
-      "title": "「育成ダンジョン！」期間限定ボーナス！",
-      "cat": "other",
-      "reward": true,
-      "start": "2026-11-15T15:00:00Z",
-      "end": "2026-11-30T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/event/2610_pad_thanks/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/event/2610_pad_thanks/"
-    },
-    {
-      "id": "pad-5dbc1d81bf",
-      "game": "pad",
-      "title": "「たまドラ大量発生！」期間限定ボーナス！",
-      "cat": "other",
-      "reward": true,
-      "start": "2026-11-15T15:00:00Z",
-      "end": "2026-11-30T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/event/2610_pad_thanks/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/event/2610_pad_thanks/"
-    },
-    {
-      "id": "pad-78b9e2aba2",
-      "game": "pad",
-      "title": "モンスター交換所イベント開催！",
-      "cat": "other",
-      "reward": false,
-      "start": "2026-11-13T03:00:00Z",
-      "end": "2026-11-30T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/advent/2611/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/advent/2611/"
-    },
-    {
-      "id": "pad-7bc502e397",
-      "game": "pad",
-      "title": "「大感謝祭チャレンジ！【固定チーム】」開催！",
-      "cat": "endgame",
-      "reward": true,
-      "start": "2026-11-12T03:00:00Z",
-      "end": "2026-11-30T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/event/2610_pad_thanks/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/event/2610_pad_thanks/"
-    },
-    {
-      "id": "pad-8fa87af8bd",
-      "game": "pad",
-      "title": "大感謝祭クエスト【前半】開催！",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-10-31T15:00:00Z",
-      "end": "2026-11-30T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/event/2610_pad_thanks/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/event/2610_pad_thanks/"
-    },
-    {
-      "id": "pad-c2754a199c",
-      "game": "pad",
-      "title": "大感謝祭クエストダンジョン【前半】",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-10-31T15:00:00Z",
-      "end": "2026-11-30T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/event/2610/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/event/2610/"
-    },
-    {
-      "id": "pad-ccfc70fdc3",
-      "game": "pad",
-      "title": "8人でサクッと【対戦】「大感謝祭2026カップ」開催！",
-      "cat": "ranked",
-      "reward": true,
-      "start": "2026-11-01T03:00:00Z",
-      "end": "2026-11-30T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/event/2610/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/event/2610/"
-    },
-    {
-      "id": "pad-d2ee7a1dc9",
-      "game": "pad",
-      "title": "ワンタッチダンジョン「大感謝祭ダンジョン」登場！",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-10-31T15:00:00Z",
-      "end": "2026-11-30T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/event/2610_pad_thanks/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/event/2610_pad_thanks/"
-    },
-    {
-      "id": "pad-dec00ee19a",
-      "game": "pad",
-      "title": "友情ガチャ特別ラインナップ！「大感謝祭特別カーニバル」開催！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-10-31T15:00:00Z",
-      "end": "2026-11-30T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/event/2610_pad_thanks/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/event/2610_pad_thanks/"
-    },
-    {
-      "id": "pad-eb7ab82d58",
-      "game": "pad",
-      "title": "『「珊瑚」チャレンジ！【固定チーム】』開催！",
-      "cat": "endgame",
-      "reward": true,
-      "start": "2026-11-16T03:00:00Z",
-      "end": "2026-11-30T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/dungeon/2610/img/bnr_01.jpg",
-      "url": "https://pad.gungho.jp/member/dungeon/2610/#no2"
-    },
-    {
       "id": "pjsekai-gacha-4014",
       "game": "pjsekai",
       "title": "[友達招待]★4メンバー確定ガチャ",
@@ -339,26 +141,15 @@
       "url": ""
     },
     {
-      "id": "monst-8366041770",
+      "id": "monst-d136626c74",
       "game": "monst",
-      "title": "「よりどりガチャマーケット」にある好きなガチャを選んで、ガチャを引こう！",
+      "title": "【13周年感謝キャンペーン】「よりどりガチャマーケット」が10/24より開催！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-11-06T19:00:00Z",
+      "start": "2026-10-23T19:00:00Z",
       "end": "2026-11-30T18:59:00Z",
       "image": "https://www.monster-strike.com/assets_mt/upload/KuJaebTY20260927ogp.png",
       "url": "https://www.monster-strike.com/news/20261022_2.html"
-    },
-    {
-      "id": "monst-d52b80e57e",
-      "game": "monst",
-      "title": "【無職転生×モンスト】コラボイベントが11/15より開催！｜ログインスタンプ開催期間",
-      "cat": "campaign",
-      "reward": false,
-      "start": "2026-11-14T19:00:00Z",
-      "end": "2026-11-30T18:59:00Z",
-      "image": "https://www.monster-strike.com/assets_mt/upload/hfagha20261112.png",
-      "url": "https://www.monster-strike.com/news/20261112_2.html"
     },
     {
       "id": "zzz-1344",
@@ -405,48 +196,15 @@
       "url": ""
     },
     {
-      "id": "nyanko-964f9a5933",
+      "id": "nyanko-001020f2de",
       "game": "nyanko",
-      "title": "14周年記念ガチャ「超選抜祭」開催期間（予定）",
+      "title": "『にゃんこ大戦争』期間限定レアガチャ「超選抜祭」開催！ 超激レアキャラクター「悠久の冒険者エターニス」登場！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-11-26T02:00:00Z",
+      "start": "2026-11-12T02:00:00Z",
       "end": "2026-12-01T01:59:00Z",
       "image": "https://battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
       "url": "https://battlecats.club/news/game/20261126_chosenbatsu/"
-    },
-    {
-      "id": "umamusume-19e252eb25",
-      "game": "umamusume",
-      "title": "エクストラステージ レース開催期間",
-      "cat": "ranked",
-      "reward": false,
-      "start": "2026-11-30T03:00:00Z",
-      "end": "2026-12-01T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3545/Thumbnail/banner_EV_20261122_041.png?c=20261111111251",
-      "url": "https://umamusume.jp/news/detail?id=3545"
-    },
-    {
-      "id": "umamusume-8e155fefa6",
-      "game": "umamusume",
-      "title": "レースイベント「リーグ オブ ヒーローズ」チーム編成期間開始！",
-      "cat": "ranked",
-      "reward": false,
-      "start": "2026-11-22T03:00:00Z",
-      "end": "2026-12-01T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3544/Thumbnail/banner_EV_20261119_041.png?c=20261111110927",
-      "url": "https://umamusume.jp/news/detail?id=3544"
-    },
-    {
-      "id": "umamusume-fa4c8bad71",
-      "game": "umamusume",
-      "title": "レースイベント「リーグ オブ ヒーローズ」開催！",
-      "cat": "ranked",
-      "reward": false,
-      "start": "2026-11-22T03:00:00Z",
-      "end": "2026-12-01T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3545/Thumbnail/banner_EV_20261122_041.png?c=20261111111251",
-      "url": "https://umamusume.jp/news/detail?id=3545"
     },
     {
       "id": "zzz-260",
@@ -460,37 +218,21 @@
       "url": ""
     },
     {
-      "id": "monst-06d4b811b3",
+      "id": "monst-12206e1d68",
       "game": "monst",
-      "title": "「英雄の神殿」の「スペシャル報酬」で、「ノーコンテニュー報酬」からわくわくの実が2個必ず排出！",
-      "cat": "other",
+      "title": "ガチャ「超・獣神祭」11/29より開催！",
+      "cat": "gacha",
       "reward": false,
       "start": "2026-11-28T15:00:00Z",
-      "end": "2026-12-01T14:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261127_1.html"
-    },
-    {
-      "id": "monst-09cc964d14",
-      "game": "monst",
-      "title": "」やコラボ限定グッジョブもゲット！",
-      "cat": "collab",
-      "reward": true,
-      "start": "2026-11-19T19:00:00Z",
-      "end": "2026-12-01T18:59:00Z",
-      "image": "https://www.monster-strike.com/assets_mt/upload/hfagha20261112.png",
-      "url": "https://www.monster-strike.com/news/20261112_2.html"
-    },
-    {
-      "id": "monst-c60e61f33b",
-      "game": "monst",
-      "title": "また、期間中はパワー未発生のスポットがなくなります！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-28T19:00:00Z",
       "end": "2026-12-01T18:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261127_1.html"
+      "url": "https://www.monster-strike.com/news/20261127_1.html",
+      "deadlines": [
+        {
+          "label": "「英雄の神殿」の「スペシャル報酬」で、「ノーコンテニュー報酬」からわくわくの実が2個必ず排出！",
+          "end": "2026-12-01T14:59:00Z"
+        }
+      ]
     },
     {
       "id": "zzz-1343",
@@ -515,108 +257,31 @@
       "url": ""
     },
     {
-      "id": "monst-3f80019231",
+      "id": "bluearchive-785a800f30",
+      "game": "bluearchive",
+      "title": "【復刻イベント】「誰が為の芸術～偽飾の絵画と美学の行方～」紹介",
+      "cat": "rerun",
+      "reward": false,
+      "start": "2026-11-11T07:00:00Z",
+      "end": "2026-12-02T01:59:00Z",
+      "image": "",
+      "url": "https://bluearchive.jp/news/newsJump"
+    },
+    {
+      "id": "monst-4cc4cd1272",
       "game": "monst",
-      "title": "アプリ内から本キャンペーンに参加すると、「獣竜玉」1個がもらえる！",
+      "title": "【無職転生×モンスト】コラボイベント開催記念キャンペーンを実施！",
       "cat": "campaign",
-      "reward": false,
-      "start": "2026-11-15T02:00:00Z",
-      "end": "2026-12-02T02:29:00Z",
-      "image": "https://www.monster-strike.com/assets_mt/upload/hfagha20261112.png",
-      "url": "https://www.monster-strike.com/news/20261112_2.html"
-    },
-    {
-      "id": "monst-43ecdae769",
-      "game": "monst",
-      "title": "【無職転生×モンスト】コラボイベントが11/15より開催！",
-      "cat": "collab",
-      "reward": false,
-      "start": "2026-11-15T03:00:00Z",
-      "end": "2026-12-02T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets_mt/upload/hfagha20261112.png",
-      "url": "https://www.monster-strike.com/news/20261112_2.html"
-    },
-    {
-      "id": "monst-4cb1ca65ee",
-      "game": "monst",
-      "title": "【無職転生×モンスト】コラボイベントが11/15より開催！｜クエストのボス×10",
-      "cat": "collab",
-      "reward": false,
-      "start": "2026-11-17T10:00:00Z",
-      "end": "2026-12-02T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets_mt/upload/hfagha20261112.png",
-      "url": "https://www.monster-strike.com/news/20261112_2.html"
-    },
-    {
-      "id": "monst-82394bf586",
-      "game": "monst",
-      "title": "特定のコラボキャラクターがピックアップされて排出確率が超UPするガチャも11月17日（火）より開催！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-15T03:00:00Z",
-      "end": "2026-12-02T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets_mt/upload/hfagha20261112.png",
-      "url": "https://www.monster-strike.com/news/20261112_2.html"
-    },
-    {
-      "id": "monst-8a8ad0dc4b",
-      "game": "monst",
-      "title": "おひとり様1回限り購入でき、「オーブ」50個や「わくわくミンEL」などキャラクターの育成に便利なアイテムが手に入る！",
-      "cat": "event",
       "reward": true,
-      "start": "2026-11-15T03:00:00Z",
+      "start": "2026-11-14T15:00:00Z",
       "end": "2026-12-02T02:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
       "url": "https://www.monster-strike.com/news/20261112_3.html"
     },
     {
-      "id": "monst-8b76ecb1b0",
-      "game": "monst",
-      "title": "が1名様に当たるWチャンスも！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-15T01:00:00Z",
-      "end": "2026-12-02T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets_mt/upload/hfagha20261112.png",
-      "url": "https://www.monster-strike.com/news/20261112_2.html"
-    },
-    {
-      "id": "monst-b7494ca6f4",
-      "game": "monst",
-      "title": "【無職転生×モンスト】コラボイベントが11/15より開催！｜（追記：11/19）",
-      "cat": "collab",
-      "reward": false,
-      "start": "2026-11-15T03:00:00Z",
-      "end": "2026-12-02T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets_mt/upload/hfagha20261112.png",
-      "url": "https://www.monster-strike.com/news/20261112_2.html"
-    },
-    {
-      "id": "monst-f100f85f47",
-      "game": "monst",
-      "title": "【無職転生×モンスト】コラボイベントが11/15より開催！｜前称号「泥沼の」",
-      "cat": "collab",
-      "reward": false,
-      "start": "2026-11-20T10:00:00Z",
-      "end": "2026-12-02T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets_mt/upload/hfagha20261112.png",
-      "url": "https://www.monster-strike.com/news/20261112_2.html"
-    },
-    {
-      "id": "fgo-27dcdf8153",
+      "id": "fgo-5af95ac040",
       "game": "fgo",
-      "title": "「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ 卑弥呼＆壱与ピックアップ召喚」期間",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-11T11:00:00Z",
-      "end": "2026-12-02T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/2026gudaguda_pu/"
-    },
-    {
-      "id": "fgo-7874b3550d",
-      "game": "fgo",
-      "title": "「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ピックアップ2召喚」期間",
+      "title": "「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ピックアップ2召喚」！",
       "cat": "gacha",
       "reward": false,
       "start": "2026-11-13T09:00:00Z",
@@ -625,31 +290,9 @@
       "url": "https://news.fate-go.jp/2026/11/2026gudaguda_pu2/"
     },
     {
-      "id": "fgo-aa4f99cde4",
+      "id": "fgo-a67d19bdcc",
       "game": "fgo",
-      "title": "『「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ ～史上最低の爆弾娘～」参加条件クリア応援キャンペーン』開催！",
-      "cat": "campaign",
-      "reward": false,
-      "start": "2026-11-11T09:00:00Z",
-      "end": "2026-12-02T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/2026gudaguda_assist_participation_cp/"
-    },
-    {
-      "id": "fgo-aeec98696c",
-      "game": "fgo",
-      "title": "「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ピックアップ4召喚」期間",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-18T09:00:00Z",
-      "end": "2026-12-02T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/2026gudaguda_pu4/"
-    },
-    {
-      "id": "fgo-dd135be67f",
-      "game": "fgo",
-      "title": "「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ ダイナマイト利休ピックアップ召喚」期間",
+      "title": "「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ ダイナマイト利休ピックアップ召喚」！",
       "cat": "gacha",
       "reward": false,
       "start": "2026-11-16T09:00:00Z",
@@ -658,15 +301,26 @@
       "url": "https://news.fate-go.jp/2026/11/2026gudaguda_pu3/"
     },
     {
-      "id": "fgo-f0fde33314",
+      "id": "fgo-e35ee1a66e",
       "game": "fgo",
-      "title": "「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ ～史上最低の爆弾娘～」開幕！",
-      "cat": "event",
+      "title": "「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ 卑弥呼＆壱与ピックアップ召喚」！",
+      "cat": "gacha",
       "reward": false,
       "start": "2026-11-11T11:00:00Z",
       "end": "2026-12-02T03:59:00Z",
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/10/2026gudaguda/"
+      "url": "https://news.fate-go.jp/2026/11/2026gudaguda_pu/"
+    },
+    {
+      "id": "fgo-f51a98bf59",
+      "game": "fgo",
+      "title": "「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ピックアップ4召喚」！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-11-18T09:00:00Z",
+      "end": "2026-12-02T03:59:00Z",
+      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
+      "url": "https://news.fate-go.jp/2026/11/2026gudaguda_pu4/"
     },
     {
       "id": "starrail-1403",
@@ -680,7 +334,7 @@
       "url": ""
     },
     {
-      "id": "fgo-d0d126aa5e",
+      "id": "fgo-a1633d8f76",
       "game": "fgo",
       "title": "「物々交換」のラインナップについて(2026年11月公開分)",
       "cat": "other",
@@ -689,17 +343,6 @@
       "end": "2026-12-02T14:59:00Z",
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
       "url": "https://news.fate-go.jp/2026/11/angelic_bazaar/"
-    },
-    {
-      "id": "arknights-d670f45a33",
-      "game": "arknights",
-      "title": "7日目：モジュールデータ × 1、アーツ学Ⅱ × 20",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-23T07:00:00Z",
-      "end": "2026-12-02T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5160"
     },
     {
       "id": "pjsekai-gacha-4067",
@@ -713,53 +356,20 @@
       "url": ""
     },
     {
-      "id": "nyanko-10b10d4dd2",
-      "game": "nyanko",
-      "title": "襲い来る暴風たちに立ち向かえ！暴風ステージが次々登場する「サイクロン祭」を開催！",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-11-20T02:00:00Z",
-      "end": "2026-12-04T01:59:00Z",
-      "image": "https://battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261126_14th-event/"
-    },
-    {
-      "id": "fgo-3bcd1a6267",
-      "game": "fgo",
-      "title": "『劇場アニメーション「魔法使いの夜」公開記念キャンペーン』開催！",
-      "cat": "campaign",
+      "id": "granblue-35c103848a",
+      "game": "granblue",
+      "title": "レジェンドフェス開催＆新キャラクタークリスマスバージョン「ラー」「ヴァイト」紹介のお知らせ",
+      "cat": "gacha",
       "reward": false,
-      "start": "2026-11-20T09:00:00Z",
-      "end": "2026-12-04T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/mahoyo_cp/"
+      "start": "2026-11-30T03:00:00Z",
+      "end": "2026-12-03T09:59:00Z",
+      "image": "",
+      "url": "https://granbluefantasy.com/ja/news/9796/"
     },
     {
-      "id": "fgo-95670cf3de",
+      "id": "fgo-96b44fba5e",
       "game": "fgo",
-      "title": "【「冠位戴冠戦：Berserker」ストーム･ポッド消費0！キャンペーン】",
-      "cat": "campaign",
-      "reward": false,
-      "start": "2026-11-27T09:00:00Z",
-      "end": "2026-12-04T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/2026_grand_berserker_saber_archer_lancer/"
-    },
-    {
-      "id": "fgo-a86befea59",
-      "game": "fgo",
-      "title": "『劇場アニメーション「魔法使いの夜」公開記念キャンペーン』開催！",
-      "cat": "campaign",
-      "reward": false,
-      "start": "2026-11-27T09:00:00Z",
-      "end": "2026-12-04T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/mahoyo_cp/"
-    },
-    {
-      "id": "fgo-ba245c7c3f",
-      "game": "fgo",
-      "title": "『劇場アニメーション「魔法使いの夜」公開記念 ピックアップ召喚』期間",
+      "title": "『劇場アニメーション「魔法使いの夜」公開記念 ピックアップ召喚』！",
       "cat": "gacha",
       "reward": false,
       "start": "2026-11-20T09:00:00Z",
@@ -768,29 +378,18 @@
       "url": "https://news.fate-go.jp/2026/11/mahoyo_cp_pu/"
     },
     {
-      "id": "monst-cbdcb1e2ea",
-      "game": "monst",
-      "title": "【無職転生×モンスト】コラボイベントが11/15より開催！｜ミッション挑戦可能期間",
+      "id": "fgo-c08e0b900b",
+      "game": "fgo",
+      "title": "『劇場アニメーション「魔法使いの夜」公開記念キャンペーン』開催！",
       "cat": "campaign",
       "reward": false,
-      "start": "2026-11-27T03:00:00Z",
-      "end": "2026-12-04T18:59:00Z",
-      "image": "https://www.monster-strike.com/assets_mt/upload/hfagha20261112.png",
-      "url": "https://www.monster-strike.com/news/20261112_2.html"
+      "start": "2026-11-20T09:00:00Z",
+      "end": "2026-12-04T03:59:00Z",
+      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
+      "url": "https://news.fate-go.jp/2026/11/mahoyo_cp/"
     },
     {
-      "id": "pad-1101b4a0f5",
-      "game": "pad",
-      "title": "期間中、魔法石ショップにて「魔法少女まどか☆マギカ」コラボのセット商品を販売！",
-      "cat": "shop",
-      "reward": false,
-      "start": "2026-11-27T01:00:00Z",
-      "end": "2026-12-05T00:59:00Z",
-      "image": "https://pad.gungho.jp/member/collabo/madoka-magica/2611/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/collabo/madoka-magica/2611/"
-    },
-    {
-      "id": "pad-1bc9115182",
+      "id": "pad-911a6e10ef",
       "game": "pad",
       "title": "魔法少女まどか☆マギカ×パズドラ コラボ実施！",
       "cat": "collab",
@@ -801,20 +400,42 @@
       "url": "https://pad.gungho.jp/member/collabo/madoka-magica/2611/"
     },
     {
-      "id": "monst-52131e1390",
+      "id": "monst-abf45907f5",
       "game": "monst",
-      "title": "さらに、魔力総量に応じてコラボ限定ボイスセットなどの報酬もゲットできる！",
+      "title": "【無職転生×モンスト】コラボイベントが11/15より開催！",
       "cat": "collab",
-      "reward": false,
-      "start": "2026-11-15T03:00:00Z",
+      "reward": true,
+      "start": "2026-11-14T19:00:00Z",
       "end": "2026-12-05T18:59:00Z",
       "image": "https://www.monster-strike.com/assets_mt/upload/hfagha20261112.png",
-      "url": "https://www.monster-strike.com/news/20261112_2.html"
+      "url": "https://www.monster-strike.com/news/20261112_2.html",
+      "deadlines": [
+        {
+          "label": "ログインスタンプ開催期間",
+          "end": "2026-11-30T18:59:00Z"
+        },
+        {
+          "label": "」やコラボ限定グッジョブもゲット！",
+          "end": "2026-12-01T18:59:00Z"
+        },
+        {
+          "label": "アプリ内から本キャンペーンに参加すると、「獣竜玉」1個がもらえる！",
+          "end": "2026-12-02T02:29:00Z"
+        },
+        {
+          "label": "特定のコラボキャラクターがピックアップされて排出確率が超UPするガチャも11月17日（火）より開催！",
+          "end": "2026-12-02T02:59:00Z"
+        },
+        {
+          "label": "ミッション挑戦可能期間",
+          "end": "2026-12-04T18:59:00Z"
+        }
+      ]
     },
     {
-      "id": "monst-ec5cab7f87",
+      "id": "monst-3113c25ba0",
       "game": "monst",
-      "title": "「絶級トーナメント」が11/26 12時より期間限定で登場！｜」へ挑戦できるように！",
+      "title": "「絶級トーナメント」が11/26 12時より期間限定で登場！",
       "cat": "ranked",
       "reward": false,
       "start": "2026-11-26T03:00:00Z",
@@ -823,10 +444,10 @@
       "url": "https://www.monster-strike.com/news/20261124_2.html"
     },
     {
-      "id": "pokemongo-3948f55065",
+      "id": "pokemongo-8f47d661a1",
       "game": "pokemongo",
-      "title": "「特別な交換」が1日に3回まで可能",
-      "cat": "other",
+      "title": "あのエージェントポケモンがビッグに登場。「キョダイマックスインテレオン」の「マックスバトルデイ」をお楽しみに！",
+      "cat": "event",
       "reward": false,
       "start": "2026-12-05T00:00:00Z",
       "end": "2026-12-06T04:00:00Z",
@@ -834,7 +455,7 @@
       "url": "https://pokemongo.com/ja/news/gigantamax-inteleon-max-battle-day-2026"
     },
     {
-      "id": "granblue-94d31ee3e8",
+      "id": "granblue-2a95e11982",
       "game": "granblue",
       "title": "イベント「偶像にさよならを」開催のお知らせ",
       "cat": "event",
@@ -843,61 +464,6 @@
       "end": "2026-12-06T11:59:00Z",
       "image": "",
       "url": "https://granbluefantasy.com/ja/news/9795/"
-    },
-    {
-      "id": "arknights-553d840265",
-      "game": "arknights",
-      "title": "アークナイツ × モンスターハンター コラボ開催！",
-      "cat": "collab",
-      "reward": false,
-      "start": "2026-11-16T07:00:00Z",
-      "end": "2026-12-06T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5088"
-    },
-    {
-      "id": "arknights-7a5f5498fc",
-      "game": "arknights",
-      "title": "「ポジションサッカー選手権」",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-23T07:00:00Z",
-      "end": "2026-12-06T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5160"
-    },
-    {
-      "id": "arknights-9ea8ccf78f",
-      "game": "arknights",
-      "title": "「摘芳霧」 ヴェトチキ専用コーデ",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-23T07:00:00Z",
-      "end": "2026-12-06T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5160"
-    },
-    {
-      "id": "arknights-e255fcb273",
-      "game": "arknights",
-      "title": "「寄遥思」 ルトナダ専用コーデ",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-23T07:00:00Z",
-      "end": "2026-12-06T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5160"
-    },
-    {
-      "id": "arknights-ff4e23d6b0",
-      "game": "arknights",
-      "title": "2026年11月16日（月）16:00 ~ 2026年11月30日（月）3:59",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-16T07:00:00Z",
-      "end": "2026-12-06T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5088"
     },
     {
       "id": "pjsekai-gacha-4057",
@@ -920,6 +486,17 @@
       "end": "2026-12-06T19:59:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/06/22/490f59b949e687a935478a003e28c117_1443940804650453083_transformed.png",
       "url": ""
+    },
+    {
+      "id": "umamusume-abd75dbf74",
+      "game": "umamusume",
+      "title": "「1日1回限定割引ガチャ」連続発生チャンスキャンペーン開催！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-11-30T03:00:00Z",
+      "end": "2026-12-06T19:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3559/Thumbnail/banner_21560002.png?c=20261124120956",
+      "url": "https://umamusume.jp/news/detail?id=3559"
     },
     {
       "id": "genshin-20663",
@@ -955,32 +532,10 @@
       "url": ""
     },
     {
-      "id": "pokemongo-54fc927bad",
+      "id": "pokemongo-bc9e74e995",
       "game": "pokemongo",
       "title": "『Pokémon GO』の「熱帯楽園」イベントで南国気分を味わおう！",
       "cat": "event",
-      "reward": false,
-      "start": "2026-12-04T01:00:00Z",
-      "end": "2026-12-07T11:00:00Z",
-      "image": "",
-      "url": "https://pokemongo.com/ja/news/tropical-paradise-2026"
-    },
-    {
-      "id": "pokemongo-90305ee7e4",
-      "game": "pokemongo",
-      "title": "『Pokémon GO』の「熱帯楽園」イベントで南国気分を味わおう！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-01T01:00:00Z",
-      "end": "2026-12-07T11:00:00Z",
-      "image": "",
-      "url": "https://pokemongo.com/ja/news/tropical-paradise-2026"
-    },
-    {
-      "id": "pokemongo-ff7333fc55",
-      "game": "pokemongo",
-      "title": "『Pokémon GO』の「熱帯楽園」イベントで南国気分を味わおう！｜GOパス：熱帯楽園",
-      "cat": "shop",
       "reward": false,
       "start": "2026-12-01T01:00:00Z",
       "end": "2026-12-07T11:00:00Z",
@@ -997,39 +552,6 @@
       "end": "2026-12-07T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/26/d427dd0a853f2b3a3c3c118f342f2510_7456238920323524881_transformed.png",
       "url": ""
-    },
-    {
-      "id": "monst-d78f69a080",
-      "game": "monst",
-      "title": "」などの報酬ゲットを目指そう！",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-11-21T03:00:00Z",
-      "end": "2026-12-08T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261119_1.html"
-    },
-    {
-      "id": "monst-37098dd486",
-      "game": "monst",
-      "title": "ユーザーランクアップのチャンス！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-01T15:00:00Z",
-      "end": "2026-12-08T14:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_2.html"
-    },
-    {
-      "id": "monst-ba6344da3c",
-      "game": "monst",
-      "title": "「英雄の神殿」の「スペシャル報酬」で、「ノーコンテニュー報酬」からわくわくの実が2個必ず排出！",
-      "cat": "other",
-      "reward": false,
-      "start": "2026-12-06T15:00:00Z",
-      "end": "2026-12-08T14:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_2.html"
     },
     {
       "id": "pjsekai-gacha-4074",
@@ -1065,48 +587,15 @@
       "url": "https://bluearchive.jp/news/newsJump"
     },
     {
-      "id": "monst-afb08bb706",
-      "game": "monst",
-      "title": "また、期間中はパワー未発生のスポットがなくなります！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-01T19:00:00Z",
-      "end": "2026-12-08T18:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_2.html"
-    },
-    {
-      "id": "bluearchive-14ae8443dd",
+      "id": "bluearchive-d3584c5bea",
       "game": "bluearchive",
-      "title": "【イベント】「踊らされし芸術～象牙の塔と招かれざる客～」紹介",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-25T07:00:00Z",
-      "end": "2026-12-09T01:59:00Z",
-      "image": "",
-      "url": "https://bluearchive.jp/news/newsJump"
-    },
-    {
-      "id": "bluearchive-72f7d3b075",
-      "game": "bluearchive",
-      "title": "ピックアップ生徒：★3「ウララ」",
+      "title": "ピックアップ募集紹介：★3「マナミ」、★3「ウララ」",
       "cat": "gacha",
       "reward": false,
       "start": "2026-11-25T07:00:00Z",
       "end": "2026-12-09T01:59:00Z",
       "image": "",
       "url": "https://bluearchive.jp/news/newsJump"
-    },
-    {
-      "id": "fgo-d707e79ef6",
-      "game": "fgo",
-      "title": "【「冠位戴冠戦：Saber」ストーム･ポッド消費0！キャンペーン】",
-      "cat": "campaign",
-      "reward": false,
-      "start": "2026-12-02T09:00:00Z",
-      "end": "2026-12-09T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/2026_grand_berserker_saber_archer_lancer/"
     },
     {
       "id": "pjsekai-event-228",
@@ -1131,17 +620,6 @@
       "url": "https://news.fate-go.jp/2026/11/1111nico/"
     },
     {
-      "id": "nyanko-80d1b58818",
-      "game": "nyanko",
-      "title": "「にゃんこスロットⅡ」2回目開催期間（予定）",
-      "cat": "campaign",
-      "reward": true,
-      "start": "2026-11-26T02:00:00Z",
-      "end": "2026-12-09T14:59:00Z",
-      "image": "https://battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261126_14th-event/"
-    },
-    {
       "id": "pjsekai-gacha-4046",
       "game": "pjsekai",
       "title": "[Vivid BAD SQUAD]★4メンバー確定ガチャ",
@@ -1153,95 +631,67 @@
       "url": ""
     },
     {
-      "id": "arknights-38a606c960",
+      "id": "arknights-b73336e9f9",
       "game": "arknights",
-      "title": "2026年11月23日（月）16:00 ~ 2026年12月7日（月）3:59",
+      "title": "「ポジションサッカー選手権」",
       "cat": "event",
       "reward": true,
       "start": "2026-11-23T07:00:00Z",
       "end": "2026-12-09T18:59:00Z",
       "image": "",
-      "url": "https://www.arknights.jp/news/5160"
+      "url": "https://www.arknights.jp/news/5160",
+      "deadlines": [
+        {
+          "label": "7日目：モジュールデータ × 1、アーツ学Ⅱ × 20",
+          "end": "2026-12-02T18:59:00Z"
+        },
+        {
+          "label": "",
+          "end": "2026-12-06T18:59:00Z"
+        }
+      ]
     },
     {
-      "id": "arknights-a741ff26c2",
-      "game": "arknights",
-      "title": "アークナイツ × モンスターハンター 復刻開催！｜★1 テラ大陸調査団",
-      "cat": "rerun",
-      "reward": false,
-      "start": "2026-11-30T07:00:00Z",
-      "end": "2026-12-09T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5221"
-    },
-    {
-      "id": "arknights-d748f9e08a",
-      "game": "arknights",
-      "title": "アークナイツ × モンスターハンター 復刻開催！｜アイルーの受付カウンター",
-      "cat": "rerun",
-      "reward": false,
-      "start": "2026-11-30T07:00:00Z",
-      "end": "2026-12-09T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5221"
-    },
-    {
-      "id": "arknights-e67c897c36",
-      "game": "arknights",
-      "title": "アークナイツ × モンスターハンター 復刻開催！｜蒼暮山地",
-      "cat": "rerun",
-      "reward": false,
-      "start": "2026-11-30T07:00:00Z",
-      "end": "2026-12-09T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5221"
-    },
-    {
-      "id": "monst-47e4036a1a",
+      "id": "monst-adbae591f1",
       "game": "monst",
-      "title": "「彩・獣神祭」11/7より開催！新限定キャラ「マクスウェル」登場！｜ミッション挑戦可能期間",
-      "cat": "campaign",
+      "title": "「彩・獣神祭」11/7より開催！新限定キャラ「マクスウェル」登場！",
+      "cat": "gacha",
       "reward": false,
-      "start": "2026-11-07T03:00:00Z",
+      "start": "2026-11-06T15:00:00Z",
       "end": "2026-12-09T18:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
       "url": "https://www.monster-strike.com/news/20261105_3.html"
     },
     {
-      "id": "monst-03c3e9a13b",
+      "id": "monst-1ef1d3d083",
       "game": "monst",
-      "title": "「禁忌の獄」「禁忌の獄〜深淵〜」が11/21 12時より登場！ミッションクリアで「★6確定ガチャ」も！｜ミッション挑戦可能期間",
-      "cat": "campaign",
-      "reward": false,
+      "title": "「禁忌の獄」「禁忌の獄〜深淵〜」が11/21 12時より登場！ミッションクリアで「★6確定ガチャ」も！",
+      "cat": "endgame",
+      "reward": true,
       "start": "2026-11-21T03:00:00Z",
       "end": "2026-12-10T02:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261119_1.html"
+      "url": "https://www.monster-strike.com/news/20261119_1.html",
+      "deadlines": [
+        {
+          "label": "」などの報酬ゲットを目指そう！",
+          "end": "2026-12-08T02:59:00Z"
+        }
+      ]
     },
     {
-      "id": "nyanko-0e2a358908",
-      "game": "nyanko",
-      "title": "大量の経験値をゲット！「超ゲリ経験値スペシャル」開催！",
-      "cat": "other",
+      "id": "umamusume-e692c040bc",
+      "game": "umamusume",
+      "title": "「Cygames WebStore」にて覚醒Lv6/7追加記念キャンペーン商品の販売開始！",
+      "cat": "shop",
       "reward": false,
-      "start": "2026-11-12T02:00:00Z",
-      "end": "2026-12-11T01:59:00Z",
-      "image": "https://battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261126_14th-event/"
+      "start": "2026-11-30T03:00:00Z",
+      "end": "2026-12-10T19:59:00Z",
+      "image": "",
+      "url": "https://umamusume.jp/news/detail?id=3564"
     },
     {
-      "id": "nyanko-dee23e0bb1",
-      "game": "nyanko",
-      "title": "ガマトト探検隊に経験値をいつもより多くゲットできるエリア「XP超収穫祭（初級・中級・上級・超上級）」登場！",
-      "cat": "other",
-      "reward": true,
-      "start": "2026-11-27T02:00:00Z",
-      "end": "2026-12-11T01:59:00Z",
-      "image": "https://battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261126_14th-event/"
-    },
-    {
-      "id": "umamusume-a5c08c61c7",
+      "id": "umamusume-2d915e0d1a",
       "game": "umamusume",
       "title": "ストーリーイベント「寒星、灯るインバリアント」開催決定！",
       "cat": "event",
@@ -1250,6 +700,45 @@
       "end": "2026-12-11T02:59:00Z",
       "image": "https://prd-info-umamusume.akamaized.net/announce/3582/Thumbnail/banner_EV_20261129_011.png?c=20261125174711",
       "url": "https://umamusume.jp/news/detail?id=3582"
+    },
+    {
+      "id": "umamusume-935a9fb824",
+      "game": "umamusume",
+      "title": "「覚醒Lv6/7追加記念キャンペーン」開催！",
+      "cat": "campaign",
+      "reward": true,
+      "start": "2026-11-30T03:00:00Z",
+      "end": "2026-12-11T02:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3563/Thumbnail/banner_216600001.png?c=20261124121024",
+      "url": "https://umamusume.jp/news/detail?id=3563",
+      "deadlines": [
+        {
+          "label": "覚醒Lv6/7追加ウマ娘引換券付きジュエル 700個",
+          "end": "2026-12-10T19:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "umamusume-94b91c23e3",
+      "game": "umamusume",
+      "title": "育成ウマ娘&サポートカード新登場！ピックアップガチャ開催！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-11-30T03:00:00Z",
+      "end": "2026-12-11T02:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3567/Thumbnail/announce_banner_3486.png?c=20261124120339",
+      "url": "https://umamusume.jp/news/detail?id=3567"
+    },
+    {
+      "id": "umamusume-f6b023fa6c",
+      "game": "umamusume",
+      "title": "★3確定クリスマスガチャ開催！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-11-30T03:00:00Z",
+      "end": "2026-12-11T02:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3562/Thumbnail/announce_banner_5253.png?c=20261124114741",
+      "url": "https://umamusume.jp/news/detail?id=3562"
     },
     {
       "id": "pjsekai-gacha-4073",
@@ -1263,95 +752,24 @@
       "url": ""
     },
     {
-      "id": "nyanko-2e92d71843",
-      "game": "nyanko",
-      "title": "開催期間は2026年11月12日（木）11:00 ～ 2027年3月16日（火）10:59予定！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-28T02:00:00Z",
-      "end": "2026-12-12T01:59:00Z",
-      "image": "https://battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261126_14th-event/"
-    },
-    {
-      "id": "fgo-38afcd62e1",
-      "game": "fgo",
-      "title": "【「冠位戴冠戦：Archer」ストーム･ポッド消費0！キャンペーン】",
-      "cat": "campaign",
-      "reward": false,
-      "start": "2026-12-06T09:00:00Z",
-      "end": "2026-12-13T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/2026_grand_berserker_saber_archer_lancer/"
-    },
-    {
-      "id": "monst-fcd01ac15c",
-      "game": "monst",
-      "title": "メダルやマジックストーンを集めるチャンス！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-08T15:00:00Z",
-      "end": "2026-12-13T14:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_2.html"
-    },
-    {
-      "id": "arknights-0b6e9771e2",
+      "id": "arknights-6d37897135",
       "game": "arknights",
-      "title": "「街へ飛び出せ」 テラ大陸調査団専用コーデ",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-11-16T07:00:00Z",
-      "end": "2026-12-13T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5088"
-    },
-    {
-      "id": "arknights-1859c24219",
-      "game": "arknights",
-      "title": "アークナイツ × モンスターハンター コラボ開催！｜合成玉 × 200",
+      "title": "アークナイツ × モンスターハンター コラボ開催！",
       "cat": "collab",
       "reward": true,
       "start": "2026-11-16T07:00:00Z",
       "end": "2026-12-13T18:59:00Z",
       "image": "",
-      "url": "https://www.arknights.jp/news/5088"
+      "url": "https://www.arknights.jp/news/5088",
+      "deadlines": [
+        {
+          "label": "",
+          "end": "2026-12-06T18:59:00Z"
+        }
+      ]
     },
     {
-      "id": "arknights-3ec4bd65a0",
-      "game": "arknights",
-      "title": "アークナイツ × モンスターハンター コラボ開催！｜★5特訓装置 × 2",
-      "cat": "collab",
-      "reward": true,
-      "start": "2026-11-16T07:00:00Z",
-      "end": "2026-12-13T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5088"
-    },
-    {
-      "id": "arknights-4594fcda51",
-      "game": "arknights",
-      "title": "「キャンプの時間ニャ！」 ロドス隠密隊専用コーデ",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-16T07:00:00Z",
-      "end": "2026-12-13T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5088"
-    },
-    {
-      "id": "arknights-502544a2d8",
-      "game": "arknights",
-      "title": "アークナイツ × モンスターハンター コラボ開催！｜龍門幣 × 700,000",
-      "cat": "collab",
-      "reward": true,
-      "start": "2026-11-16T07:00:00Z",
-      "end": "2026-12-13T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5088"
-    },
-    {
-      "id": "arknights-7aa2b8e662",
+      "id": "arknights-6e64c53315",
       "game": "arknights",
       "title": "アークナイツ × モンスターハンター 復刻開催！",
       "cat": "rerun",
@@ -1359,62 +777,13 @@
       "start": "2026-11-30T07:00:00Z",
       "end": "2026-12-13T18:59:00Z",
       "image": "",
-      "url": "https://www.arknights.jp/news/5221"
-    },
-    {
-      "id": "arknights-945db1e66b",
-      "game": "arknights",
-      "title": "★5 レウスSノイルホーン（期間限定）",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-30T07:00:00Z",
-      "end": "2026-12-13T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5221"
-    },
-    {
-      "id": "arknights-c0a90ffb19",
-      "game": "arknights",
-      "title": "アークナイツ × モンスターハンター コラボ開催！｜★5特訓招待状 × 2",
-      "cat": "collab",
-      "reward": false,
-      "start": "2026-11-16T07:00:00Z",
-      "end": "2026-12-13T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5088"
-    },
-    {
-      "id": "arknights-c7876bf002",
-      "game": "arknights",
-      "title": "アークナイツ × モンスターハンター 復刻開催！｜アーツ学Ⅰ × 10",
-      "cat": "rerun",
-      "reward": false,
-      "start": "2026-11-30T07:00:00Z",
-      "end": "2026-12-13T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5221"
-    },
-    {
-      "id": "arknights-e01ad10ec9",
-      "game": "arknights",
-      "title": "購買部のインテリアショップにて、人気シリーズ「紅葉そよぐ旅籠屋」の一部が復刻入荷！",
-      "cat": "shop",
-      "reward": false,
-      "start": "2026-11-30T07:00:00Z",
-      "end": "2026-12-13T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5221"
-    },
-    {
-      "id": "arknights-ffcc5cd998",
-      "game": "arknights",
-      "title": "プロファイルテーマ「一狩りいくニャ！」 × 1",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-11-16T07:00:00Z",
-      "end": "2026-12-13T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5088"
+      "url": "https://www.arknights.jp/news/5221",
+      "deadlines": [
+        {
+          "label": "蒼暮山地",
+          "end": "2026-12-09T18:59:00Z"
+        }
+      ]
     },
     {
       "id": "genshin-21974",
@@ -1461,21 +830,27 @@
       "url": ""
     },
     {
-      "id": "pokemongo-616252807b",
-      "game": "pokemongo",
-      "title": "『Pokémon Champions』コラボイベント",
-      "cat": "collab",
+      "id": "umamusume-b6f151fad0",
+      "game": "umamusume",
+      "title": "ストーリーイベント「寒星、灯るインバリアント」開催！",
+      "cat": "event",
       "reward": false,
-      "start": "2026-12-08T01:00:00Z",
-      "end": "2026-12-14T11:00:00Z",
-      "image": "",
-      "url": "https://pokemongo.com/ja/news/pokemon-champions-celebration-event-2026"
+      "start": "2026-11-30T03:00:00Z",
+      "end": "2026-12-14T02:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3583/Thumbnail/banner_EV_20261130_011.png?c=20261125175035",
+      "url": "https://umamusume.jp/news/detail?id=3583",
+      "deadlines": [
+        {
+          "label": "11/30 12:00から、ストーリーイベント「寒星、灯るインバリアント」を開催中です！",
+          "end": "2026-12-11T02:59:00Z"
+        }
+      ]
     },
     {
-      "id": "pokemongo-875dc13043",
+      "id": "pokemongo-910798ced3",
       "game": "pokemongo",
-      "title": "GOパス：コラボセレブレーションイベント",
-      "cat": "shop",
+      "title": "『Pokémon Champions』コラボイベント開催！",
+      "cat": "collab",
       "reward": false,
       "start": "2026-12-08T01:00:00Z",
       "end": "2026-12-14T11:00:00Z",
@@ -1503,17 +878,6 @@
       "end": "2026-12-14T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/6eee243f86d303c0978d5da20a526839_4347947823368352253_transformed.jpg",
       "url": ""
-    },
-    {
-      "id": "umamusume-58baa08387",
-      "game": "umamusume",
-      "title": "第17回「リーグ オブ ヒーローズ」特別賞品のお申込みについて",
-      "cat": "ranked",
-      "reward": false,
-      "start": "2026-12-01T03:00:00Z",
-      "end": "2026-12-15T02:59:00Z",
-      "image": "",
-      "url": "https://umamusume.jp/news/detail?id=3543"
     },
     {
       "id": "genshin-21970",
@@ -1582,17 +946,6 @@
       "url": ""
     },
     {
-      "id": "monst-f6b7fa5296",
-      "game": "monst",
-      "title": "「英雄の神殿」の「スペシャル報酬」で、「ノーコンテニュー報酬」からわくわくの実が2個必ず排出！",
-      "cat": "other",
-      "reward": false,
-      "start": "2026-12-13T15:00:00Z",
-      "end": "2026-12-15T14:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_2.html"
-    },
-    {
       "id": "genshin-abyss-202611",
       "game": "genshin",
       "title": "深境螺旋（今期の星報酬）",
@@ -1648,18 +1001,24 @@
       "url": ""
     },
     {
-      "id": "monst-ee2e09dd44",
-      "game": "monst",
-      "title": "【2026年もありがとう】冬のストライカー応援CP！10連ガチャ値引き券が登場！｜ミッション挑戦可能期間",
-      "cat": "campaign",
+      "id": "bluearchive-01d2264cd5",
+      "game": "bluearchive",
+      "title": "【イベント】「踊らされし芸術～象牙の塔と招かれざる客～」紹介",
+      "cat": "event",
       "reward": false,
-      "start": "2026-12-02T03:00:00Z",
-      "end": "2026-12-16T18:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_2.html"
+      "start": "2026-11-25T07:00:00Z",
+      "end": "2026-12-16T01:59:00Z",
+      "image": "",
+      "url": "https://bluearchive.jp/news/newsJump",
+      "deadlines": [
+        {
+          "label": "",
+          "end": "2026-12-09T01:59:00Z"
+        }
+      ]
     },
     {
-      "id": "fgo-757db0738d",
+      "id": "fgo-f806e4f5ae",
       "game": "fgo",
       "title": "『「冠位戴冠戦：Berserker」＆「冠位戴冠戦：Saber」＆「冠位戴冠戦：Archer」＆「冠位戴冠戦：Lancer」ストーム･ポッド消費0！キャンペーン』開催！",
       "cat": "campaign",
@@ -1667,84 +1026,66 @@
       "start": "2026-11-27T09:00:00Z",
       "end": "2026-12-17T03:59:00Z",
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/2026_grand_berserker_saber_archer_lancer/"
+      "url": "https://news.fate-go.jp/2026/11/2026_grand_berserker_saber_archer_lancer/",
+      "deadlines": [
+        {
+          "label": "【「冠位戴冠戦：Berserker」ストーム･ポッド消費0！キャンペーン】",
+          "end": "2026-12-04T03:59:00Z"
+        },
+        {
+          "label": "【「冠位戴冠戦：Saber」ストーム･ポッド消費0！キャンペーン】",
+          "end": "2026-12-09T03:59:00Z"
+        },
+        {
+          "label": "【「冠位戴冠戦：Archer」ストーム･ポッド消費0！キャンペーン】",
+          "end": "2026-12-13T03:59:00Z"
+        }
+      ]
     },
     {
-      "id": "fgo-c6c3f7738b",
-      "game": "fgo",
-      "title": "【「冠位戴冠戦：Lancer」ストーム･ポッド消費0！キャンペーン】",
-      "cat": "campaign",
-      "reward": false,
-      "start": "2026-12-10T09:00:00Z",
-      "end": "2026-12-17T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/2026_grand_berserker_saber_archer_lancer/"
-    },
-    {
-      "id": "monst-682f1392f1",
+      "id": "monst-555f277e8d",
       "game": "monst",
-      "title": "おひとり様1回限り、受け取りできます！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-02T03:00:00Z",
-      "end": "2026-12-17T14:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_2.html"
-    },
-    {
-      "id": "monst-4301bc0593",
-      "game": "monst",
-      "title": "期間限定イベント「モンストクリスマス2026」がスタート！｜期間限定イベント開催期間",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-12-02T03:00:00Z",
-      "end": "2026-12-18T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_4.html"
-    },
-    {
-      "id": "monst-7e217bdaf2",
-      "game": "monst",
-      "title": "1枚につき1回、オーブ40個でガチャが引けるように！",
+      "title": "【2026年もありがとう】冬のストライカー応援CP！10連ガチャ値引き券が登場！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-12-02T03:00:00Z",
-      "end": "2026-12-18T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_2.html"
-    },
-    {
-      "id": "monst-27d81c5da2",
-      "game": "monst",
-      "title": "メダルやマジックストーンを集めるチャンス！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-13T15:00:00Z",
-      "end": "2026-12-18T14:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_2.html"
-    },
-    {
-      "id": "monst-f5b97b8c9a",
-      "game": "monst",
-      "title": "また、期間中はパワー未発生のスポットがなくなります！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-08T19:00:00Z",
+      "start": "2026-12-01T15:00:00Z",
       "end": "2026-12-18T18:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_2.html"
-    },
-    {
-      "id": "monst-6db0a1e996",
-      "game": "monst",
-      "title": "「クラッシュトレジャー」開催期間",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-02T03:00:00Z",
-      "end": "2026-12-20T18:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_4.html"
+      "url": "https://www.monster-strike.com/news/20261126_2.html",
+      "deadlines": [
+        {
+          "label": "ユーザーランクアップのチャンス！",
+          "end": "2026-12-08T14:59:00Z"
+        },
+        {
+          "label": "また、期間中はパワー未発生のスポットがなくなります！",
+          "end": "2026-12-08T18:59:00Z"
+        },
+        {
+          "label": "メダルやマジックストーンを集めるチャンス！",
+          "end": "2026-12-13T14:59:00Z"
+        },
+        {
+          "label": "「英雄の神殿」の「スペシャル報酬」で、「ノーコンテニュー報酬」からわくわくの実が2個必ず排出！",
+          "end": "2026-12-15T14:59:00Z"
+        },
+        {
+          "label": "ミッション挑戦可能期間",
+          "end": "2026-12-16T18:59:00Z"
+        },
+        {
+          "label": "おひとり様1回限り、受け取りできます！",
+          "end": "2026-12-17T14:59:00Z"
+        },
+        {
+          "label": "1枚につき1回、オーブ40個でガチャが引けるように！",
+          "end": "2026-12-18T02:59:00Z"
+        },
+        {
+          "label": "メダルやマジックストーンを集めるチャンス！",
+          "end": "2026-12-18T14:59:00Z"
+        }
+      ]
     },
     {
       "id": "starrail-1452",
@@ -1758,48 +1099,15 @@
       "url": ""
     },
     {
-      "id": "monst-3793f1e779",
-      "game": "monst",
-      "title": "「破界の星墓」が12/1より期間限定で登場！本開催より新クエスト&一部階層が2グループに分かれて登場！｜」などの報酬をゲットできる！",
-      "cat": "endgame",
-      "reward": true,
-      "start": "2026-12-01T03:00:00Z",
-      "end": "2026-12-21T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_1.html"
-    },
-    {
-      "id": "umamusume-6cdec1dd1c",
+      "id": "umamusume-9624b76873",
       "game": "umamusume",
-      "title": "育成ウマ娘が新登場！セレクトピックアップ サポートカードガチャも開催！｜ウマ娘ストーリー解放期間",
+      "title": "オグリキャップ リバイバルピックアップ プリティーダービーガチャ開催！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-11-16T03:00:00Z",
+      "start": "2026-11-30T03:00:00Z",
       "end": "2026-12-21T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3547/Thumbnail/announce_banner_3484.png?c=20261111180734",
-      "url": "https://umamusume.jp/news/detail?id=3547"
-    },
-    {
-      "id": "umamusume-c55a3449a6",
-      "game": "umamusume",
-      "title": "デアリングタクト登場! プレミアム プリティーダービーガチャ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-16T03:00:00Z",
-      "end": "2026-12-21T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3547/Thumbnail/announce_banner_3484.png?c=20261111180734",
-      "url": "https://umamusume.jp/news/detail?id=3547"
-    },
-    {
-      "id": "pokemongo-a9d4c977a4",
-      "game": "pokemongo",
-      "title": "シーズン「うたた寝の途」では「選べるタイムチャレンジ」で探索を自由に楽しもう｜冒険するコースを選ぼう",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-15T01:00:00Z",
-      "end": "2026-12-21T11:00:00Z",
-      "image": "",
-      "url": "https://pokemongo.com/ja/news/choose-your-path-daydream-destinations-2026"
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3561/Thumbnail/announce_banner_3490.png?c=20261124120849",
+      "url": "https://umamusume.jp/news/detail?id=3561"
     },
     {
       "id": "bluearchive-de7916c60f",
@@ -1890,7 +1198,7 @@
       "url": ""
     },
     {
-      "id": "bluearchive-ead992482b",
+      "id": "bluearchive-b00b9dab00",
       "game": "bluearchive",
       "title": "【新規コンテンツ】「仮想適性試験BETA」について",
       "cat": "endgame",
@@ -1901,128 +1209,237 @@
       "url": "https://bluearchive.jp/news/newsJump"
     },
     {
-      "id": "monst-5b53fdd647",
+      "id": "monst-a56bb9280a",
       "game": "monst",
-      "title": "「破界の星墓」が12/1より期間限定で登場！本開催より新クエスト&一部階層が2グループに分かれて登場！｜ミッション挑戦可能期間",
-      "cat": "campaign",
-      "reward": false,
+      "title": "「破界の星墓」が12/1より期間限定で登場！本開催より新クエスト&一部階層が2グループに分かれて登場！",
+      "cat": "endgame",
+      "reward": true,
       "start": "2026-12-01T03:00:00Z",
       "end": "2026-12-23T02:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_1.html"
+      "url": "https://www.monster-strike.com/news/20261126_1.html",
+      "deadlines": [
+        {
+          "label": "」などの報酬をゲットできる！",
+          "end": "2026-12-21T02:59:00Z"
+        }
+      ]
     },
     {
-      "id": "umamusume-0113c67b3b",
-      "game": "umamusume",
-      "title": "トレーニングパス更新！",
-      "cat": "shop",
-      "reward": false,
-      "start": "2026-11-24T03:00:00Z",
-      "end": "2026-12-24T02:59:00Z",
-      "image": "",
-      "url": "https://umamusume.jp/news/detail?id=3552"
-    },
-    {
-      "id": "nyanko-a77ce31ce0",
+      "id": "nyanko-76998c7bf3",
       "game": "nyanko",
-      "title": "『にゃんこ大戦争』14周年記念イベント第2弾開催！ 「ネコカン」1014個以上が必ず当たる「にゃんこスロットⅡ」再び登場！｜14周年記念イベント開催期間",
+      "title": "『にゃんこ大戦争』14周年記念イベント第2弾開催！ 「ネコカン」1014個以上が必ず当たる「にゃんこスロットⅡ」再び登場！",
       "cat": "campaign",
       "reward": true,
       "start": "2026-11-12T02:00:00Z",
       "end": "2026-12-25T01:59:00Z",
       "image": "https://battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261126_14th-event/"
+      "url": "https://battlecats.club/news/game/20261126_14th-event/",
+      "deadlines": [
+        {
+          "label": "襲い来る暴風たちに立ち向かえ！暴風ステージが次々登場する「サイクロン祭」を開催！",
+          "end": "2026-12-04T01:59:00Z"
+        },
+        {
+          "label": "「にゃんこスロットⅡ」2回目開催期間（予定）",
+          "end": "2026-12-09T14:59:00Z"
+        },
+        {
+          "label": "大量の経験値をゲット！「超ゲリ経験値スペシャル」開催！",
+          "end": "2026-12-11T01:59:00Z"
+        },
+        {
+          "label": "開催期間は2026年11月12日（木）11:00 ～ 2027年3月16日（火）10:59予定！",
+          "end": "2026-12-12T01:59:00Z"
+        }
+      ]
     },
     {
-      "id": "nyanko-bf299ee917",
+      "id": "nyanko-0a749ea239",
       "game": "nyanko",
-      "title": "『にゃんこ大戦争』14周年記念イベント第1弾開催！ 「ネコカン」1014個以上が必ず当たる「にゃんこスロットⅡ」が登場！｜14周年記念イベント開催期間",
-      "cat": "campaign",
-      "reward": true,
-      "start": "2026-11-12T02:00:00Z",
-      "end": "2026-12-25T01:59:00Z",
-      "image": "https://battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261112_14th/"
-    },
-    {
-      "id": "nyanko-e284884688",
-      "game": "nyanko",
-      "title": "「レジェンドチケット」販売期間（予定）",
-      "cat": "shop",
-      "reward": false,
-      "start": "2026-11-27T02:00:00Z",
-      "end": "2026-12-25T01:59:00Z",
-      "image": "https://battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261126_14th-event/"
-    },
-    {
-      "id": "nyanko-63e15ba967",
-      "game": "nyanko",
-      "title": "「14周年記念ミッション」開催期間（予定）",
+      "title": "『にゃんこ大戦争』14周年記念イベント第1弾開催！ 「ネコカン」1014個以上が必ず当たる「にゃんこスロットⅡ」が登場！",
       "cat": "campaign",
       "reward": true,
       "start": "2026-11-12T02:00:00Z",
       "end": "2026-12-25T14:59:00Z",
       "image": "https://battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261112_14th/"
+      "url": "https://battlecats.club/news/game/20261112_14th/",
+      "deadlines": [
+        {
+          "label": "襲い来る暴風たちに立ち向かえ！暴風ステージが次々登場する「サイクロン祭」を開催！",
+          "end": "2026-12-04T01:59:00Z"
+        },
+        {
+          "label": "大量の経験値をゲット！「超ゲリ経験値スペシャル」開催！",
+          "end": "2026-12-11T01:59:00Z"
+        },
+        {
+          "label": "14周年記念イベント開催期間",
+          "end": "2026-12-25T01:59:00Z"
+        }
+      ]
     },
     {
-      "id": "fgo-3689ceb4e0",
+      "id": "nyanko-d56952d08e",
+      "game": "nyanko",
+      "title": "『にゃんこ大戦争』14周年記念イベント 「脱獄物語」開催決定のお知らせ",
+      "cat": "campaign",
+      "reward": true,
+      "start": "2026-11-12T02:00:00Z",
+      "end": "2026-12-25T14:59:00Z",
+      "image": "https://battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
+      "url": "https://battlecats.club/news/game/20261106_14th/"
+    },
+    {
+      "id": "fgo-6b5e7a1e8e",
       "game": "fgo",
-      "title": "『「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ ～史上最低の爆弾娘～」参加条件クリア応援キャンペーン』開催！｜アイテム使用期限",
+      "title": "『「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ ～史上最低の爆弾娘～」参加条件クリア応援キャンペーン』開催！",
       "cat": "campaign",
       "reward": false,
       "start": "2026-11-11T09:00:00Z",
       "end": "2026-12-31T14:59:00Z",
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/2026gudaguda_assist_participation_cp/"
+      "url": "https://news.fate-go.jp/2026/11/2026gudaguda_assist_participation_cp/",
+      "deadlines": [
+        {
+          "label": "",
+          "end": "2026-12-02T03:59:00Z"
+        }
+      ]
     },
     {
-      "id": "fgo-63e5db76e9",
+      "id": "fgo-bdd4dc7d32",
       "game": "fgo",
-      "title": "「星見のティーポット」使用期限",
+      "title": "「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ ～史上最低の爆弾娘～」開幕！",
       "cat": "event",
       "reward": true,
-      "start": "2026-11-14T10:00:00Z",
+      "start": "2026-11-11T11:00:00Z",
       "end": "2026-12-31T14:59:00Z",
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/10/2026gudaguda/"
+      "url": "https://news.fate-go.jp/2026/10/2026gudaguda/",
+      "deadlines": [
+        {
+          "label": "",
+          "end": "2026-12-02T03:59:00Z"
+        },
+        {
+          "label": "",
+          "end": "2026-12-09T03:59:00Z"
+        }
+      ]
     },
     {
-      "id": "pad-10ab79be20",
+      "id": "pad-c35723d18f",
       "game": "pad",
-      "title": "「大感謝祭ログインスタンプ」で魔法石100個ゲット！",
-      "cat": "campaign",
+      "title": "パズドラ大感謝祭",
+      "cat": "event",
       "reward": true,
       "start": "2026-10-31T19:00:00Z",
       "end": "2026-12-31T14:59:00Z",
       "image": "https://pad.gungho.jp/member/event/2610_pad_thanks/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/event/2610_pad_thanks/"
+      "url": "https://pad.gungho.jp/member/event/2610_pad_thanks/",
+      "deadlines": [
+        {
+          "label": "対象ダンジョン",
+          "end": "2026-12-06T14:59:00Z"
+        },
+        {
+          "label": "守霊の天体【超重力】",
+          "end": "2026-12-13T14:59:00Z"
+        },
+        {
+          "label": "「大感謝祭！一度きり超絶経験値」期間中2回実施！",
+          "end": "2026-12-15T14:59:00Z"
+        },
+        {
+          "label": "未知の新星【超重力】",
+          "end": "2026-12-20T14:59:00Z"
+        },
+        {
+          "label": "「動画視聴ボーナス」スタミナ回復が4回にアップ！",
+          "end": "2026-12-20T18:59:00Z"
+        }
+      ]
     },
     {
-      "id": "monst-c133d09838",
+      "id": "fgo-6b57f0dfb1",
+      "game": "fgo",
+      "title": "12月交換券(2026)で交換可能なアイテムについて",
+      "cat": "other",
+      "reward": false,
+      "start": "2026-11-30T15:00:00Z",
+      "end": "2026-12-31T18:59:00Z",
+      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
+      "url": "https://news.fate-go.jp/2026/11/1130medvk/",
+      "deadlines": [
+        {
+          "label": "12月交換券(2026)配布期間",
+          "end": "2026-12-31T14:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "monst-ce8de7d1cf",
       "game": "monst",
-      "title": "期間限定イベント「モンストクリスマス2026」がスタート！｜ルルネーヴェのグッジョブ",
+      "title": "【2026年12月のガチャギフト】★6キャラ1体確定10連ガチャがフレンドに贈れる！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-11-30T19:00:00Z",
+      "end": "2026-12-31T18:59:00Z",
+      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
+      "url": "https://www.monster-strike.com/news/20261130_1.html"
+    },
+    {
+      "id": "pad-b255c8d76d",
+      "game": "pad",
+      "title": "大感謝祭クエスト【後半】",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-11-30T15:00:00Z",
+      "end": "2026-12-31T18:59:00Z",
+      "image": "https://pad.gungho.jp/member/event/2611/img/top.jpg",
+      "url": "https://pad.gungho.jp/member/event/2611/",
+      "deadlines": [
+        {
+          "label": "-->",
+          "end": "2026-12-31T14:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "monst-2d73bc944e",
+      "game": "monst",
+      "title": "期間限定イベント「モンストクリスマス2026」がスタート！",
       "cat": "event",
       "reward": true,
       "start": "2026-12-01T19:00:00Z",
       "end": "2027-01-01T18:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_4.html"
+      "url": "https://www.monster-strike.com/news/20261126_4.html",
+      "deadlines": [
+        {
+          "label": "期間限定イベント開催期間",
+          "end": "2026-12-18T02:59:00Z"
+        },
+        {
+          "label": "「クラッシュトレジャー」開催期間",
+          "end": "2026-12-20T18:59:00Z"
+        }
+      ]
     },
     {
-      "id": "pokemongo-c3521a701c",
-      "game": "pokemongo",
-      "title": "「GOパス：12月」にはタマらないリワードが待っています！",
-      "cat": "shop",
-      "reward": false,
-      "start": "2027-01-01T15:00:00Z",
-      "end": "2027-01-03T14:59:00Z",
+      "id": "umamusume-2a6143b3c9",
+      "game": "umamusume",
+      "title": "『10回引く!』の10回目には、SSRサポートカードが確定で出現します！",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-01T03:00:00Z",
+      "end": "2027-01-04T02:59:00Z",
       "image": "",
-      "url": "https://pokemongo.com/ja/news/go-pass-december-2026"
+      "url": "https://umamusume.jp/news/detail?id=3568"
     },
     {
-      "id": "pokemongo-90cc80de64",
+      "id": "pokemongo-4745258066",
       "game": "pokemongo",
       "title": "「GOパス：12月」にはタマらないリワードが待っています！",
       "cat": "shop",
@@ -2030,7 +1447,78 @@
       "start": "2026-12-01T01:00:00Z",
       "end": "2027-01-05T01:00:00Z",
       "image": "",
-      "url": "https://pokemongo.com/ja/news/go-pass-december-2026"
+      "url": "https://pokemongo.com/ja/news/go-pass-december-2026",
+      "deadlines": [
+        {
+          "label": "",
+          "end": "2027-01-03T14:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "umamusume-f9fc6d456d",
+      "game": "umamusume",
+      "title": "秋のGⅠキャンペーン第3弾 開催！",
+      "cat": "campaign",
+      "reward": true,
+      "start": "2026-11-30T03:00:00Z",
+      "end": "2027-01-05T02:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3570/Thumbnail/banner_CP_20261130_001.png?c=20261125181836",
+      "url": "https://umamusume.jp/news/detail?id=3570",
+      "deadlines": [
+        {
+          "label": "【チャンピオンズカップ応援の期間限定ミッション】",
+          "end": "2026-12-06T19:59:00Z"
+        },
+        {
+          "label": "「チャンピオンズカップ」記念プレゼント",
+          "end": "2026-12-13T02:59:00Z"
+        },
+        {
+          "label": "【阪神ジュベナイルフィリーズ応援の期間限定ミッション】",
+          "end": "2026-12-13T19:59:00Z"
+        },
+        {
+          "label": "【全日本2歳優駿応援の期間限定ミッション】",
+          "end": "2026-12-16T19:59:00Z"
+        },
+        {
+          "label": "「阪神ジュベナイルフィリーズ」記念プレゼント",
+          "end": "2026-12-20T02:59:00Z"
+        },
+        {
+          "label": "【朝日杯フューチュリティステークス応援の期間限定ミッション】",
+          "end": "2026-12-20T19:59:00Z"
+        },
+        {
+          "label": "「全日本2歳優駿」記念プレゼント",
+          "end": "2026-12-23T02:59:00Z"
+        },
+        {
+          "label": "【ホープフルステークス応援の期間限定ミッション】",
+          "end": "2026-12-26T19:59:00Z"
+        },
+        {
+          "label": "「朝日杯フューチュリティステークス」記念プレゼント",
+          "end": "2026-12-27T02:59:00Z"
+        },
+        {
+          "label": "【有馬記念応援の期間限定ミッション】",
+          "end": "2026-12-27T19:59:00Z"
+        },
+        {
+          "label": "【東京大賞典応援の期間限定ミッション】",
+          "end": "2026-12-29T19:59:00Z"
+        },
+        {
+          "label": "「ホープフルステークス」記念プレゼント",
+          "end": "2027-01-02T02:59:00Z"
+        },
+        {
+          "label": "「有馬記念」記念プレゼント",
+          "end": "2027-01-03T02:59:00Z"
+        }
+      ]
     },
     {
       "id": "pjsekai-gacha-4066",
@@ -2041,6 +1529,28 @@
       "start": "2026-11-20T03:00:00Z",
       "end": "2027-01-09T14:59:59Z",
       "image": "",
+      "url": ""
+    },
+    {
+      "id": "zzz-266",
+      "game": "zzz",
+      "title": "Ver.3.4期間限定チャンネル",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-11-30T04:10:00Z",
+      "end": "2027-01-12T06:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/26/b37fd809097eae961219fd7e1431b039_4470135621653435436_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "zzz-275",
+      "game": "zzz",
+      "title": "「上映御礼」イベント詳細",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-11-30T06:00:00Z",
+      "end": "2027-01-12T21:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/cb24dff310884c4c1dbe0b2b49d6fae3_3951941629296833686_transformed.png",
       "url": ""
     },
     {
@@ -2055,37 +1565,29 @@
       "url": ""
     },
     {
-      "id": "pokemongo-261ebefd59",
+      "id": "pokemongo-1a78bfbd77",
       "game": "pokemongo",
-      "title": "シーズン「うたた寝の途」では「選べるタイムチャレンジ」で探索を自由に楽しもう｜冒険するコースを選ぼう",
+      "title": "シーズン「うたた寝の途」では「選べるタイムチャレンジ」で探索を自由に楽しもう",
       "cat": "event",
       "reward": false,
-      "start": "2027-01-12T01:00:00Z",
-      "end": "2027-01-18T11:00:00Z",
-      "image": "",
-      "url": "https://pokemongo.com/ja/news/choose-your-path-daydream-destinations-2026"
-    },
-    {
-      "id": "pokemongo-53dff5752b",
-      "game": "pokemongo",
-      "title": "シーズン「うたた寝の途」では「選べるタイムチャレンジ」で探索を自由に楽しもう｜冒険するコースを選ぼう",
-      "cat": "event",
-      "reward": false,
-      "start": "2027-01-26T01:00:00Z",
-      "end": "2027-02-01T11:00:00Z",
-      "image": "",
-      "url": "https://pokemongo.com/ja/news/choose-your-path-daydream-destinations-2026"
-    },
-    {
-      "id": "pokemongo-5e14ba2d33",
-      "game": "pokemongo",
-      "title": "シーズン「うたた寝の途」では「選べるタイムチャレンジ」で探索を自由に楽しもう｜冒険するコースを選ぼう",
-      "cat": "event",
-      "reward": false,
-      "start": "2027-02-16T01:00:00Z",
+      "start": "2026-12-15T01:00:00Z",
       "end": "2027-02-21T11:00:00Z",
       "image": "",
-      "url": "https://pokemongo.com/ja/news/choose-your-path-daydream-destinations-2026"
+      "url": "https://pokemongo.com/ja/news/choose-your-path-daydream-destinations-2026",
+      "deadlines": [
+        {
+          "label": "冒険するコースを選ぼう",
+          "end": "2026-12-21T11:00:00Z"
+        },
+        {
+          "label": "冒険するコースを選ぼう",
+          "end": "2027-01-18T11:00:00Z"
+        },
+        {
+          "label": "冒険するコースを選ぼう",
+          "end": "2027-02-01T11:00:00Z"
+        }
+      ]
     }
   ]
 }
