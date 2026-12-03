@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T02:33:39Z",
+  "updatedAt": "2026-12-03T07:24:18Z",
   "failed": [],
   "categories": [
     {
@@ -130,72 +130,6 @@
   ],
   "events": [
     {
-      "id": "monst-4cc4cd1272",
-      "game": "monst",
-      "title": "【無職転生×モンスト】コラボイベント開催記念キャンペーンを実施！",
-      "cat": "campaign",
-      "reward": true,
-      "start": "2026-11-14T15:00:00Z",
-      "end": "2026-12-02T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261112_3.html"
-    },
-    {
-      "id": "fgo-a67d19bdcc",
-      "game": "fgo",
-      "title": "「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ ダイナマイト利休ピックアップ召喚」！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-16T09:00:00Z",
-      "end": "2026-12-02T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/2026gudaguda_pu3/"
-    },
-    {
-      "id": "fgo-f51a98bf59",
-      "game": "fgo",
-      "title": "「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ピックアップ4召喚」！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-18T09:00:00Z",
-      "end": "2026-12-02T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/2026gudaguda_pu4/"
-    },
-    {
-      "id": "starrail-1403",
-      "game": "starrail",
-      "title": "Ver.4.7イベント跳躍・その1",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-10T03:00:00Z",
-      "end": "2026-12-02T03:59:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/19/6969014bb60bedf905b67ce2dcc95cd3_1560631777017217825_transformed.png",
-      "url": ""
-    },
-    {
-      "id": "fgo-a1633d8f76",
-      "game": "fgo",
-      "title": "「物々交換」のラインナップについて(2026年11月公開分)",
-      "cat": "other",
-      "reward": false,
-      "start": "2026-11-04T15:00:00Z",
-      "end": "2026-12-02T14:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/angelic_bazaar/"
-    },
-    {
-      "id": "pjsekai-gacha-4067",
-      "game": "pjsekai",
-      "title": "ワールドコスチュームガチャ vol.7",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-24T03:00:00Z",
-      "end": "2026-12-03T02:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
       "id": "granblue-35c103848a",
       "game": "granblue",
       "title": "レジェンドフェス開催＆新キャラクタークリスマスバージョン「ラー」「ヴァイト」紹介のお知らせ",
@@ -240,6 +174,17 @@
       "url": "https://pad.gungho.jp/member/collabo/madoka-magica/2611/"
     },
     {
+      "id": "monst-317618b9c2",
+      "game": "monst",
+      "title": "ガチャ「オリエンタル・トラベラーズ」12/3より開催！10連ガチャ値引き券対象！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-03T03:00:00Z",
+      "end": "2026-12-05T02:59:00Z",
+      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
+      "url": "https://www.monster-strike.com/news/20261202_1.html"
+    },
+    {
       "id": "monst-abf45907f5",
       "game": "monst",
       "title": "【無職転生×モンスト】コラボイベントが11/15より開催！",
@@ -250,10 +195,6 @@
       "image": "https://www.monster-strike.com/assets_mt/upload/hfagha20261112.png",
       "url": "https://www.monster-strike.com/news/20261112_2.html",
       "deadlines": [
-        {
-          "label": "特定のコラボキャラクターがピックアップされて排出確率が超UPするガチャも11月17日（火）より開催！",
-          "end": "2026-12-02T02:59:00Z"
-        },
         {
           "label": "ミッション挑戦可能期間",
           "end": "2026-12-04T18:59:00Z"
@@ -270,6 +211,17 @@
       "end": "2026-12-06T02:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
       "url": "https://www.monster-strike.com/news/20261124_2.html"
+    },
+    {
+      "id": "monst-d37b419edb",
+      "game": "monst",
+      "title": "ガチャ「水の遊宴」12/4より開催！10連ガチャ値引き券対象！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-04T03:00:00Z",
+      "end": "2026-12-06T02:59:00Z",
+      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
+      "url": "https://www.monster-strike.com/news/20261203_1.html"
     },
     {
       "id": "pokemongo-8f47d661a1",
@@ -470,25 +422,10 @@
       "url": "https://www.arknights.jp/news/5160",
       "deadlines": [
         {
-          "label": "7日目：モジュールデータ × 1、アーツ学Ⅱ × 20",
-          "end": "2026-12-02T18:59:00Z"
-        },
-        {
           "label": "",
           "end": "2026-12-06T18:59:00Z"
         }
       ]
-    },
-    {
-      "id": "monst-adbae591f1",
-      "game": "monst",
-      "title": "「彩・獣神祭」11/7より開催！新限定キャラ「マクスウェル」登場！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-06T15:00:00Z",
-      "end": "2026-12-09T18:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261105_3.html"
     },
     {
       "id": "monst-1ef1d3d083",
@@ -517,17 +454,6 @@
       "end": "2026-12-10T19:59:00Z",
       "image": "",
       "url": "https://umamusume.jp/news/detail?id=3564"
-    },
-    {
-      "id": "umamusume-2d915e0d1a",
-      "game": "umamusume",
-      "title": "ストーリーイベント「寒星、灯るインバリアント」開催決定！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-30T03:00:00Z",
-      "end": "2026-12-11T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3582/Thumbnail/banner_EV_20261129_011.png?c=20261125174711",
-      "url": "https://umamusume.jp/news/detail?id=3582"
     },
     {
       "id": "umamusume-935a9fb824",
@@ -1141,6 +1067,34 @@
       "url": "https://battlecats.club/news/game/20261106_14th/"
     },
     {
+      "id": "umamusume-ce0d6d4072",
+      "game": "umamusume",
+      "title": "『「ウマ娘 プリティーダービー」×「Number」コラボキャンペーン第3弾』開催決定！",
+      "cat": "campaign",
+      "reward": true,
+      "start": "2026-12-10T03:00:00Z",
+      "end": "2026-12-28T02:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3588/Thumbnail/banner_CP_20261210_003.png?c=20261201125218",
+      "url": "https://umamusume.jp/news/detail?id=3588",
+      "deadlines": [
+        {
+          "label": "",
+          "end": "2026-12-27T19:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "pokemongo-9ee4745bb2",
+      "game": "pokemongo",
+      "title": "『Pokémon GO』の「ウィンターイベント」で、冬らしい出会いを楽しもう",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-22T01:00:00Z",
+      "end": "2026-12-28T11:00:00Z",
+      "image": "",
+      "url": "https://pokemongo.com/ja/news/winter-holiday-2026"
+    },
+    {
       "id": "granblue-46527ffe6f",
       "game": "granblue",
       "title": "これからの『グランブルーファンタジー』2026年12月号",
@@ -1172,10 +1126,6 @@
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
       "url": "https://news.fate-go.jp/2026/10/2026gudaguda/",
       "deadlines": [
-        {
-          "label": "",
-          "end": "2026-12-02T03:59:00Z"
-        },
         {
           "label": "",
           "end": "2026-12-09T03:59:00Z"
@@ -1339,7 +1289,7 @@
       "reward": true,
       "start": "2026-11-30T03:00:00Z",
       "end": "2027-01-05T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3570/Thumbnail/banner_CP_20261130_001.png?c=20261125181836",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3570/Thumbnail/banner_CP_20261130_001.png?c=20261202193145",
       "url": "https://umamusume.jp/news/detail?id=3570",
       "deadlines": [
         {
@@ -1397,6 +1347,17 @@
       ]
     },
     {
+      "id": "fgo-aebef191b5",
+      "game": "fgo",
+      "title": "「物々交換」のラインナップについて(2026年12月公開分)",
+      "cat": "other",
+      "reward": false,
+      "start": "2026-12-02T15:00:00Z",
+      "end": "2027-01-06T14:59:00Z",
+      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
+      "url": "https://news.fate-go.jp/2026/12/angelic_bazaar/"
+    },
+    {
       "id": "fgo-307adf5d68",
       "game": "fgo",
       "title": "アズライールの廟に新たな「地獄の試練」を開放！(2026年12月クエスト)",
@@ -1430,7 +1391,7 @@
       "title": "Ver.3.4「エリーファンド」詳細",
       "cat": "shop",
       "reward": false,
-      "start": "2026-11-30T19:20:00Z",
+      "start": "2026-12-01T08:20:00Z",
       "end": "2027-01-10T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/97718dc89a75f90815423dff0c729a84_8946172297554813192_transformed.png",
       "url": ""
@@ -1441,7 +1402,7 @@
       "title": "「放送開始」イベント詳細",
       "cat": "event",
       "reward": false,
-      "start": "2026-11-30T19:10:00Z",
+      "start": "2026-12-01T08:10:00Z",
       "end": "2027-01-11T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/118dc85c14af055671539f83bec09afd_7522411944539955206_transformed.png",
       "url": ""
@@ -1469,39 +1430,6 @@
       "url": ""
     },
     {
-      "id": "zzz-1357",
-      "game": "zzz",
-      "title": "「優秀なパートナー」新ボンプ登場",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-30T19:30:00Z",
-      "end": "2027-01-12T08:59:59Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/ccdfbbd43b77b82778b6c88abcc9c81a_5773368878838033543_transformed.png",
-      "url": ""
-    },
-    {
-      "id": "zzz-1366",
-      "game": "zzz",
-      "title": "「ポテンシャル予行・大侠と淑女」イベント詳細",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-30T19:40:00Z",
-      "end": "2027-01-12T08:59:59Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/51d790a2eb2ea829becd7a13223222b8_1107332104281401522_transformed.png",
-      "url": ""
-    },
-    {
-      "id": "zzz-1367",
-      "game": "zzz",
-      "title": "「エリーへの帰還 夢現の新生」イベント詳細",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-12-01T13:00:00Z",
-      "end": "2027-01-12T08:59:59Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/01/07a4b5758b17bd163c0deb081d120a51_1195672564159778621_transformed.png",
-      "url": ""
-    },
-    {
       "id": "arknights-23b9375c1d",
       "game": "arknights",
       "title": "キャリア決済キャンペーン",
@@ -1513,6 +1441,17 @@
       "url": "https://www.arknights.jp/news/5242"
     },
     {
+      "id": "zzz-1357",
+      "game": "zzz",
+      "title": "「優秀なパートナー」新ボンプ登場",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-01T08:30:00Z",
+      "end": "2027-01-12T21:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/ccdfbbd43b77b82778b6c88abcc9c81a_5773368878838033543_transformed.png",
+      "url": ""
+    },
+    {
       "id": "zzz-1359",
       "game": "zzz",
       "title": "Ver.3.4「ストア」新商品登場",
@@ -1521,6 +1460,28 @@
       "start": "2026-11-30T11:00:00Z",
       "end": "2027-01-12T21:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/0b7b512fe2dc9a6c862121d999cbf53b_3897085266849285797_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "zzz-1366",
+      "game": "zzz",
+      "title": "「ポテンシャル予行・大侠と淑女」イベント詳細",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-01T08:40:00Z",
+      "end": "2027-01-12T21:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/51d790a2eb2ea829becd7a13223222b8_1107332104281401522_transformed.png",
+      "url": ""
+    },
+    {
+      "id": "zzz-1367",
+      "game": "zzz",
+      "title": "「エリーへの帰還 夢現の新生」イベント詳細",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-02T02:00:00Z",
+      "end": "2027-01-12T21:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/01/07a4b5758b17bd163c0deb081d120a51_1195672564159778621_transformed.png",
       "url": ""
     },
     {
