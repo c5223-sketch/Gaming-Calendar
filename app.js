@@ -77,7 +77,7 @@ function saveSync() {
 function prunedTest() {
   if (!dataLoaded) return () => false;
   const ids = new Set(allEvents().map((e) => e.id));
-  return (key) => (key.startsWith('done:') || key.startsWith('hiddenEv:')) && !ids.has(key.slice(key.indexOf(':') + 1));
+  return (key) => (key.startsWith('done:') || key.startsWith('hiddenEv:')) && !ids.has(key.slice(key.indexOf(':') + 1).split('~')[0]);
 }
 
 const canonical = (entries) => JSON.stringify(Object.keys(entries).sort().map((k) => [k, entries[k].v, entries[k].t]));
@@ -163,7 +163,7 @@ function visibleEvents(now) {
       && !state.hiddenGames[e.game] && !state.hiddenEv[e.id]
       && state.cats[e.cat] !== false
       && (!state.rewardOnly || e.reward))
-    .sort((a, b) => nextDeadline(a, now).end - nextDeadline(b, now).end);
+    .sort((a, b) => nextDeadline(a, now, state.done).end - nextDeadline(b, now, state.done).end);
 }
 
 // Drop bookkeeping for events that no longer exist so storage does not grow forever.
@@ -172,7 +172,8 @@ function prune() {
   state.manual = state.manual.filter((m) => Date.parse(m.end) > now - 7 * DAY);
   const ids = new Set(allEvents().map((e) => e.id));
   for (const key of ['done', 'hiddenEv']) {
-    for (const id of Object.keys(state[key])) if (!ids.has(id)) delete state[key][id];
+    // done also holds "id~endMs" for deadlines completed inside an event.
+    for (const id of Object.keys(state[key])) if (!ids.has(id.split('~')[0])) delete state[key][id];
   }
   for (const k of Object.keys(state.notified)) {
     // Keys are "id:hours" or, for an earlier deadline inside an event, "id~endMs:hours".
@@ -213,7 +214,7 @@ function toast(msg) {
 }
 
 function googleCalendarUrl(ev) {
-  const next = nextDeadline(ev, Date.now());
+  const next = nextDeadline(ev, Date.now(), state.done);
   const end = next.end;
   const fmt = (ms) => new Date(ms).toISOString().replace(/[-:]|\.\d{3}/g, '');
   const params = new URLSearchParams({
@@ -252,7 +253,7 @@ function render() {
 
 function renderSummary(events, now) {
   const active = events.filter((e) => !state.done[e.id] && Date.parse(e.start) <= now);
-  const within = (hours) => active.filter((e) => nextDeadline(e, now).end - now <= hours * HOUR).length;
+  const within = (hours) => active.filter((e) => nextDeadline(e, now, state.done).end - now <= hours * HOUR).length;
   const tile = (n, label, cls) => h('div', { class: `stat ${n ? cls : ''}` }, h('b', null, String(n)), h('span', null, label));
   $('#summary').replaceChildren(
     tile(within(24), '24時間以内に終了', 'hot'),
@@ -305,7 +306,7 @@ function renderList(events, now) {
   ];
   const done = [];
   for (const e of events) {
-    const left = nextDeadline(e, now).end - now;
+    const left = nextDeadline(e, now, state.done).end - now;
     if (state.done[e.id]) done.push(e);
     else if (Date.parse(e.start) > now) groups[4].items.push(e);
     else if (left <= DAY) groups[0].items.push(e);
@@ -335,9 +336,12 @@ function card(ev, now) {
   const game = gameOf(ev.game);
   const start = Date.parse(ev.start);
   const end = Date.parse(ev.end);
-  const next = nextDeadline(ev, now);
+  const next = nextDeadline(ev, now, state.done);
   const upcoming = start > now;
   const isDone = !!state.done[ev.id];
+  // "Done" on an earlier deadline completes just that one; the card moves on to the next.
+  const doneDeadlines = Object.keys(state.done).filter((k) => k.startsWith(`${ev.id}~`));
+  const partial = !isDone && !upcoming && !next.last;
   const img = /^https:\/\//.test(ev.image || '')
     ? h('img', { class: 'thumb', src: ev.image, alt: '', loading: 'lazy', referrerpolicy: 'no-referrer', onerror: (e) => e.target.remove() })
     : null;
@@ -362,10 +366,17 @@ function card(ev, now) {
       h('button', {
         class: `btn small ${isDone ? '' : 'primary'}`,
         onclick: () => {
-          if (isDone) delete state.done[ev.id]; else state.done[ev.id] = 1;
+          if (isDone) delete state.done[ev.id];
+          else if (partial) { state.done[next.key] = 1; toast(`「${next.label || '記事内の期間'}」を完了にしました`); }
+          else state.done[ev.id] = 1;
           save(); render();
         },
-      }, isDone ? '未完了に戻す' : '完了'),
+      }, isDone ? '未完了に戻す' : partial ? 'この締切を完了' : '完了'),
+      !isDone && doneDeadlines.length > 0 && h('button', {
+        class: 'btn small ghost',
+        title: 'このイベント内で完了にした締切を、すべて未完了に戻します',
+        onclick: () => { for (const k of doneDeadlines) delete state.done[k]; save(); render(); },
+      }, `締切の完了を戻す（${doneDeadlines.length}）`),
       h('a', { class: 'btn small', href: googleCalendarUrl(ev), target: '_blank', rel: 'noopener' }, 'カレンダー'),
       h('button', {
         class: 'btn small ghost',

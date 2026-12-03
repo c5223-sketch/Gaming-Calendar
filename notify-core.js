@@ -14,15 +14,19 @@
 
   // An event that bundles several deadlines (one article = one event) counts down
   // to the next one that has not passed yet, so nothing inside it ends unnoticed.
-  // Returns { end (ms), label, last } where last = this is the event's final deadline.
-  function nextDeadline(ev, now) {
+  // Deadlines the user already completed (done["id~endMs"]) are skipped.
+  // Returns { end (ms), label, last, key } where last = this is the event's final deadline
+  // and key is what marks this deadline done.
+  function nextDeadline(ev, now, done) {
     const final = Date.parse(ev.end);
     for (const d of ev.deadlines || []) {
       const end = Date.parse(d.end);
-      if (end > now && end < final) return { end, label: d.label || '', last: false };
+      const key = deadlineKey(ev, end);
+      if (end > now && end < final && !(done && done[key])) return { end, label: d.label || '', last: false, key };
     }
-    return { end: final, label: '', last: true };
+    return { end: final, label: '', last: true, key: ev.id };
   }
+  const deadlineKey = (ev, endMs) => `${ev.id}~${endMs}`;
 
   // Returns { due: [{event, hours}], notified } where `notified` is the updated map.
   // Only the tightest newly-crossed threshold fires, so opening the app after a
@@ -37,14 +41,14 @@
       if (state.hiddenGames && state.hiddenGames[ev.game]) continue;
       if (state.cats && state.cats[ev.cat] === false) continue;
       if (state.rewardOnly && !ev.reward) continue;
-      const next = nextDeadline(ev, now);
+      const next = nextDeadline(ev, now, state.done);
       const left = next.end - now;
       if (left <= 0 || Date.parse(ev.start) > now) continue;
       const crossed = enabled.filter((h) => left <= h * HOUR);
       if (!crossed.length) continue;
       const tightest = Math.min(...crossed);
       // Each intermediate deadline gets its own reminders ("id~endMs:hours").
-      const key = next.last ? ev.id : `${ev.id}~${next.end}`;
+      const key = next.key;
       const fresh = !notified[`${key}:${tightest}`];
       for (const h of crossed) notified[`${key}:${h}`] = 1;
       if (fresh) due.push({ event: ev, hours: tightest, left, label: next.label });
@@ -72,5 +76,5 @@
 
   const titleOf = (d) => (d.label ? `${d.event.title}（${d.label}）` : d.event.title);
 
-  root.GCNotify = { THRESHOLDS, remainingLabel, nextDeadline, collectDue, buildNotifications };
+  root.GCNotify = { THRESHOLDS, remainingLabel, nextDeadline, deadlineKey, collectDue, buildNotifications };
 })(self);
