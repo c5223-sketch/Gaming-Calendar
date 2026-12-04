@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-03T07:24:18Z",
+  "updatedAt": "2026-12-04T07:56:50Z",
   "failed": [],
   "categories": [
     {
@@ -129,39 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "granblue-35c103848a",
-      "game": "granblue",
-      "title": "レジェンドフェス開催＆新キャラクタークリスマスバージョン「ラー」「ヴァイト」紹介のお知らせ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-30T03:00:00Z",
-      "end": "2026-12-03T09:59:00Z",
-      "image": "",
-      "url": "https://granbluefantasy.com/ja/news/9796/"
-    },
-    {
-      "id": "fgo-96b44fba5e",
-      "game": "fgo",
-      "title": "『劇場アニメーション「魔法使いの夜」公開記念 ピックアップ召喚』！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-20T09:00:00Z",
-      "end": "2026-12-04T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/mahoyo_cp_pu/"
-    },
-    {
-      "id": "fgo-c08e0b900b",
-      "game": "fgo",
-      "title": "『劇場アニメーション「魔法使いの夜」公開記念キャンペーン』開催！",
-      "cat": "campaign",
-      "reward": false,
-      "start": "2026-11-20T09:00:00Z",
-      "end": "2026-12-04T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/mahoyo_cp/"
-    },
     {
       "id": "pad-911a6e10ef",
       "game": "pad",
@@ -700,6 +667,17 @@
       "url": ""
     },
     {
+      "id": "genshin-22023",
+      "game": "genshin",
+      "title": "Webイベント「長き夜」開催中！新バージョンをチェックし、七つの国の「長き夜のシルエット」を集めよう。すべて集めると原石×120がもらえる！",
+      "cat": "campaign",
+      "reward": true,
+      "start": "2026-12-04T04:00:00Z",
+      "end": "2026-12-15T15:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/b6c97cb7c5351748a32c92f944245e5c_8100709704348621509_transformed.jpg",
+      "url": ""
+    },
+    {
       "id": "genshin-abyss-202611",
       "game": "genshin",
       "title": "深境螺旋（今期の星報酬）",
@@ -782,10 +760,6 @@
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
       "url": "https://news.fate-go.jp/2026/11/2026_grand_berserker_saber_archer_lancer/",
       "deadlines": [
-        {
-          "label": "【「冠位戴冠戦：Berserker」ストーム･ポッド消費0！キャンペーン】",
-          "end": "2026-12-04T03:59:00Z"
-        },
         {
           "label": "【「冠位戴冠戦：Saber」ストーム･ポッド消費0！キャンペーン】",
           "end": "2026-12-09T03:59:00Z"
@@ -1013,10 +987,6 @@
       "url": "https://battlecats.club/news/game/20261126_14th-event/",
       "deadlines": [
         {
-          "label": "襲い来る暴風たちに立ち向かえ！暴風ステージが次々登場する「サイクロン祭」を開催！",
-          "end": "2026-12-04T01:59:00Z"
-        },
-        {
           "label": "「にゃんこスロットⅡ」2回目開催期間（予定）",
           "end": "2026-12-09T14:59:00Z"
         },
@@ -1042,10 +1012,6 @@
       "url": "https://battlecats.club/news/game/20261112_14th/",
       "deadlines": [
         {
-          "label": "襲い来る暴風たちに立ち向かえ！暴風ステージが次々登場する「サイクロン祭」を開催！",
-          "end": "2026-12-04T01:59:00Z"
-        },
-        {
           "label": "大量の経験値をゲット！「超ゲリ経験値スペシャル」開催！",
           "end": "2026-12-11T01:59:00Z"
         },
@@ -1060,11 +1026,28 @@
       "game": "nyanko",
       "title": "『にゃんこ大戦争』14周年記念イベント 「脱獄物語」開催決定のお知らせ",
       "cat": "campaign",
-      "reward": true,
+      "reward": false,
       "start": "2026-11-12T02:00:00Z",
       "end": "2026-12-25T14:59:00Z",
       "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
       "url": "https://battlecats.club/news/game/20261106_14th/"
+    },
+    {
+      "id": "monst-6ceceb8e99",
+      "game": "monst",
+      "title": "「覇者の塔」「覇者の塔シーズンズ」12/7 12時より期間限定で登場！ミッションクリアで「★6確定ガチャ」も！",
+      "cat": "endgame",
+      "reward": true,
+      "start": "2026-12-07T03:00:00Z",
+      "end": "2026-12-27T02:59:00Z",
+      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
+      "url": "https://www.monster-strike.com/news/20261203_2.html",
+      "deadlines": [
+        {
+          "label": "適正モンスターを所持していない場合は、「お助けデッキ」を使用して挑戦可能！",
+          "end": "2026-12-25T02:59:00Z"
+        }
+      ]
     },
     {
       "id": "umamusume-ce0d6d4072",
