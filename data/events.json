@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T07:56:50Z",
+  "updatedAt": "2026-12-04T20:52:14Z",
   "failed": [],
   "categories": [
     {
@@ -160,13 +160,7 @@
       "start": "2026-11-14T19:00:00Z",
       "end": "2026-12-05T18:59:00Z",
       "image": "https://www.monster-strike.com/assets_mt/upload/hfagha20261112.png",
-      "url": "https://www.monster-strike.com/news/20261112_2.html",
-      "deadlines": [
-        {
-          "label": "ミッション挑戦可能期間",
-          "end": "2026-12-04T18:59:00Z"
-        }
-      ]
+      "url": "https://www.monster-strike.com/news/20261112_2.html"
     },
     {
       "id": "monst-3113c25ba0",
@@ -354,6 +348,23 @@
       "end": "2026-12-09T01:59:00Z",
       "image": "",
       "url": "https://bluearchive.jp/news/newsJump"
+    },
+    {
+      "id": "monst-83b698ade8",
+      "game": "monst",
+      "title": "ガチャ「彩・獣神祭」12/6より開催！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-05T15:00:00Z",
+      "end": "2026-12-09T02:59:00Z",
+      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
+      "url": "https://www.monster-strike.com/news/20261204_1.html",
+      "deadlines": [
+        {
+          "label": "すでに所持しているお助けアイテムも、消費なしで使用可能！",
+          "end": "2026-12-08T14:59:00Z"
+        }
+      ]
     },
     {
       "id": "pjsekai-event-228",
@@ -849,6 +860,40 @@
       "url": "https://umamusume.jp/news/detail?id=3561"
     },
     {
+      "id": "pad-3824397ae9",
+      "game": "pad",
+      "title": "「トランプキングダム」シリーズが期間限定で登場！",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-07T01:00:00Z",
+      "end": "2026-12-21T14:59:00Z",
+      "image": "https://pad.gungho.jp/member/carnival/playing-card-kingdom/2612/img/top.jpg",
+      "url": "https://pad.gungho.jp/member/carnival/playing-card-kingdom/2612/",
+      "deadlines": [
+        {
+          "label": "トランプキングダムフェス開催！",
+          "end": "2026-12-21T00:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "pad-4bf6067b7b",
+      "game": "pad",
+      "title": "トランプキングダムフェス",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-07T01:00:00Z",
+      "end": "2026-12-21T14:59:00Z",
+      "image": "https://pad.gungho.jp/member/carnival/playing-card-kingdom/2612/gacha/img/top.jpg",
+      "url": "https://pad.gungho.jp/member/carnival/playing-card-kingdom/2612/gacha/",
+      "deadlines": [
+        {
+          "label": "2026.12.04",
+          "end": "2026-12-21T00:59:00Z"
+        }
+      ]
+    },
+    {
       "id": "starrail-1406",
       "game": "starrail",
       "title": "Ver.4.7イベント跳躍・その2",
@@ -1188,7 +1233,7 @@
       "url": "https://pad.gungho.jp/member/event/2611/",
       "deadlines": [
         {
-          "label": "-->",
+          "label": "",
           "end": "2026-12-31T14:59:00Z"
         }
       ]
@@ -1487,6 +1532,17 @@
       "start": "2026-11-25T03:00:00Z",
       "end": "2027-01-14T14:59:59Z",
       "image": "",
+      "url": ""
+    },
+    {
+      "id": "genshin-22034",
+      "game": "genshin",
+      "title": "「原神-テイワットメモリアル-」が公開！一緒にテイワットの思い出を振り返ってみましょう。",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-04T12:30:00Z",
+      "end": "2027-01-14T15:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/9a0a0d890a515a60ca9e4e07010e83c0_1454560756037255484_transformed.jpg",
       "url": ""
     },
     {
