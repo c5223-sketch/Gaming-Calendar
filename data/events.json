@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T07:48:32Z",
+  "updatedAt": "2026-12-05T20:30:41Z",
   "failed": [],
   "categories": [
     {
@@ -129,17 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "monst-abf45907f5",
-      "game": "monst",
-      "title": "【無職転生×モンスト】コラボイベントが11/15より開催！",
-      "cat": "collab",
-      "reward": true,
-      "start": "2026-11-14T19:00:00Z",
-      "end": "2026-12-05T18:59:00Z",
-      "image": "https://www.monster-strike.com/assets_mt/upload/hfagha20261112.png",
-      "url": "https://www.monster-strike.com/news/20261112_2.html"
-    },
     {
       "id": "monst-3113c25ba0",
       "game": "monst",
