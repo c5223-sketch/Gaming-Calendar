@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T20:52:14Z",
+  "updatedAt": "2026-12-05T07:48:32Z",
   "failed": [],
   "categories": [
     {
@@ -129,28 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "pad-911a6e10ef",
-      "game": "pad",
-      "title": "魔法少女まどか☆マギカ×パズドラ コラボ実施！",
-      "cat": "collab",
-      "reward": true,
-      "start": "2026-11-27T01:00:00Z",
-      "end": "2026-12-05T00:59:00Z",
-      "image": "https://pad.gungho.jp/member/collabo/madoka-magica/2611/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/collabo/madoka-magica/2611/"
-    },
-    {
-      "id": "monst-317618b9c2",
-      "game": "monst",
-      "title": "ガチャ「オリエンタル・トラベラーズ」12/3より開催！10連ガチャ値引き券対象！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-03T03:00:00Z",
-      "end": "2026-12-05T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261202_1.html"
-    },
     {
       "id": "monst-abf45907f5",
       "game": "monst",
@@ -484,6 +462,23 @@
       "url": ""
     },
     {
+      "id": "umamusume-9d1f0ca021",
+      "game": "umamusume",
+      "title": "レジェンドレース開催決定！",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-06T03:00:00Z",
+      "end": "2026-12-11T19:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3577/Thumbnail/banner_EV_20261205_021.png?c=20261125155641",
+      "url": "https://umamusume.jp/news/detail?id=3577",
+      "deadlines": [
+        {
+          "label": "出走するだけで報酬が獲得できます。条件に適したウマ娘を育成し、LEGENDウマ娘に挑戦してみましょう！",
+          "end": "2026-12-08T19:59:00Z"
+        }
+      ]
+    },
+    {
       "id": "arknights-6d37897135",
       "game": "arknights",
       "title": "アークナイツ × モンスターハンター コラボ開催！",
@@ -559,6 +554,17 @@
       "start": "2026-11-28T04:00:00Z",
       "end": "2026-12-13T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/26/f9e92faa0b644fa01b14fdb95908bb60_7486577082117344560_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-3364",
+      "game": "genshin",
+      "title": "イベント「地脈の奔流」：「蔵金の花」「啓示の花」2倍ドロップ！",
+      "cat": "other",
+      "reward": false,
+      "start": "2026-12-05T04:00:00Z",
+      "end": "2026-12-13T19:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2022/12/07/e24a91ee6188a1e8504bbbff83dbacd3_6314272020046859382.jpg",
       "url": ""
     },
     {
