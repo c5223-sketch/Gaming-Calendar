@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-06T07:35:52Z",
+  "updatedAt": "2026-12-06T20:33:10Z",
   "failed": [],
   "categories": [
     {
@@ -129,72 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "granblue-2a95e11982",
-      "game": "granblue",
-      "title": "イベント「偶像にさよならを」開催のお知らせ",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-28T08:00:00Z",
-      "end": "2026-12-06T11:59:00Z",
-      "image": "",
-      "url": "https://granbluefantasy.com/ja/news/9795/"
-    },
-    {
-      "id": "pjsekai-gacha-4057",
-      "game": "pjsekai",
-      "title": "カラフルパスガチャ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-01T19:00:00Z",
-      "end": "2026-12-06T18:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
-      "id": "starrail-1453",
-      "game": "starrail",
-      "title": "イベント「次元界分裂」：期間限定で次元界オーナメントのドロップが2倍に！",
-      "cat": "other",
-      "reward": false,
-      "start": "2026-11-22T04:00:00Z",
-      "end": "2026-12-06T19:59:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/06/22/490f59b949e687a935478a003e28c117_1443940804650453083_transformed.png",
-      "url": ""
-    },
-    {
-      "id": "umamusume-abd75dbf74",
-      "game": "umamusume",
-      "title": "「1日1回限定割引ガチャ」連続発生チャンスキャンペーン開催！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-30T03:00:00Z",
-      "end": "2026-12-06T19:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3559/Thumbnail/banner_21560002.png?c=20261124120956",
-      "url": "https://umamusume.jp/news/detail?id=3559"
-    },
-    {
-      "id": "genshin-20663",
-      "game": "genshin",
-      "title": "「七聖召喚」熱闘モード：奇策！スピード勝負",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-19T04:00:00Z",
-      "end": "2026-12-06T19:59:59Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/9d30358c348fe2ac47a3c05e5762fb6b_3853505928259739024.jpg",
-      "url": ""
-    },
-    {
-      "id": "genshin-21979",
-      "game": "genshin",
-      "title": "イベント「凛影の記録」：写真撮影チャレンジ",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-25T04:00:00Z",
-      "end": "2026-12-06T19:59:59Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/10/ed14dd06ed74db7251f400fad94ec230_3986939717976375069_transformed.png",
-      "url": ""
-    },
     {
       "id": "pjsekai-gacha-4072",
       "game": "pjsekai",
@@ -331,13 +265,7 @@
       "start": "2026-11-23T07:00:00Z",
       "end": "2026-12-09T18:59:00Z",
       "image": "",
-      "url": "https://www.arknights.jp/news/5160",
-      "deadlines": [
-        {
-          "label": "",
-          "end": "2026-12-06T18:59:00Z"
-        }
-      ]
+      "url": "https://www.arknights.jp/news/5160"
     },
     {
       "id": "monst-1ef1d3d083",
@@ -460,13 +388,7 @@
       "start": "2026-11-16T07:00:00Z",
       "end": "2026-12-13T18:59:00Z",
       "image": "",
-      "url": "https://www.arknights.jp/news/5088",
-      "deadlines": [
-        {
-          "label": "",
-          "end": "2026-12-06T18:59:00Z"
-        }
-      ]
+      "url": "https://www.arknights.jp/news/5088"
     },
     {
       "id": "arknights-6e64c53315",
@@ -1151,10 +1073,6 @@
       "url": "https://pad.gungho.jp/member/event/2610_pad_thanks/",
       "deadlines": [
         {
-          "label": "対象ダンジョン",
-          "end": "2026-12-06T14:59:00Z"
-        },
-        {
           "label": "守霊の天体【超重力】",
           "end": "2026-12-13T14:59:00Z"
         },
@@ -1299,10 +1217,6 @@
       "image": "https://prd-info-umamusume.akamaized.net/announce/3570/Thumbnail/banner_CP_20261130_001.png?c=20261202193145",
       "url": "https://umamusume.jp/news/detail?id=3570",
       "deadlines": [
-        {
-          "label": "【チャンピオンズカップ応援の期間限定ミッション】",
-          "end": "2026-12-06T19:59:00Z"
-        },
         {
           "label": "「チャンピオンズカップ」記念プレゼント",
           "end": "2026-12-13T02:59:00Z"
