@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-05T20:30:41Z",
+  "updatedAt": "2026-12-06T07:35:52Z",
   "failed": [],
   "categories": [
     {
@@ -129,39 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "monst-3113c25ba0",
-      "game": "monst",
-      "title": "「絶級トーナメント」が11/26 12時より期間限定で登場！",
-      "cat": "ranked",
-      "reward": false,
-      "start": "2026-11-26T03:00:00Z",
-      "end": "2026-12-06T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261124_2.html"
-    },
-    {
-      "id": "monst-d37b419edb",
-      "game": "monst",
-      "title": "ガチャ「水の遊宴」12/4より開催！10連ガチャ値引き券対象！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-04T03:00:00Z",
-      "end": "2026-12-06T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261203_1.html"
-    },
-    {
-      "id": "pokemongo-8f47d661a1",
-      "game": "pokemongo",
-      "title": "あのエージェントポケモンがビッグに登場。「キョダイマックスインテレオン」の「マックスバトルデイ」をお楽しみに！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-05T00:00:00Z",
-      "end": "2026-12-06T04:00:00Z",
-      "image": "",
-      "url": "https://pokemongo.com/ja/news/gigantamax-inteleon-max-battle-day-2026"
-    },
     {
       "id": "granblue-2a95e11982",
       "game": "granblue",
@@ -460,6 +427,23 @@
       "end": "2026-12-11T19:59:00Z",
       "image": "https://prd-info-umamusume.akamaized.net/announce/3577/Thumbnail/banner_EV_20261205_021.png?c=20261125155641",
       "url": "https://umamusume.jp/news/detail?id=3577",
+      "deadlines": [
+        {
+          "label": "出走するだけで報酬が獲得できます。条件に適したウマ娘を育成し、LEGENDウマ娘に挑戦してみましょう！",
+          "end": "2026-12-08T19:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "umamusume-c1eb03c31c",
+      "game": "umamusume",
+      "title": "レジェンドレース開催！",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-06T03:00:00Z",
+      "end": "2026-12-11T19:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3578/Thumbnail/banner_EV_20261206_021.png?c=20261125193104",
+      "url": "https://umamusume.jp/news/detail?id=3578",
       "deadlines": [
         {
           "label": "出走するだけで報酬が獲得できます。条件に適したウマ娘を育成し、LEGENDウマ娘に挑戦してみましょう！",
