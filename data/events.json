@@ -1,6 +1,8 @@
 {
-  "updatedAt": "2026-12-06T20:33:10Z",
-  "failed": [],
+  "updatedAt": "2026-12-07T08:15:06Z",
+  "failed": [
+    "umamusume"
+  ],
   "categories": [
     {
       "id": "endgame",
@@ -129,17 +131,6 @@
     }
   ],
   "events": [
-    {
-      "id": "pjsekai-gacha-4072",
-      "game": "pjsekai",
-      "title": "[AWAKE Real Pulse 開催記念]プレミアムプレゼントガチャ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-28T03:00:00Z",
-      "end": "2026-12-07T02:59:59Z",
-      "image": "",
-      "url": ""
-    },
     {
       "id": "pokemongo-bc9e74e995",
       "game": "pokemongo",
@@ -1166,6 +1157,17 @@
           "end": "2026-12-20T18:59:00Z"
         }
       ]
+    },
+    {
+      "id": "zzz-1363",
+      "game": "zzz",
+      "title": "「おしゃべりはお茶会で！」イベント詳細",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-07T04:00:00Z",
+      "end": "2027-01-03T19:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/07/4ce7fd3220403f6c519f90185d1c8f5f_4534514865937263033_transformed.png",
+      "url": ""
     },
     {
       "id": "umamusume-2a6143b3c9",
