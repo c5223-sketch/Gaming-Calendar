@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T02:01:39Z",
+  "updatedAt": "2026-12-08T18:29:25Z",
   "failed": [],
   "categories": [
     {
@@ -130,39 +130,6 @@
   ],
   "events": [
     {
-      "id": "fgo-a951aeb132",
-      "game": "fgo",
-      "title": "『「メインクエストクリア応援キャンペーン」ピックアップ召喚』！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-01T09:00:00Z",
-      "end": "2026-12-08T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/12/main_quest_clear_cp_pu/"
-    },
-    {
-      "id": "pjsekai-gacha-4074",
-      "game": "pjsekai",
-      "title": "[日野森雫]HAPPY BIRTHDAY2026ガチャ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-01T15:00:00Z",
-      "end": "2026-12-08T14:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
-      "id": "pjsekai-gacha-4075",
-      "game": "pjsekai",
-      "title": "[日野森雫]HAPPY BIRTHDAYメモリーズガチャ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-01T15:00:00Z",
-      "end": "2026-12-08T14:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
       "id": "bluearchive-c18203a429",
       "game": "bluearchive",
       "title": "（4）総力戦 「屋内・ホド」開催",
@@ -193,13 +160,7 @@
       "start": "2026-12-05T15:00:00Z",
       "end": "2026-12-09T02:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261204_1.html",
-      "deadlines": [
-        {
-          "label": "すでに所持しているお助けアイテムも、消費なしで使用可能！",
-          "end": "2026-12-08T14:59:00Z"
-        }
-      ]
+      "url": "https://www.monster-strike.com/news/20261204_1.html"
     },
     {
       "id": "pjsekai-event-228",
@@ -243,13 +204,7 @@
       "start": "2026-11-21T03:00:00Z",
       "end": "2026-12-10T02:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261119_1.html",
-      "deadlines": [
-        {
-          "label": "」などの報酬ゲットを目指そう！",
-          "end": "2026-12-08T02:59:00Z"
-        }
-      ]
+      "url": "https://www.monster-strike.com/news/20261119_1.html"
     },
     {
       "id": "umamusume-e692c040bc",
@@ -574,6 +529,17 @@
       "url": ""
     },
     {
+      "id": "bluearchive-89317cdc26",
+      "game": "bluearchive",
+      "title": "（2）キヴォトス合同火力演習「突破演習」開催",
+      "cat": "endgame",
+      "reward": true,
+      "start": "2026-12-09T07:00:00Z",
+      "end": "2026-12-15T18:59:00Z",
+      "image": "",
+      "url": "https://bluearchive.jp/news/newsJump"
+    },
+    {
       "id": "genshin-abyss-202611",
       "game": "genshin",
       "title": "深境螺旋（今期の星報酬）",
@@ -677,10 +643,6 @@
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
       "url": "https://www.monster-strike.com/news/20261126_2.html",
       "deadlines": [
-        {
-          "label": "ユーザーランクアップのチャンス！",
-          "end": "2026-12-08T14:59:00Z"
-        },
         {
           "label": "また、期間中はパワー未発生のスポットがなくなります！",
           "end": "2026-12-08T18:59:00Z"
@@ -790,6 +752,17 @@
       "url": ""
     },
     {
+      "id": "bluearchive-6d05f1e405",
+      "game": "bluearchive",
+      "title": "（4）大決戦 「市街地戦・KAITEN FX Mk.0」開催",
+      "cat": "endgame",
+      "reward": true,
+      "start": "2026-12-16T02:00:00Z",
+      "end": "2026-12-22T18:59:00Z",
+      "image": "",
+      "url": "https://bluearchive.jp/news/newsJump"
+    },
+    {
       "id": "bluearchive-de7916c60f",
       "game": "bluearchive",
       "title": "（3）制約解除決戦「コクマー」開催",
@@ -878,6 +851,17 @@
       "url": ""
     },
     {
+      "id": "bluearchive-3a162a22c4",
+      "game": "bluearchive",
+      "title": "ピックアップ募集紹介：★3「シミコ(マジカル)」、★3「レイサ(マジカル)」、★3「スズミ(マ…",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-09T07:00:00Z",
+      "end": "2026-12-23T01:59:00Z",
+      "image": "",
+      "url": "https://bluearchive.jp/news/newsJump"
+    },
+    {
       "id": "bluearchive-b00b9dab00",
       "game": "bluearchive",
       "title": "【新規コンテンツ】「仮想適性試験BETA」について",
@@ -904,6 +888,17 @@
           "end": "2026-12-21T02:59:00Z"
         }
       ]
+    },
+    {
+      "id": "arknights-7eadfc10ff",
+      "game": "arknights",
+      "title": "危機契約#5 作戦コード「澄墨」",
+      "cat": "endgame",
+      "reward": true,
+      "start": "2026-12-10T07:00:00Z",
+      "end": "2026-12-23T18:59:00Z",
+      "image": "",
+      "url": "https://www.arknights.jp/news/5298"
     },
     {
       "id": "nyanko-76998c7bf3",
@@ -1025,6 +1020,23 @@
         {
           "label": "12/15（火）より、新イベント「レリキア・ディ・リナシタ」を開催予定です！",
           "end": "2026-12-22T07:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "bluearchive-13b294193c",
+      "game": "bluearchive",
+      "title": "【復刻イベント】「魔法少女ヘヴィキャリバー～エラの野望と正義の資格～」紹介",
+      "cat": "rerun",
+      "reward": false,
+      "start": "2026-12-09T07:00:00Z",
+      "end": "2026-12-30T01:59:00Z",
+      "image": "",
+      "url": "https://bluearchive.jp/news/newsJump",
+      "deadlines": [
+        {
+          "label": "",
+          "end": "2026-12-23T01:59:00Z"
         }
       ]
     },
@@ -1438,10 +1450,6 @@
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
       "url": "https://news.fate-go.jp/2026/12/main_quest_clear_cp/",
       "deadlines": [
-        {
-          "label": "",
-          "end": "2026-12-08T08:59:00Z"
-        },
         {
           "label": "",
           "end": "2026-12-15T03:59:00Z"
