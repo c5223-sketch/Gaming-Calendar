@@ -1,8 +1,6 @@
 {
-  "updatedAt": "2026-12-07T08:15:06Z",
-  "failed": [
-    "umamusume"
-  ],
+  "updatedAt": "2026-12-08T02:01:39Z",
+  "failed": [],
   "categories": [
     {
       "id": "endgame",
@@ -131,28 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "pokemongo-bc9e74e995",
-      "game": "pokemongo",
-      "title": "『Pokémon GO』の「熱帯楽園」イベントで南国気分を味わおう！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-01T01:00:00Z",
-      "end": "2026-12-07T11:00:00Z",
-      "image": "",
-      "url": "https://pokemongo.com/ja/news/tropical-paradise-2026"
-    },
-    {
-      "id": "genshin-22032",
-      "game": "genshin",
-      "title": "Webイベント「幻境メモリアル」開催！参加して期間限定報酬を獲得しよう！",
-      "cat": "campaign",
-      "reward": false,
-      "start": "2026-11-27T09:00:00Z",
-      "end": "2026-12-07T19:59:59Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/26/d427dd0a853f2b3a3c3c118f342f2510_7456238920323524881_transformed.png",
-      "url": ""
-    },
     {
       "id": "fgo-a951aeb132",
       "game": "fgo",
@@ -491,6 +467,23 @@
       "end": "2026-12-14T14:59:59Z",
       "image": "",
       "url": ""
+    },
+    {
+      "id": "fgo-906a828a23",
+      "game": "fgo",
+      "title": "『Fate/Grand Order × リアル脱出ゲーム「謎特異点 FINAL 無間冤罪地獄からの脱出」開催記念キャンペーン』開催！",
+      "cat": "campaign",
+      "reward": true,
+      "start": "2026-12-07T09:00:00Z",
+      "end": "2026-12-14T18:59:00Z",
+      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
+      "url": "https://news.fate-go.jp/2026/12/escape3_cp/",
+      "deadlines": [
+        {
+          "label": "",
+          "end": "2026-12-14T03:59:00Z"
+        }
+      ]
     },
     {
       "id": "genshin-21168",
@@ -1036,23 +1029,6 @@
       ]
     },
     {
-      "id": "fgo-bdd4dc7d32",
-      "game": "fgo",
-      "title": "「真冬の水着スペシャル ぐだぐだぷにぷにウォーズ！ ～史上最低の爆弾娘～」開幕！",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-11-11T11:00:00Z",
-      "end": "2026-12-31T14:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/10/2026gudaguda/",
-      "deadlines": [
-        {
-          "label": "",
-          "end": "2026-12-09T03:59:00Z"
-        }
-      ]
-    },
-    {
       "id": "pad-c35723d18f",
       "game": "pad",
       "title": "パズドラ大感謝祭",
@@ -1190,6 +1166,17 @@
       "end": "2027-01-04T02:59:00Z",
       "image": "https://prd-info-umamusume.akamaized.net/announce/3569/Thumbnail/announce_banner_3488.png?c=20261124120616",
       "url": "https://umamusume.jp/news/detail?id=3569"
+    },
+    {
+      "id": "pokemongo-73db74eb3f",
+      "game": "pokemongo",
+      "title": "『Pokémon GO』のお正月イベントで2027年の始まりをお祝いしよう",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-29T01:00:00Z",
+      "end": "2027-01-04T11:00:00Z",
+      "image": "",
+      "url": "https://pokemongo.com/ja/news/new-years-2027"
     },
     {
       "id": "pokemongo-4745258066",
