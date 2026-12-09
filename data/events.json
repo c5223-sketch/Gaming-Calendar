@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-08T18:29:25Z",
+  "updatedAt": "2026-12-09T11:25:31Z",
   "failed": [],
   "categories": [
     {
@@ -130,39 +130,6 @@
   ],
   "events": [
     {
-      "id": "bluearchive-c18203a429",
-      "game": "bluearchive",
-      "title": "（4）総力戦 「屋内・ホド」開催",
-      "cat": "endgame",
-      "reward": true,
-      "start": "2026-12-02T02:00:00Z",
-      "end": "2026-12-08T18:59:00Z",
-      "image": "",
-      "url": "https://bluearchive.jp/news/newsJump"
-    },
-    {
-      "id": "bluearchive-d3584c5bea",
-      "game": "bluearchive",
-      "title": "ピックアップ募集紹介：★3「マナミ」、★3「ウララ」",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-25T07:00:00Z",
-      "end": "2026-12-09T01:59:00Z",
-      "image": "",
-      "url": "https://bluearchive.jp/news/newsJump"
-    },
-    {
-      "id": "monst-83b698ade8",
-      "game": "monst",
-      "title": "ガチャ「彩・獣神祭」12/6より開催！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-05T15:00:00Z",
-      "end": "2026-12-09T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261204_1.html"
-    },
-    {
       "id": "pjsekai-event-228",
       "game": "pjsekai",
       "title": "Spark the Pulse",
@@ -276,13 +243,7 @@
       "start": "2026-12-06T03:00:00Z",
       "end": "2026-12-11T19:59:00Z",
       "image": "https://prd-info-umamusume.akamaized.net/announce/3577/Thumbnail/banner_EV_20261205_021.png?c=20261125155641",
-      "url": "https://umamusume.jp/news/detail?id=3577",
-      "deadlines": [
-        {
-          "label": "出走するだけで報酬が獲得できます。条件に適したウマ娘を育成し、LEGENDウマ娘に挑戦してみましょう！",
-          "end": "2026-12-08T19:59:00Z"
-        }
-      ]
+      "url": "https://umamusume.jp/news/detail?id=3577"
     },
     {
       "id": "umamusume-c1eb03c31c",
@@ -293,13 +254,7 @@
       "start": "2026-12-06T03:00:00Z",
       "end": "2026-12-11T19:59:00Z",
       "image": "https://prd-info-umamusume.akamaized.net/announce/3578/Thumbnail/banner_EV_20261206_021.png?c=20261125193104",
-      "url": "https://umamusume.jp/news/detail?id=3578",
-      "deadlines": [
-        {
-          "label": "出走するだけで報酬が獲得できます。条件に適したウマ娘を育成し、LEGENDウマ娘に挑戦してみましょう！",
-          "end": "2026-12-08T19:59:00Z"
-        }
-      ]
+      "url": "https://umamusume.jp/news/detail?id=3578"
     },
     {
       "id": "arknights-6d37897135",
@@ -603,13 +558,7 @@
       "start": "2026-11-25T07:00:00Z",
       "end": "2026-12-16T01:59:00Z",
       "image": "",
-      "url": "https://bluearchive.jp/news/newsJump",
-      "deadlines": [
-        {
-          "label": "",
-          "end": "2026-12-09T01:59:00Z"
-        }
-      ]
+      "url": "https://bluearchive.jp/news/newsJump"
     },
     {
       "id": "fgo-f806e4f5ae",
@@ -622,10 +571,6 @@
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
       "url": "https://news.fate-go.jp/2026/11/2026_grand_berserker_saber_archer_lancer/",
       "deadlines": [
-        {
-          "label": "【「冠位戴冠戦：Saber」ストーム･ポッド消費0！キャンペーン】",
-          "end": "2026-12-09T03:59:00Z"
-        },
         {
           "label": "【「冠位戴冠戦：Archer」ストーム･ポッド消費0！キャンペーン】",
           "end": "2026-12-13T03:59:00Z"
@@ -643,10 +588,6 @@
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
       "url": "https://www.monster-strike.com/news/20261126_2.html",
       "deadlines": [
-        {
-          "label": "また、期間中はパワー未発生のスポットがなくなります！",
-          "end": "2026-12-08T18:59:00Z"
-        },
         {
           "label": "メダルやマジックストーンを集めるチャンス！",
           "end": "2026-12-13T14:59:00Z"
@@ -890,6 +831,17 @@
       ]
     },
     {
+      "id": "fgo-e3841ab76a",
+      "game": "fgo",
+      "title": "『「クリスマス2026」開幕直前ピックアップ召喚』！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-09T09:00:00Z",
+      "end": "2026-12-23T03:59:00Z",
+      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
+      "url": "https://news.fate-go.jp/2026/12/christmas2026_cp_pu/"
+    },
+    {
       "id": "arknights-7eadfc10ff",
       "game": "arknights",
       "title": "危機契約#5 作戦コード「澄墨」",
@@ -899,6 +851,27 @@
       "end": "2026-12-23T18:59:00Z",
       "image": "",
       "url": "https://www.arknights.jp/news/5298"
+    },
+    {
+      "id": "fgo-87324654f6",
+      "game": "fgo",
+      "title": "『「クリスマス2026」開幕直前キャンペーン』開催！",
+      "cat": "campaign",
+      "reward": true,
+      "start": "2026-12-09T09:00:00Z",
+      "end": "2026-12-23T18:59:00Z",
+      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
+      "url": "https://news.fate-go.jp/2026/12/christmas2026_cp/",
+      "deadlines": [
+        {
+          "label": "",
+          "end": "2026-12-16T03:59:00Z"
+        },
+        {
+          "label": "",
+          "end": "2026-12-23T03:59:00Z"
+        }
+      ]
     },
     {
       "id": "nyanko-76998c7bf3",
