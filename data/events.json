@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T03:04:02Z",
+  "updatedAt": "2026-12-10T22:47:25Z",
   "failed": [],
   "categories": [
     {
@@ -130,17 +130,6 @@
   ],
   "events": [
     {
-      "id": "umamusume-e692c040bc",
-      "game": "umamusume",
-      "title": "「Cygames WebStore」にて覚醒Lv6/7追加記念キャンペーン商品の販売開始！",
-      "cat": "shop",
-      "reward": false,
-      "start": "2026-11-30T03:00:00Z",
-      "end": "2026-12-10T19:59:00Z",
-      "image": "",
-      "url": "https://umamusume.jp/news/detail?id=3564"
-    },
-    {
       "id": "umamusume-935a9fb824",
       "game": "umamusume",
       "title": "「覚醒Lv6/7追加記念キャンペーン」開催！",
@@ -149,13 +138,7 @@
       "start": "2026-11-30T03:00:00Z",
       "end": "2026-12-11T02:59:00Z",
       "image": "https://prd-info-umamusume.akamaized.net/announce/3563/Thumbnail/banner_216600001.png?c=20261124121024",
-      "url": "https://umamusume.jp/news/detail?id=3563",
-      "deadlines": [
-        {
-          "label": "覚醒Lv6/7追加ウマ娘引換券付きジュエル 700個",
-          "end": "2026-12-10T19:59:00Z"
-        }
-      ]
+      "url": "https://umamusume.jp/news/detail?id=3563"
     },
     {
       "id": "umamusume-94b91c23e3",
@@ -288,6 +271,23 @@
       "end": "2026-12-13T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2022/12/07/e24a91ee6188a1e8504bbbff83dbacd3_6314272020046859382.jpg",
       "url": ""
+    },
+    {
+      "id": "monst-e64c42e161",
+      "game": "monst",
+      "title": "「激・獣神祭」12/11より開催！新限定キャラ「スカーレット」登場！10連ガチャ値引き券対象！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-10T15:00:00Z",
+      "end": "2026-12-14T02:59:00Z",
+      "image": "https://www.monster-strike.com/assets_mt/upload/scaogp20261210.png",
+      "url": "https://www.monster-strike.com/news/20261210_7.html",
+      "deadlines": [
+        {
+          "label": "「イベントクエスト」を、使用回数が100回以上のキャラクターをデッキの先頭にしてクリアすると、ラックボーナスの宝箱が1個追加！",
+          "end": "2026-12-13T14:59:00Z"
+        }
+      ]
     },
     {
       "id": "umamusume-b6f151fad0",
@@ -528,6 +528,17 @@
       ]
     },
     {
+      "id": "fgo-c336570fa1",
+      "game": "fgo",
+      "title": "『「FGO カルデア学園 ウィンターキャンプ 2026-2027」開催記念キャンペーン カルナピックアップ召喚』！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-10T09:00:00Z",
+      "end": "2026-12-17T03:59:00Z",
+      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
+      "url": "https://news.fate-go.jp/2026/12/winter2026-2027_cp1_pu/"
+    },
+    {
       "id": "fgo-f806e4f5ae",
       "game": "fgo",
       "title": "『「冠位戴冠戦：Berserker」＆「冠位戴冠戦：Saber」＆「冠位戴冠戦：Archer」＆「冠位戴冠戦：Lancer」ストーム･ポッド消費0！キャンペーン』開催！",
@@ -593,6 +604,17 @@
       "url": "https://pokemongo.com/ja/news/clone-special-raid-day-2026"
     },
     {
+      "id": "fgo-0989e1c207",
+      "game": "fgo",
+      "title": "『「FGO カルデア学園 ウィンターキャンプ 2026-2027」栃木会場開催記念キャンペーン』開催！",
+      "cat": "campaign",
+      "reward": true,
+      "start": "2026-12-10T09:00:00Z",
+      "end": "2026-12-20T18:59:00Z",
+      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
+      "url": "https://news.fate-go.jp/2026/12/winter2026-2027_cp1/"
+    },
+    {
       "id": "starrail-1452",
       "game": "starrail",
       "title": "Ver.4.7「ナナシの勲功」更新",
@@ -647,6 +669,17 @@
           "end": "2026-12-21T00:59:00Z"
         }
       ]
+    },
+    {
+      "id": "starrail-1454",
+      "game": "starrail",
+      "title": "イベント「世を満たす異器」：期間限定でトンネル遺物のドロップが2倍に！",
+      "cat": "other",
+      "reward": false,
+      "start": "2026-12-09T15:00:00Z",
+      "end": "2026-12-22T06:59:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/07/29/7c351cdea1d5a01b1fd6e8ba493d1c43_8057339953780521634_transformed.png",
+      "url": ""
     },
     {
       "id": "starrail-1406",
@@ -911,6 +944,34 @@
       "url": "https://battlecats.club/news/game/20261106_14th/"
     },
     {
+      "id": "pad-b96f65dbab",
+      "game": "pad",
+      "title": "クリスマス仕様のモンスターたちが期間限定で登場！",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-11T01:00:00Z",
+      "end": "2026-12-26T14:59:00Z",
+      "image": "https://pad.gungho.jp/member/event/xmas/2612/img/top.jpg",
+      "url": "https://pad.gungho.jp/member/event/xmas/2612/",
+      "deadlines": [
+        {
+          "label": "期間限定の特別レアガチャ「クリスマスガチャ」登場！",
+          "end": "2026-12-25T14:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "pad-e99afa0bba",
+      "game": "pad",
+      "title": "ネムリットのクリスマスドリーム",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-11T01:00:00Z",
+      "end": "2026-12-26T14:59:00Z",
+      "image": "https://pad.gungho.jp/member/event/xmas/2612/game/img/top.jpg",
+      "url": "https://pad.gungho.jp/member/event/xmas/2612/game/"
+    },
+    {
       "id": "monst-6ceceb8e99",
       "game": "monst",
       "title": "「覇者の塔」「覇者の塔シーズンズ」12/7 12時より期間限定で登場！ミッションクリアで「★6確定ガチャ」も！",
@@ -990,6 +1051,23 @@
         {
           "label": "",
           "end": "2026-12-23T01:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "monst-01268d3c10",
+      "game": "monst",
+      "title": "期間限定イベント「未開の幻洞」が12/14より登場！ミッションクリアで「★6確定ガチャ」も！",
+      "cat": "endgame",
+      "reward": true,
+      "start": "2026-12-14T03:00:00Z",
+      "end": "2026-12-31T02:59:00Z",
+      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
+      "url": "https://www.monster-strike.com/news/20261210_3.html",
+      "deadlines": [
+        {
+          "label": "」が引ける！",
+          "end": "2026-12-29T02:59:00Z"
         }
       ]
     },
@@ -1314,6 +1392,17 @@
       "end": "2027-01-12T14:59:00Z",
       "image": "",
       "url": "https://www.arknights.jp/news/5242"
+    },
+    {
+      "id": "monst-bd608cbc58",
+      "game": "monst",
+      "title": "モンストWebショップで「d払い」決済キャンペーン開催！オーブ50個等の交換回数もリセット！",
+      "cat": "shop",
+      "reward": false,
+      "start": "2026-12-11T01:00:00Z",
+      "end": "2027-01-12T14:59:00Z",
+      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/web-shop/ogp.png",
+      "url": "https://www.monster-strike.com/news/20261210_6.html"
     },
     {
       "id": "zzz-1357",
