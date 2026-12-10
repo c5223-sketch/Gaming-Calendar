@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-09T11:25:31Z",
+  "updatedAt": "2026-12-10T03:04:02Z",
   "failed": [],
   "categories": [
     {
@@ -130,50 +130,6 @@
   ],
   "events": [
     {
-      "id": "pjsekai-event-228",
-      "game": "pjsekai",
-      "title": "Spark the Pulse",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-11-30T06:00:00Z",
-      "end": "2026-12-09T11:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
-      "id": "pjsekai-gacha-4046",
-      "game": "pjsekai",
-      "title": "[Vivid BAD SQUAD]★4メンバー確定ガチャ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-10-21T03:00:00Z",
-      "end": "2026-12-09T14:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
-      "id": "arknights-b73336e9f9",
-      "game": "arknights",
-      "title": "「ポジションサッカー選手権」",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-11-23T07:00:00Z",
-      "end": "2026-12-09T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5160"
-    },
-    {
-      "id": "monst-1ef1d3d083",
-      "game": "monst",
-      "title": "「禁忌の獄」「禁忌の獄〜深淵〜」が11/21 12時より登場！ミッションクリアで「★6確定ガチャ」も！",
-      "cat": "endgame",
-      "reward": true,
-      "start": "2026-11-21T03:00:00Z",
-      "end": "2026-12-10T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261119_1.html"
-    },
-    {
       "id": "umamusume-e692c040bc",
       "game": "umamusume",
       "title": "「Cygames WebStore」にて覚醒Lv6/7追加記念キャンペーン商品の販売開始！",
@@ -276,13 +232,7 @@
       "start": "2026-11-30T07:00:00Z",
       "end": "2026-12-13T18:59:00Z",
       "image": "",
-      "url": "https://www.arknights.jp/news/5221",
-      "deadlines": [
-        {
-          "label": "蒼暮山地",
-          "end": "2026-12-09T18:59:00Z"
-        }
-      ]
+      "url": "https://www.arknights.jp/news/5221"
     },
     {
       "id": "genshin-21974",
@@ -559,6 +509,23 @@
       "end": "2026-12-16T01:59:00Z",
       "image": "",
       "url": "https://bluearchive.jp/news/newsJump"
+    },
+    {
+      "id": "nyanko-c443ff6b1b",
+      "game": "nyanko",
+      "title": "『にゃんこ大戦争』期間限定レアガチャ「極選抜祭」開催！ 「黒ちびネコヴァルキリー」や「禍根の魔女キャスリィ」などが登場！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-11-28T02:00:00Z",
+      "end": "2026-12-16T01:59:00Z",
+      "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
+      "url": "https://battlecats.club/news/game/20261210_gokusennbatsu/",
+      "deadlines": [
+        {
+          "label": "その他の14周年記念イベントも引き続き開催中！",
+          "end": "2026-12-12T01:59:00Z"
+        }
+      ]
     },
     {
       "id": "fgo-f806e4f5ae",
@@ -885,15 +852,28 @@
       "url": "https://battlecats.club/news/game/20261126_14th-event/",
       "deadlines": [
         {
-          "label": "「にゃんこスロットⅡ」2回目開催期間（予定）",
-          "end": "2026-12-09T14:59:00Z"
-        },
-        {
           "label": "大量の経験値をゲット！「超ゲリ経験値スペシャル」開催！",
           "end": "2026-12-11T01:59:00Z"
         },
         {
           "label": "開催期間は2026年11月12日（木）11:00 ～ 2027年3月16日（火）10:59予定！",
+          "end": "2026-12-12T01:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "nyanko-deeecba995",
+      "game": "nyanko",
+      "title": "『にゃんこ大戦争』14周年記念イベント第3弾開催！ 「ネコカン」1014個以上が必ず当たる「にゃんこスロットⅡ」ラストチャンス！",
+      "cat": "campaign",
+      "reward": true,
+      "start": "2026-11-12T02:00:00Z",
+      "end": "2026-12-25T01:59:00Z",
+      "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
+      "url": "https://battlecats.club/news/game/20261210_14th-event/",
+      "deadlines": [
+        {
+          "label": "あのシークレットキャラクターが登場するかも！？超激レア以上が必ず引ける「レジェンドチケット」販売！",
           "end": "2026-12-12T01:59:00Z"
         }
       ]
@@ -924,7 +904,7 @@
       "game": "nyanko",
       "title": "『にゃんこ大戦争』14周年記念イベント 「脱獄物語」開催決定のお知らせ",
       "cat": "campaign",
-      "reward": false,
+      "reward": true,
       "start": "2026-11-12T02:00:00Z",
       "end": "2026-12-25T14:59:00Z",
       "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
