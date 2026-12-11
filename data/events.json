@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T22:47:25Z",
+  "updatedAt": "2026-12-11T15:08:56Z",
   "failed": [],
   "categories": [
     {
@@ -130,50 +130,6 @@
   ],
   "events": [
     {
-      "id": "umamusume-935a9fb824",
-      "game": "umamusume",
-      "title": "「覚醒Lv6/7追加記念キャンペーン」開催！",
-      "cat": "campaign",
-      "reward": true,
-      "start": "2026-11-30T03:00:00Z",
-      "end": "2026-12-11T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3563/Thumbnail/banner_216600001.png?c=20261124121024",
-      "url": "https://umamusume.jp/news/detail?id=3563"
-    },
-    {
-      "id": "umamusume-94b91c23e3",
-      "game": "umamusume",
-      "title": "育成ウマ娘&サポートカード新登場！ピックアップガチャ開催！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-30T03:00:00Z",
-      "end": "2026-12-11T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3567/Thumbnail/announce_banner_3486.png?c=20261124120339",
-      "url": "https://umamusume.jp/news/detail?id=3567"
-    },
-    {
-      "id": "umamusume-f6b023fa6c",
-      "game": "umamusume",
-      "title": "★3確定クリスマスガチャ開催！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-30T03:00:00Z",
-      "end": "2026-12-11T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3562/Thumbnail/announce_banner_5253.png?c=20261124114741",
-      "url": "https://umamusume.jp/news/detail?id=3562"
-    },
-    {
-      "id": "pjsekai-gacha-4073",
-      "game": "pjsekai",
-      "title": "Back to Backガチャ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-30T03:00:00Z",
-      "end": "2026-12-11T02:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
       "id": "umamusume-9d1f0ca021",
       "game": "umamusume",
       "title": "レジェンドレース開催決定！",
@@ -298,13 +254,7 @@
       "start": "2026-11-30T03:00:00Z",
       "end": "2026-12-14T02:59:00Z",
       "image": "https://prd-info-umamusume.akamaized.net/announce/3583/Thumbnail/banner_EV_20261130_011.png?c=20261125175035",
-      "url": "https://umamusume.jp/news/detail?id=3583",
-      "deadlines": [
-        {
-          "label": "11/30 12:00から、ストーリーイベント「寒星、灯るインバリアント」を開催中です！",
-          "end": "2026-12-11T02:59:00Z"
-        }
-      ]
+      "url": "https://umamusume.jp/news/detail?id=3583"
     },
     {
       "id": "pokemongo-910798ced3",
@@ -528,6 +478,17 @@
       ]
     },
     {
+      "id": "monst-d08582bb78",
+      "game": "monst",
+      "title": "ガチャ「RED STARS」12/14より開催！10連ガチャ値引き券対象！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-14T03:00:00Z",
+      "end": "2026-12-16T02:59:00Z",
+      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
+      "url": "https://www.monster-strike.com/news/20261211_1.html"
+    },
+    {
       "id": "fgo-c336570fa1",
       "game": "fgo",
       "title": "『「FGO カルデア学園 ウィンターキャンプ 2026-2027」開催記念キャンペーン カルナピックアップ召喚』！",
@@ -537,23 +498,6 @@
       "end": "2026-12-17T03:59:00Z",
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
       "url": "https://news.fate-go.jp/2026/12/winter2026-2027_cp1_pu/"
-    },
-    {
-      "id": "fgo-f806e4f5ae",
-      "game": "fgo",
-      "title": "『「冠位戴冠戦：Berserker」＆「冠位戴冠戦：Saber」＆「冠位戴冠戦：Archer」＆「冠位戴冠戦：Lancer」ストーム･ポッド消費0！キャンペーン』開催！",
-      "cat": "campaign",
-      "reward": false,
-      "start": "2026-11-27T09:00:00Z",
-      "end": "2026-12-17T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/11/2026_grand_berserker_saber_archer_lancer/",
-      "deadlines": [
-        {
-          "label": "【「冠位戴冠戦：Archer」ストーム･ポッド消費0！キャンペーン】",
-          "end": "2026-12-13T03:59:00Z"
-        }
-      ]
     },
     {
       "id": "monst-555f277e8d",
@@ -591,6 +535,28 @@
           "end": "2026-12-18T14:59:00Z"
         }
       ]
+    },
+    {
+      "id": "zzz-1368",
+      "game": "zzz",
+      "title": "「先遣賞金-区域防衛」イベント詳細",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-11T04:00:00Z",
+      "end": "2026-12-18T19:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/11/114907d2302e6327ffad9107ef1f509c_6237705437836787198_transformed.png",
+      "url": ""
+    },
+    {
+      "id": "pjsekai-event-229",
+      "game": "pjsekai",
+      "title": "Grotesque in the Mirror",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-11T06:00:00Z",
+      "end": "2026-12-19T11:59:59Z",
+      "image": "",
+      "url": ""
     },
     {
       "id": "pokemongo-dbd4ad4997",
@@ -637,6 +603,39 @@
       "url": "https://umamusume.jp/news/detail?id=3561"
     },
     {
+      "id": "pjsekai-gacha-4077",
+      "game": "pjsekai",
+      "title": "無極の業ガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-11T03:00:00Z",
+      "end": "2026-12-21T02:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
+      "id": "pjsekai-gacha-4078",
+      "game": "pjsekai",
+      "title": "[復刻]想望の星追い人ガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-12T03:00:00Z",
+      "end": "2026-12-21T02:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
+      "id": "pjsekai-gacha-4079",
+      "game": "pjsekai",
+      "title": "[復刻]Papilio Vinculatusガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-12T03:00:00Z",
+      "end": "2026-12-21T02:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
       "id": "pad-3824397ae9",
       "game": "pad",
       "title": "「トランプキングダム」シリーズが期間限定で登場！",
@@ -669,17 +668,6 @@
           "end": "2026-12-21T00:59:00Z"
         }
       ]
-    },
-    {
-      "id": "starrail-1454",
-      "game": "starrail",
-      "title": "イベント「世を満たす異器」：期間限定でトンネル遺物のドロップが2倍に！",
-      "cat": "other",
-      "reward": false,
-      "start": "2026-12-09T15:00:00Z",
-      "end": "2026-12-22T06:59:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/07/29/7c351cdea1d5a01b1fd6e8ba493d1c43_8057339953780521634_transformed.png",
-      "url": ""
     },
     {
       "id": "starrail-1406",
@@ -759,6 +747,17 @@
       "url": ""
     },
     {
+      "id": "starrail-1454",
+      "game": "starrail",
+      "title": "イベント「世を満たす異器」：期間限定でトンネル遺物のドロップが2倍に！",
+      "cat": "other",
+      "reward": false,
+      "start": "2026-12-10T04:00:00Z",
+      "end": "2026-12-22T19:59:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/07/29/7c351cdea1d5a01b1fd6e8ba493d1c43_8057339953780521634_transformed.png",
+      "url": ""
+    },
+    {
       "id": "starrail-1411",
       "game": "starrail",
       "title": "イベント「つかめ、開幕の贈り物！」について",
@@ -803,17 +802,6 @@
       "url": "https://bluearchive.jp/news/newsJump"
     },
     {
-      "id": "bluearchive-b00b9dab00",
-      "game": "bluearchive",
-      "title": "【新規コンテンツ】「仮想適性試験BETA」について",
-      "cat": "endgame",
-      "reward": true,
-      "start": "2026-10-28T07:00:00Z",
-      "end": "2026-12-23T01:59:00Z",
-      "image": "",
-      "url": "https://bluearchive.jp/news/newsJump"
-    },
-    {
       "id": "monst-a56bb9280a",
       "game": "monst",
       "title": "「破界の星墓」が12/1より期間限定で登場！本開催より新クエスト&一部階層が2グループに分かれて登場！",
@@ -829,6 +817,17 @@
           "end": "2026-12-21T02:59:00Z"
         }
       ]
+    },
+    {
+      "id": "fgo-75833a2ee5",
+      "game": "fgo",
+      "title": "『「クリスマス2026」開幕直前 ジャンヌ･ダルク(アーチャー)ピックアップ召喚』！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-11T09:00:00Z",
+      "end": "2026-12-23T03:59:00Z",
+      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
+      "url": "https://news.fate-go.jp/2026/12/christmas2026_cp_pu2/"
     },
     {
       "id": "fgo-e3841ab76a",
@@ -885,10 +884,6 @@
       "url": "https://battlecats.club/news/game/20261126_14th-event/",
       "deadlines": [
         {
-          "label": "大量の経験値をゲット！「超ゲリ経験値スペシャル」開催！",
-          "end": "2026-12-11T01:59:00Z"
-        },
-        {
           "label": "開催期間は2026年11月12日（木）11:00 ～ 2027年3月16日（火）10:59予定！",
           "end": "2026-12-12T01:59:00Z"
         }
@@ -923,10 +918,6 @@
       "url": "https://battlecats.club/news/game/20261112_14th/",
       "deadlines": [
         {
-          "label": "大量の経験値をゲット！「超ゲリ経験値スペシャル」開催！",
-          "end": "2026-12-11T01:59:00Z"
-        },
-        {
           "label": "14周年記念イベント開催期間",
           "end": "2026-12-25T01:59:00Z"
         }
@@ -937,7 +928,7 @@
       "game": "nyanko",
       "title": "『にゃんこ大戦争』14周年記念イベント 「脱獄物語」開催決定のお知らせ",
       "cat": "campaign",
-      "reward": true,
+      "reward": false,
       "start": "2026-11-12T02:00:00Z",
       "end": "2026-12-25T14:59:00Z",
       "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
@@ -1311,6 +1302,23 @@
       "url": "https://news.fate-go.jp/2026/12/angelic_bazaar/"
     },
     {
+      "id": "arknights-8b1cdf70f9",
+      "game": "arknights",
+      "title": "アークナイツ × マイリトルポニー コラボ",
+      "cat": "collab",
+      "reward": true,
+      "start": "2026-12-17T07:00:00Z",
+      "end": "2027-01-06T18:59:00Z",
+      "image": "",
+      "url": "https://www.arknights.jp/news/5331",
+      "deadlines": [
+        {
+          "label": "以降に受取可能：家具「友情の黒板」、龍門幣 × 50,000、上級作戦記録 × 30",
+          "end": "2026-12-26T18:59:00Z"
+        }
+      ]
+    },
+    {
       "id": "fgo-307adf5d68",
       "game": "fgo",
       "title": "アズライールの廟に新たな「地獄の試練」を開放！(2026年12月クエスト)",
@@ -1520,6 +1528,17 @@
       "end": "2027-01-31T14:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/web-shop/ogp.png",
       "url": "https://www.monster-strike.com/news/20261201_1.html"
+    },
+    {
+      "id": "starrail-1437",
+      "game": "starrail",
+      "title": "Ver.4.8ショップ更新",
+      "cat": "shop",
+      "reward": false,
+      "start": "2026-12-11T11:50:00Z",
+      "end": "2027-01-31T19:59:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/9700601b4e71aba8bc868823a32ea1b9_8324422916372903664_transformed.png",
+      "url": ""
     },
     {
       "id": "pokemongo-1a78bfbd77",
