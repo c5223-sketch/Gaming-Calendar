@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-11T15:08:56Z",
+  "updatedAt": "2026-12-12T09:36:27Z",
   "failed": [],
   "categories": [
     {
@@ -129,28 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "umamusume-9d1f0ca021",
-      "game": "umamusume",
-      "title": "レジェンドレース開催決定！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-06T03:00:00Z",
-      "end": "2026-12-11T19:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3577/Thumbnail/banner_EV_20261205_021.png?c=20261125155641",
-      "url": "https://umamusume.jp/news/detail?id=3577"
-    },
-    {
-      "id": "umamusume-c1eb03c31c",
-      "game": "umamusume",
-      "title": "レジェンドレース開催！",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-12-06T03:00:00Z",
-      "end": "2026-12-11T19:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3578/Thumbnail/banner_EV_20261206_021.png?c=20261125193104",
-      "url": "https://umamusume.jp/news/detail?id=3578"
-    },
     {
       "id": "arknights-6d37897135",
       "game": "arknights",
@@ -469,13 +447,7 @@
       "start": "2026-11-28T02:00:00Z",
       "end": "2026-12-16T01:59:00Z",
       "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261210_gokusennbatsu/",
-      "deadlines": [
-        {
-          "label": "その他の14周年記念イベントも引き続き開催中！",
-          "end": "2026-12-12T01:59:00Z"
-        }
-      ]
+      "url": "https://battlecats.club/news/game/20261210_gokusennbatsu/"
     },
     {
       "id": "monst-d08582bb78",
@@ -881,13 +853,7 @@
       "start": "2026-11-12T02:00:00Z",
       "end": "2026-12-25T01:59:00Z",
       "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261126_14th-event/",
-      "deadlines": [
-        {
-          "label": "開催期間は2026年11月12日（木）11:00 ～ 2027年3月16日（火）10:59予定！",
-          "end": "2026-12-12T01:59:00Z"
-        }
-      ]
+      "url": "https://battlecats.club/news/game/20261126_14th-event/"
     },
     {
       "id": "nyanko-deeecba995",
@@ -898,13 +864,7 @@
       "start": "2026-11-12T02:00:00Z",
       "end": "2026-12-25T01:59:00Z",
       "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261210_14th-event/",
-      "deadlines": [
-        {
-          "label": "あのシークレットキャラクターが登場するかも！？超激レア以上が必ず引ける「レジェンドチケット」販売！",
-          "end": "2026-12-12T01:59:00Z"
-        }
-      ]
+      "url": "https://battlecats.club/news/game/20261210_14th-event/"
     },
     {
       "id": "nyanko-0a749ea239",
