@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-12T09:36:27Z",
+  "updatedAt": "2026-12-13T04:28:38Z",
   "failed": [],
   "categories": [
     {
@@ -1200,10 +1200,6 @@
       "image": "https://prd-info-umamusume.akamaized.net/announce/3570/Thumbnail/banner_CP_20261130_001.png?c=20261202193145",
       "url": "https://umamusume.jp/news/detail?id=3570",
       "deadlines": [
-        {
-          "label": "「チャンピオンズカップ」記念プレゼント",
-          "end": "2026-12-13T02:59:00Z"
-        },
         {
           "label": "【阪神ジュベナイルフィリーズ応援の期間限定ミッション】",
           "end": "2026-12-13T19:59:00Z"
