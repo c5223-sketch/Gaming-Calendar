@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-13T21:39:49Z",
+  "updatedAt": "2026-12-14T14:08:38Z",
   "failed": [],
   "categories": [
     {
@@ -130,39 +130,6 @@
   ],
   "events": [
     {
-      "id": "monst-e64c42e161",
-      "game": "monst",
-      "title": "「激・獣神祭」12/11より開催！新限定キャラ「スカーレット」登場！10連ガチャ値引き券対象！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-10T15:00:00Z",
-      "end": "2026-12-14T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets_mt/upload/scaogp20261210.png",
-      "url": "https://www.monster-strike.com/news/20261210_7.html"
-    },
-    {
-      "id": "umamusume-b6f151fad0",
-      "game": "umamusume",
-      "title": "ストーリーイベント「寒星、灯るインバリアント」開催！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-30T03:00:00Z",
-      "end": "2026-12-14T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3583/Thumbnail/banner_EV_20261130_011.png?c=20261125175035",
-      "url": "https://umamusume.jp/news/detail?id=3583"
-    },
-    {
-      "id": "pokemongo-910798ced3",
-      "game": "pokemongo",
-      "title": "『Pokémon Champions』コラボイベント開催！",
-      "cat": "collab",
-      "reward": false,
-      "start": "2026-12-08T01:00:00Z",
-      "end": "2026-12-14T11:00:00Z",
-      "image": "",
-      "url": "https://pokemongo.com/ja/news/pokemon-champions-celebration-event-2026"
-    },
-    {
       "id": "pjsekai-gacha-4053",
       "game": "pjsekai",
       "title": "[MORE MORE JUMP！]★4メンバー確定ガチャ",
@@ -182,13 +149,7 @@
       "start": "2026-12-07T09:00:00Z",
       "end": "2026-12-14T18:59:00Z",
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/12/escape3_cp/",
-      "deadlines": [
-        {
-          "label": "",
-          "end": "2026-12-14T03:59:00Z"
-        }
-      ]
+      "url": "https://news.fate-go.jp/2026/12/escape3_cp/"
     },
     {
       "id": "genshin-21168",
@@ -298,6 +259,17 @@
       "start": "2026-11-15T20:00:00Z",
       "end": "2026-12-15T20:00:00Z",
       "image": "",
+      "url": ""
+    },
+    {
+      "id": "genshin-22078",
+      "game": "genshin",
+      "title": "Ver.7.3バージョンアップのお知らせ",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-14T03:10:00Z",
+      "end": "2026-12-15T22:00:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/07/30/c24d6da5527f40502a98e54ac9b76add_387667232039086149_transformed.jpg",
       "url": ""
     },
     {
@@ -838,6 +810,17 @@
       ]
     },
     {
+      "id": "nyanko-648644e8f7",
+      "game": "nyanko",
+      "title": "『にゃんこ大戦争』期間限定イベント「働くニャンタクロース！」開催！",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-14T02:00:00Z",
+      "end": "2026-12-28T01:59:00Z",
+      "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
+      "url": "https://battlecats.club/news/game/20261214_christmas/"
+    },
+    {
       "id": "umamusume-ce0d6d4072",
       "game": "umamusume",
       "title": "『「ウマ娘 プリティーダービー」×「Number」コラボキャンペーン第3弾』開催決定！",
@@ -877,10 +860,6 @@
       "url": "https://granbluefantasy.com/ja/news/9792/",
       "deadlines": [
         {
-          "label": "12/7（月）より、イベント「四象降臨」を開催予定です！",
-          "end": "2026-12-14T07:59:00Z"
-        },
-        {
           "label": "12/15（火）より、新イベント「レリキア・ディ・リナシタ」を開催予定です！",
           "end": "2026-12-22T07:59:00Z"
         }
@@ -900,6 +879,31 @@
         {
           "label": "",
           "end": "2026-12-23T01:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "arknights-0712662209",
+      "game": "arknights",
+      "title": "オムニバスストーリー「密林の腫瘍」",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-17T07:00:00Z",
+      "end": "2026-12-30T18:59:00Z",
+      "image": "",
+      "url": "https://www.arknights.jp/news/5335",
+      "deadlines": [
+        {
+          "label": "「猟犬の糜汁」を集めることで、インサイダー専用コーデ「ホリデーHDm25」をはじめ、様々な報酬を入手できます！",
+          "end": "2026-12-23T18:59:00Z"
+        },
+        {
+          "label": "2026年12月17日（木）16:00 ~ 2026年12月24日（木）3:59",
+          "end": "2026-12-26T18:59:00Z"
+        },
+        {
+          "label": "イベントスカウト券 × 2",
+          "end": "2026-12-30T14:59:00Z"
         }
       ]
     },
@@ -1074,6 +1078,17 @@
       "url": ""
     },
     {
+      "id": "zzz-1364",
+      "game": "zzz",
+      "title": "「胸の想いはマカフシギ！」イベント詳細",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-14T04:00:00Z",
+      "end": "2027-01-03T19:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/14/60621576d3831a9be6b2c2bbf8e193ef_8764992209642779014_transformed.png",
+      "url": ""
+    },
+    {
       "id": "umamusume-2a6143b3c9",
       "game": "umamusume",
       "title": "『10回引く!』の10回目には、SSRサポートカードが確定で出現します！",
@@ -1175,6 +1190,39 @@
           "end": "2027-01-03T02:59:00Z"
         }
       ]
+    },
+    {
+      "id": "genshin-22037",
+      "game": "genshin",
+      "title": "イベント祈願「極夜の明ける時」：「蘇る霜冠・アナスターシャ（氷）」確率UP！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-14T04:00:00Z",
+      "end": "2027-01-05T09:59:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/67b8121d39e6cdd2b167aa27bee77fa6_7995634446092695233_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-22038",
+      "game": "genshin",
+      "title": "イベント祈願「星に仕える者」：「スネージナヤパレスに侍る影・ダニカ（雷）」確率UP！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-14T04:00:00Z",
+      "end": "2027-01-05T09:59:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/00961079e288a4be89a160b6f24d1cfd_6950274119827598555_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-22043",
+      "game": "genshin",
+      "title": "イベント祈願「神鋳賦形」：「弓・白銀の夜明け」「両手剣・春の水」確率UP！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-14T04:00:00Z",
+      "end": "2027-01-05T09:59:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/f172714f3cd121272678bf081d6bca82_7524245429614594672_transformed.jpg",
+      "url": ""
     },
     {
       "id": "fgo-aebef191b5",
@@ -1394,6 +1442,94 @@
       "start": "2026-12-04T12:30:00Z",
       "end": "2027-01-14T15:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/9a0a0d890a515a60ca9e4e07010e83c0_1454560756037255484_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-22042",
+      "game": "genshin",
+      "title": "イベント「恵贈紀行」",
+      "cat": "shop",
+      "reward": false,
+      "start": "2026-12-14T04:00:00Z",
+      "end": "2027-01-24T19:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/0b9eb576ada5be9dbb83dd06757dfdbf_3123952596842590196_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-22050",
+      "game": "genshin",
+      "title": "「幻境奥秘・盤上の駆け引き」新作おしゃれアイテムが登場",
+      "cat": "shop",
+      "reward": false,
+      "start": "2026-12-14T04:00:00Z",
+      "end": "2027-01-24T19:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/ebc028d172c8c245893013939a628742_6889305530410057723_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-22051",
+      "game": "genshin",
+      "title": "「幻境奥秘・雲間の光と流れる霞」おしゃれアイテムが登場",
+      "cat": "shop",
+      "reward": false,
+      "start": "2026-12-14T04:00:00Z",
+      "end": "2027-01-24T19:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/d73d2efc33458aab33a478feb1be93c2_2443805999443363410_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-22039",
+      "game": "genshin",
+      "title": "期間中に魔神任務「彼女が愛する世界」をクリアすると、追加で原石、キャラクター突破素材などの報酬を獲得可能",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-14T04:00:00Z",
+      "end": "2027-01-26T06:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/e1b04977880e3f0a0ccb232e48d96eab_5132506004536732636_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-20661",
+      "game": "genshin",
+      "title": "「七聖召喚」鋳境の研鑽：巧妙なる思考の戦い",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-14T04:00:00Z",
+      "end": "2027-01-26T23:00:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/970dc4e9906fd1639d7228d8e911506e_8960508004541496913.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-22040",
+      "game": "genshin",
+      "title": "世界任務「宮廷メイドの心得」",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-14T04:00:00Z",
+      "end": "2027-01-26T23:00:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/61783f2fb67c774c272fc5689c2d2fcc_4594339834114117119_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-22053",
+      "game": "genshin",
+      "title": "「美しき褒賞・颯爽」に参加して、選べるおしゃれセット「アイスエッジ」を獲得しよう",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-14T04:00:00Z",
+      "end": "2027-01-26T23:00:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/9000cd83514f581d1ea34343c769c559_150573745815162585_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-22055",
+      "game": "genshin",
+      "title": "「棋戯シーズン」の開放について",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-14T04:00:00Z",
+      "end": "2027-01-26T23:00:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/25830b59767d225919f5e2f061036dde_4318303513934696076_transformed.jpg",
       "url": ""
     },
     {
