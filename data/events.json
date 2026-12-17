@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T21:05:04Z",
+  "updatedAt": "2026-12-17T05:53:52Z",
   "failed": [],
   "categories": [
     {
@@ -129,17 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "fgo-c336570fa1",
-      "game": "fgo",
-      "title": "『「FGO カルデア学園 ウィンターキャンプ 2026-2027」開催記念キャンペーン カルナピックアップ召喚』！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-10T09:00:00Z",
-      "end": "2026-12-17T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/12/winter2026-2027_cp1_pu/"
-    },
     {
       "id": "monst-40d7471953",
       "game": "monst",
@@ -1378,6 +1367,17 @@
           "end": "2026-12-31T14:59:00Z"
         }
       ]
+    },
+    {
+      "id": "monst-b8219fa8b3",
+      "game": "monst",
+      "title": "【みんなの銀行】期間限定 年末年始キャンペーンを12/17より開催！",
+      "cat": "campaign",
+      "reward": false,
+      "start": "2026-12-16T15:00:00Z",
+      "end": "2027-01-31T14:59:00Z",
+      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/web-shop/ogp.png",
+      "url": "https://www.monster-strike.com/news/20261217_1.html"
     },
     {
       "id": "starrail-1437",
