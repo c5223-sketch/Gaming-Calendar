@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T12:47:54Z",
+  "updatedAt": "2026-12-18T21:59:53Z",
   "failed": [],
   "categories": [
     {
@@ -129,34 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "monst-555f277e8d",
-      "game": "monst",
-      "title": "【2026年もありがとう】冬のストライカー応援CP！10連ガチャ値引き券が登場！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-01T15:00:00Z",
-      "end": "2026-12-18T18:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_2.html",
-      "deadlines": [
-        {
-          "label": "メダルやマジックストーンを集めるチャンス！",
-          "end": "2026-12-18T14:59:00Z"
-        }
-      ]
-    },
-    {
-      "id": "zzz-1368",
-      "game": "zzz",
-      "title": "「先遣賞金-区域防衛」イベント詳細",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-11T04:00:00Z",
-      "end": "2026-12-18T19:59:59Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/11/114907d2302e6327ffad9107ef1f509c_6237705437836787198_transformed.png",
-      "url": ""
-    },
     {
       "id": "pjsekai-event-229",
       "game": "pjsekai",
@@ -939,23 +911,6 @@
       "url": "https://pokemongo.com/ja/news/new-years-2027"
     },
     {
-      "id": "pokemongo-4745258066",
-      "game": "pokemongo",
-      "title": "「GOパス：12月」にはタマらないリワードが待っています！",
-      "cat": "shop",
-      "reward": false,
-      "start": "2026-12-01T01:00:00Z",
-      "end": "2027-01-05T01:00:00Z",
-      "image": "",
-      "url": "https://pokemongo.com/ja/news/go-pass-december-2026",
-      "deadlines": [
-        {
-          "label": "",
-          "end": "2027-01-03T14:59:00Z"
-        }
-      ]
-    },
-    {
       "id": "umamusume-f9fc6d456d",
       "game": "umamusume",
       "title": "秋のGⅠキャンペーン第3弾 開催！",
@@ -1413,6 +1368,17 @@
           "end": "2027-01-10T04:00:00Z"
         }
       ]
+    },
+    {
+      "id": "pokemongo-3ed460b421",
+      "game": "pokemongo",
+      "title": "「釣りに出かけています」イベントで「ヨワシ」が初めて登場！仲間を集めて出発しよう",
+      "cat": "event",
+      "reward": false,
+      "start": "2027-01-19T01:00:00Z",
+      "end": "2027-01-25T11:00:00Z",
+      "image": "",
+      "url": "https://pokemongo.com/ja/news/gone-fishing-2027"
     },
     {
       "id": "genshin-22039",
