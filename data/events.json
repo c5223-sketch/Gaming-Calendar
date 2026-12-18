@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T05:25:23Z",
+  "updatedAt": "2026-12-18T12:47:54Z",
   "failed": [],
   "categories": [
     {
@@ -280,6 +280,17 @@
       ]
     },
     {
+      "id": "monst-714339e56a",
+      "game": "monst",
+      "title": "ガチャ「グリーンファンタジー」12/20より開催！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-20T03:00:00Z",
+      "end": "2026-12-22T02:59:00Z",
+      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
+      "url": "https://www.monster-strike.com/news/20261218_2.html"
+    },
+    {
       "id": "starrail-1406",
       "game": "starrail",
       "title": "Ver.4.7イベント跳躍・その2",
@@ -412,23 +423,6 @@
       "url": "https://bluearchive.jp/news/newsJump"
     },
     {
-      "id": "monst-a56bb9280a",
-      "game": "monst",
-      "title": "「破界の星墓」が12/1より期間限定で登場！本開催より新クエスト&一部階層が2グループに分かれて登場！",
-      "cat": "endgame",
-      "reward": true,
-      "start": "2026-12-01T03:00:00Z",
-      "end": "2026-12-23T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_1.html",
-      "deadlines": [
-        {
-          "label": "」などの報酬をゲットできる！",
-          "end": "2026-12-21T02:59:00Z"
-        }
-      ]
-    },
-    {
       "id": "fgo-75833a2ee5",
       "game": "fgo",
       "title": "『「クリスマス2026」開幕直前 ジャンヌ･ダルク(アーチャー)ピックアップ召喚』！",
@@ -482,6 +476,17 @@
       "end": "2026-12-25T01:59:00Z",
       "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
       "url": "https://battlecats.club/news/game/20261210_14th-event/"
+    },
+    {
+      "id": "monst-45f4c2c45b",
+      "game": "monst",
+      "title": "6種類の「復刻モンストクリスマス」が12/22より開催！期間限定クエストも再登場！",
+      "cat": "rerun",
+      "reward": true,
+      "start": "2026-12-22T03:00:00Z",
+      "end": "2026-12-25T14:59:00Z",
+      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
+      "url": "https://www.monster-strike.com/news/20261218_3.html"
     },
     {
       "id": "monst-4e45d5f282",
@@ -573,7 +578,7 @@
       "title": "イベント「相違探求の理」：まちがい探しチャレンジ",
       "cat": "event",
       "reward": false,
-      "start": "2026-12-16T04:00:00Z",
+      "start": "2026-12-15T21:00:00Z",
       "end": "2026-12-27T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/ad27e8033aef25c68ee2e6d32128867e_9004325034858827520_transformed.jpg",
       "url": ""
@@ -629,6 +634,17 @@
       "url": "https://pokemongo.com/ja/news/winter-holiday-2026"
     },
     {
+      "id": "genshin-22076",
+      "game": "genshin",
+      "title": "Webイベント「終わりゆく厳冬」開催！イベントに参加すると、原石報酬が必ずもらえる！",
+      "cat": "campaign",
+      "reward": true,
+      "start": "2026-12-15T21:00:00Z",
+      "end": "2026-12-29T08:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/10/c5e9fc17ee7a3668188d908a119d1b7a_6809931242298376943_transformed.jpg",
+      "url": ""
+    },
+    {
       "id": "granblue-46527ffe6f",
       "game": "granblue",
       "title": "これからの『グランブルーファンタジー』2026年12月号",
@@ -644,17 +660,6 @@
           "end": "2026-12-22T07:59:00Z"
         }
       ]
-    },
-    {
-      "id": "genshin-22076",
-      "game": "genshin",
-      "title": "Webイベント「終わりゆく厳冬」開催！イベントに参加すると、原石報酬が必ずもらえる！",
-      "cat": "campaign",
-      "reward": true,
-      "start": "2026-12-16T04:00:00Z",
-      "end": "2026-12-29T15:59:59Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/10/c5e9fc17ee7a3668188d908a119d1b7a_6809931242298376943_transformed.jpg",
-      "url": ""
     },
     {
       "id": "bluearchive-13b294193c",
@@ -825,23 +830,6 @@
       ]
     },
     {
-      "id": "monst-2d73bc944e",
-      "game": "monst",
-      "title": "期間限定イベント「モンストクリスマス2026」がスタート！",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-12-01T19:00:00Z",
-      "end": "2027-01-01T18:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261126_4.html",
-      "deadlines": [
-        {
-          "label": "「クラッシュトレジャー」開催期間",
-          "end": "2026-12-20T18:59:00Z"
-        }
-      ]
-    },
-    {
       "id": "monst-000ae21f10",
       "game": "monst",
       "title": "モンストと『五等分の花嫁』とのクリスマス仕様のコラボイベント開催記念キャンペーンを実施！",
@@ -885,10 +873,6 @@
       "image": "https://www.monster-strike.com/assets_mt/upload/vBwDGpFH20261217.png",
       "url": "https://www.monster-strike.com/news/20261217_2.html",
       "deadlines": [
-        {
-          "label": "アプリ内の「ミッション」＞「期間限定」から「モンストキャンペーン公式Xアカウント」を開くと、「獣竜玉」1個がもらえる！",
-          "end": "2026-12-27T02:29:00Z"
-        },
         {
           "label": "チャレンジ内容",
           "end": "2026-12-27T02:59:00Z"
@@ -1026,7 +1010,7 @@
       "title": "イベント祈願「極夜の明ける時」：「蘇る霜冠・アナスターシャ（氷）」確率UP！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
+      "start": "2026-12-13T21:00:00Z",
       "end": "2027-01-05T09:59:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/67b8121d39e6cdd2b167aa27bee77fa6_7995634446092695233_transformed.jpg",
       "url": ""
@@ -1037,7 +1021,7 @@
       "title": "イベント祈願「星に仕える者」：「スネージナヤパレスに侍る影・ダニカ（雷）」確率UP！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
+      "start": "2026-12-13T21:00:00Z",
       "end": "2027-01-05T09:59:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/00961079e288a4be89a160b6f24d1cfd_6950274119827598555_transformed.jpg",
       "url": ""
@@ -1048,7 +1032,7 @@
       "title": "イベント祈願「神鋳賦形」：「弓・白銀の夜明け」「両手剣・春の水」確率UP！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
+      "start": "2026-12-13T21:00:00Z",
       "end": "2027-01-05T09:59:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/f172714f3cd121272678bf081d6bca82_7524245429614594672_transformed.jpg",
       "url": ""
@@ -1097,6 +1081,17 @@
           "end": "2026-12-31T03:59:00Z"
         }
       ]
+    },
+    {
+      "id": "monst-ecc72a520b",
+      "game": "monst",
+      "title": "「禁忌の獄」「禁忌の獄〜深淵〜」が12/21 12時より期間限定で登場！",
+      "cat": "endgame",
+      "reward": true,
+      "start": "2026-12-21T03:00:00Z",
+      "end": "2027-01-08T02:59:00Z",
+      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
+      "url": "https://www.monster-strike.com/news/20261218_1.html"
     },
     {
       "id": "pjsekai-gacha-4066",
@@ -1304,6 +1299,17 @@
       "url": ""
     },
     {
+      "id": "genshin-22034",
+      "game": "genshin",
+      "title": "「原神-テイワットメモリアル-」が公開！一緒にテイワットの思い出を振り返ってみましょう。",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-04T05:30:00Z",
+      "end": "2027-01-14T08:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/9a0a0d890a515a60ca9e4e07010e83c0_1454560756037255484_transformed.jpg",
+      "url": ""
+    },
+    {
       "id": "pjsekai-gacha-4071",
       "game": "pjsekai",
       "title": "[Leo/need]★4メンバー確定ガチャ",
@@ -1312,17 +1318,6 @@
       "start": "2026-11-25T03:00:00Z",
       "end": "2027-01-14T14:59:59Z",
       "image": "",
-      "url": ""
-    },
-    {
-      "id": "genshin-22034",
-      "game": "genshin",
-      "title": "「原神-テイワットメモリアル-」が公開！一緒にテイワットの思い出を振り返ってみましょう。",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-04T12:30:00Z",
-      "end": "2027-01-14T15:59:59Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/9a0a0d890a515a60ca9e4e07010e83c0_1454560756037255484_transformed.jpg",
       "url": ""
     },
     {
@@ -1375,7 +1370,7 @@
       "title": "イベント「恵贈紀行」",
       "cat": "shop",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
+      "start": "2026-12-13T21:00:00Z",
       "end": "2027-01-24T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/0b9eb576ada5be9dbb83dd06757dfdbf_3123952596842590196_transformed.jpg",
       "url": ""
@@ -1386,7 +1381,7 @@
       "title": "「幻境奥秘・盤上の駆け引き」新作おしゃれアイテムが登場",
       "cat": "shop",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
+      "start": "2026-12-13T21:00:00Z",
       "end": "2027-01-24T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/ebc028d172c8c245893013939a628742_6889305530410057723_transformed.jpg",
       "url": ""
@@ -1397,7 +1392,7 @@
       "title": "「幻境奥秘・雲間の光と流れる霞」おしゃれアイテムが登場",
       "cat": "shop",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
+      "start": "2026-12-13T21:00:00Z",
       "end": "2027-01-24T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/d73d2efc33458aab33a478feb1be93c2_2443805999443363410_transformed.jpg",
       "url": ""
@@ -1425,7 +1420,7 @@
       "title": "期間中に魔神任務「彼女が愛する世界」をクリアすると、追加で原石、キャラクター突破素材などの報酬を獲得可能",
       "cat": "event",
       "reward": true,
-      "start": "2026-12-14T04:00:00Z",
+      "start": "2026-12-13T21:00:00Z",
       "end": "2027-01-26T06:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/e1b04977880e3f0a0ccb232e48d96eab_5132506004536732636_transformed.jpg",
       "url": ""
@@ -1453,8 +1448,8 @@
       "title": "「七聖召喚」鋳境の研鑽：巧妙なる思考の戦い",
       "cat": "event",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
-      "end": "2027-01-26T23:00:00Z",
+      "start": "2026-12-13T21:00:00Z",
+      "end": "2027-01-26T16:00:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/970dc4e9906fd1639d7228d8e911506e_8960508004541496913.jpg",
       "url": ""
     },
@@ -1464,8 +1459,8 @@
       "title": "世界任務「宮廷メイドの心得」",
       "cat": "event",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
-      "end": "2027-01-26T23:00:00Z",
+      "start": "2026-12-13T21:00:00Z",
+      "end": "2027-01-26T16:00:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/61783f2fb67c774c272fc5689c2d2fcc_4594339834114117119_transformed.jpg",
       "url": ""
     },
@@ -1475,8 +1470,8 @@
       "title": "「美しき褒賞・颯爽」に参加して、選べるおしゃれセット「アイスエッジ」を獲得しよう",
       "cat": "event",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
-      "end": "2027-01-26T23:00:00Z",
+      "start": "2026-12-13T21:00:00Z",
+      "end": "2027-01-26T16:00:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/9000cd83514f581d1ea34343c769c559_150573745815162585_transformed.jpg",
       "url": ""
     },
@@ -1486,8 +1481,8 @@
       "title": "「棋戯シーズン」の開放について",
       "cat": "event",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
-      "end": "2027-01-26T23:00:00Z",
+      "start": "2026-12-13T21:00:00Z",
+      "end": "2027-01-26T16:00:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/25830b59767d225919f5e2f061036dde_4318303513934696076_transformed.jpg",
       "url": ""
     },
