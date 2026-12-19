@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-18T21:59:53Z",
+  "updatedAt": "2026-12-19T05:14:57Z",
   "failed": [],
   "categories": [
     {
@@ -1496,29 +1496,15 @@
       "url": ""
     },
     {
-      "id": "pokemongo-1a78bfbd77",
-      "game": "pokemongo",
-      "title": "シーズン「うたた寝の途」では「選べるタイムチャレンジ」で探索を自由に楽しもう",
-      "cat": "event",
+      "id": "starrail-1491",
+      "game": "starrail",
+      "title": "Ver.4.8「ナナシの勲功」更新",
+      "cat": "shop",
       "reward": false,
-      "start": "2026-12-15T01:00:00Z",
-      "end": "2027-02-21T11:00:00Z",
-      "image": "",
-      "url": "https://pokemongo.com/ja/news/choose-your-path-daydream-destinations-2026",
-      "deadlines": [
-        {
-          "label": "冒険するコースを選ぼう",
-          "end": "2026-12-21T11:00:00Z"
-        },
-        {
-          "label": "冒険するコースを選ぼう",
-          "end": "2027-01-18T11:00:00Z"
-        },
-        {
-          "label": "冒険するコースを選ぼう",
-          "end": "2027-02-01T11:00:00Z"
-        }
-      ]
+      "start": "2026-12-19T05:00:00Z",
+      "end": "2027-01-31T19:59:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/8d410ed7506e3e331045a50e7911a108_2766911761364809980_transformed.png",
+      "url": ""
     }
   ]
 }
