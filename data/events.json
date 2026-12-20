@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T05:03:12Z",
+  "updatedAt": "2026-12-20T12:19:05Z",
   "failed": [],
   "categories": [
     {
@@ -129,17 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "pokemongo-dbd4ad4997",
-      "game": "pokemongo",
-      "title": "「コピーポケモン」が登場する「コピースペシャルレイドデイ」開催！",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-12-18T10:00:00Z",
-      "end": "2026-12-20T09:59:00Z",
-      "image": "",
-      "url": "https://pokemongo.com/ja/news/clone-special-raid-day-2026"
-    },
     {
       "id": "fgo-0989e1c207",
       "game": "fgo",
@@ -539,7 +528,7 @@
       "title": "イベント「相違探求の理」：まちがい探しチャレンジ",
       "cat": "event",
       "reward": false,
-      "start": "2026-12-15T21:00:00Z",
+      "start": "2026-12-15T15:00:00Z",
       "end": "2026-12-27T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/ad27e8033aef25c68ee2e6d32128867e_9004325034858827520_transformed.jpg",
       "url": ""
@@ -600,8 +589,8 @@
       "title": "Webイベント「終わりゆく厳冬」開催！イベントに参加すると、原石報酬が必ずもらえる！",
       "cat": "campaign",
       "reward": true,
-      "start": "2026-12-15T21:00:00Z",
-      "end": "2026-12-29T08:59:59Z",
+      "start": "2026-12-15T15:00:00Z",
+      "end": "2026-12-29T02:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/10/c5e9fc17ee7a3668188d908a119d1b7a_6809931242298376943_transformed.jpg",
       "url": ""
     },
@@ -961,7 +950,7 @@
       "title": "イベント祈願「極夜の明ける時」：「蘇る霜冠・アナスターシャ（氷）」確率UP！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-12-13T21:00:00Z",
+      "start": "2026-12-13T15:00:00Z",
       "end": "2027-01-05T09:59:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/67b8121d39e6cdd2b167aa27bee77fa6_7995634446092695233_transformed.jpg",
       "url": ""
@@ -972,7 +961,7 @@
       "title": "イベント祈願「星に仕える者」：「スネージナヤパレスに侍る影・ダニカ（雷）」確率UP！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-12-13T21:00:00Z",
+      "start": "2026-12-13T15:00:00Z",
       "end": "2027-01-05T09:59:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/00961079e288a4be89a160b6f24d1cfd_6950274119827598555_transformed.jpg",
       "url": ""
@@ -983,7 +972,7 @@
       "title": "イベント祈願「神鋳賦形」：「弓・白銀の夜明け」「両手剣・春の水」確率UP！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-12-13T21:00:00Z",
+      "start": "2026-12-13T15:00:00Z",
       "end": "2027-01-05T09:59:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/f172714f3cd121272678bf081d6bca82_7524245429614594672_transformed.jpg",
       "url": ""
@@ -1255,8 +1244,8 @@
       "title": "「原神-テイワットメモリアル-」が公開！一緒にテイワットの思い出を振り返ってみましょう。",
       "cat": "event",
       "reward": false,
-      "start": "2026-12-04T05:30:00Z",
-      "end": "2027-01-14T08:59:59Z",
+      "start": "2026-12-03T23:30:00Z",
+      "end": "2027-01-14T02:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/9a0a0d890a515a60ca9e4e07010e83c0_1454560756037255484_transformed.jpg",
       "url": ""
     },
@@ -1321,7 +1310,7 @@
       "title": "イベント「恵贈紀行」",
       "cat": "shop",
       "reward": false,
-      "start": "2026-12-13T21:00:00Z",
+      "start": "2026-12-13T15:00:00Z",
       "end": "2027-01-24T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/0b9eb576ada5be9dbb83dd06757dfdbf_3123952596842590196_transformed.jpg",
       "url": ""
@@ -1332,7 +1321,7 @@
       "title": "「幻境奥秘・盤上の駆け引き」新作おしゃれアイテムが登場",
       "cat": "shop",
       "reward": false,
-      "start": "2026-12-13T21:00:00Z",
+      "start": "2026-12-13T15:00:00Z",
       "end": "2027-01-24T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/ebc028d172c8c245893013939a628742_6889305530410057723_transformed.jpg",
       "url": ""
@@ -1343,7 +1332,7 @@
       "title": "「幻境奥秘・雲間の光と流れる霞」おしゃれアイテムが登場",
       "cat": "shop",
       "reward": false,
-      "start": "2026-12-13T21:00:00Z",
+      "start": "2026-12-13T15:00:00Z",
       "end": "2027-01-24T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/d73d2efc33458aab33a478feb1be93c2_2443805999443363410_transformed.jpg",
       "url": ""
@@ -1382,9 +1371,53 @@
       "title": "期間中に魔神任務「彼女が愛する世界」をクリアすると、追加で原石、キャラクター突破素材などの報酬を獲得可能",
       "cat": "event",
       "reward": true,
-      "start": "2026-12-13T21:00:00Z",
+      "start": "2026-12-13T15:00:00Z",
       "end": "2027-01-26T06:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/e1b04977880e3f0a0ccb232e48d96eab_5132506004536732636_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-20661",
+      "game": "genshin",
+      "title": "「七聖召喚」鋳境の研鑽：巧妙なる思考の戦い",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-13T15:00:00Z",
+      "end": "2027-01-26T10:00:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/970dc4e9906fd1639d7228d8e911506e_8960508004541496913.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-22040",
+      "game": "genshin",
+      "title": "世界任務「宮廷メイドの心得」",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-13T15:00:00Z",
+      "end": "2027-01-26T10:00:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/61783f2fb67c774c272fc5689c2d2fcc_4594339834114117119_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-22053",
+      "game": "genshin",
+      "title": "「美しき褒賞・颯爽」に参加して、選べるおしゃれセット「アイスエッジ」を獲得しよう",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-13T15:00:00Z",
+      "end": "2027-01-26T10:00:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/9000cd83514f581d1ea34343c769c559_150573745815162585_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-22055",
+      "game": "genshin",
+      "title": "「棋戯シーズン」の開放について",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-13T15:00:00Z",
+      "end": "2027-01-26T10:00:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/25830b59767d225919f5e2f061036dde_4318303513934696076_transformed.jpg",
       "url": ""
     },
     {
@@ -1403,50 +1436,6 @@
           "end": "2026-12-27T02:59:00Z"
         }
       ]
-    },
-    {
-      "id": "genshin-20661",
-      "game": "genshin",
-      "title": "「七聖召喚」鋳境の研鑽：巧妙なる思考の戦い",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-13T21:00:00Z",
-      "end": "2027-01-26T16:00:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/970dc4e9906fd1639d7228d8e911506e_8960508004541496913.jpg",
-      "url": ""
-    },
-    {
-      "id": "genshin-22040",
-      "game": "genshin",
-      "title": "世界任務「宮廷メイドの心得」",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-13T21:00:00Z",
-      "end": "2027-01-26T16:00:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/61783f2fb67c774c272fc5689c2d2fcc_4594339834114117119_transformed.jpg",
-      "url": ""
-    },
-    {
-      "id": "genshin-22053",
-      "game": "genshin",
-      "title": "「美しき褒賞・颯爽」に参加して、選べるおしゃれセット「アイスエッジ」を獲得しよう",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-13T21:00:00Z",
-      "end": "2027-01-26T16:00:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/9000cd83514f581d1ea34343c769c559_150573745815162585_transformed.jpg",
-      "url": ""
-    },
-    {
-      "id": "genshin-22055",
-      "game": "genshin",
-      "title": "「棋戯シーズン」の開放について",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-13T21:00:00Z",
-      "end": "2027-01-26T16:00:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/25830b59767d225919f5e2f061036dde_4318303513934696076_transformed.jpg",
-      "url": ""
     },
     {
       "id": "fgo-647dd77d78",
