@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T12:19:05Z",
+  "updatedAt": "2026-12-20T21:38:01Z",
   "failed": [],
   "categories": [
     {
@@ -129,28 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "fgo-0989e1c207",
-      "game": "fgo",
-      "title": "『「FGO カルデア学園 ウィンターキャンプ 2026-2027」栃木会場開催記念キャンペーン』開催！",
-      "cat": "campaign",
-      "reward": true,
-      "start": "2026-12-10T09:00:00Z",
-      "end": "2026-12-20T18:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/12/winter2026-2027_cp1/"
-    },
-    {
-      "id": "starrail-1452",
-      "game": "starrail",
-      "title": "Ver.4.7「ナナシの勲功」更新",
-      "cat": "shop",
-      "reward": false,
-      "start": "2026-11-07T04:00:00Z",
-      "end": "2026-12-20T19:59:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/18/90f63139ef499ca70f9a01b653d8d8c8_8899210115903792394_transformed.png",
-      "url": ""
-    },
     {
       "id": "umamusume-9624b76873",
       "game": "umamusume",
@@ -428,6 +406,17 @@
       "url": "https://battlecats.club/news/game/20261210_14th-event/"
     },
     {
+      "id": "pjsekai-event-230",
+      "game": "pjsekai",
+      "title": "25時、ナイトコードで。 Memories",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-21T06:00:00Z",
+      "end": "2026-12-25T11:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
       "id": "monst-45f4c2c45b",
       "game": "monst",
       "title": "6種類の「復刻モンストクリスマス」が12/22より開催！期間限定クエストも再登場！",
@@ -476,6 +465,39 @@
       "end": "2026-12-25T14:59:00Z",
       "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
       "url": "https://battlecats.club/news/game/20261106_14th/"
+    },
+    {
+      "id": "pjsekai-gacha-4081",
+      "game": "pjsekai",
+      "title": "25時、ナイトコードで。 Memoriesガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-21T03:00:00Z",
+      "end": "2026-12-26T02:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
+      "id": "pjsekai-gacha-4082",
+      "game": "pjsekai",
+      "title": "[100回限定]25時、ナイトコードで。 Memories 育成応援プライズガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-21T03:00:00Z",
+      "end": "2026-12-26T02:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
+      "id": "pjsekai-gacha-4083",
+      "game": "pjsekai",
+      "title": "[初心者応援]25時、ナイトコードで。 Memories グローアップギフトガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-21T03:00:00Z",
+      "end": "2026-12-26T02:59:59Z",
+      "image": "",
+      "url": ""
     },
     {
       "id": "pad-b96f65dbab",
@@ -612,6 +634,50 @@
       ]
     },
     {
+      "id": "pjsekai-gacha-4085",
+      "game": "pjsekai",
+      "title": "[鏡音リン]HAPPY ANNIVERSARY2026ガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-22T15:00:00Z",
+      "end": "2026-12-29T14:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
+      "id": "pjsekai-gacha-4086",
+      "game": "pjsekai",
+      "title": "[鏡音リン]HAPPY ANNIVERSARYメモリーズガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-22T15:00:00Z",
+      "end": "2026-12-29T14:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
+      "id": "pjsekai-gacha-4087",
+      "game": "pjsekai",
+      "title": "[鏡音レン]HAPPY ANNIVERSARY2026ガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-22T15:00:00Z",
+      "end": "2026-12-29T14:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
+      "id": "pjsekai-gacha-4088",
+      "game": "pjsekai",
+      "title": "[鏡音レン]HAPPY ANNIVERSARYメモリーズガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-22T15:00:00Z",
+      "end": "2026-12-29T14:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
       "id": "bluearchive-13b294193c",
       "game": "bluearchive",
       "title": "【復刻イベント】「魔法少女ヘヴィキャリバー～エラの野望と正義の資格～」紹介",
@@ -722,17 +788,7 @@
       "start": "2026-10-31T19:00:00Z",
       "end": "2026-12-31T14:59:00Z",
       "image": "https://pad.gungho.jp/member/event/2610_pad_thanks/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/event/2610_pad_thanks/",
-      "deadlines": [
-        {
-          "label": "未知の新星【超重力】",
-          "end": "2026-12-20T14:59:00Z"
-        },
-        {
-          "label": "「動画視聴ボーナス」スタミナ回復が4回にアップ！",
-          "end": "2026-12-20T18:59:00Z"
-        }
-      ]
+      "url": "https://pad.gungho.jp/member/event/2610_pad_thanks/"
     },
     {
       "id": "monst-ce8de7d1cf",
@@ -910,10 +966,6 @@
       "image": "https://prd-info-umamusume.akamaized.net/announce/3570/Thumbnail/banner_CP_20261130_001.png?c=20261202193145",
       "url": "https://umamusume.jp/news/detail?id=3570",
       "deadlines": [
-        {
-          "label": "【朝日杯フューチュリティステークス応援の期間限定ミッション】",
-          "end": "2026-12-20T19:59:00Z"
-        },
         {
           "label": "「全日本2歳優駿」記念プレゼント",
           "end": "2026-12-23T02:59:00Z"
@@ -1500,6 +1552,17 @@
       "start": "2026-12-19T05:00:00Z",
       "end": "2027-01-31T19:59:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/8d410ed7506e3e331045a50e7911a108_2766911761364809980_transformed.png",
+      "url": ""
+    },
+    {
+      "id": "pjsekai-gacha-4084",
+      "game": "pjsekai",
+      "title": "[25時、ナイトコードで。]★4メンバー確定ガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-21T03:00:00Z",
+      "end": "2027-02-09T14:59:59Z",
+      "image": "",
       "url": ""
     }
   ]
