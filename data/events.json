@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-21T05:42:29Z",
+  "updatedAt": "2026-12-21T15:24:57Z",
   "failed": [],
   "categories": [
     {
@@ -129,28 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "pad-3824397ae9",
-      "game": "pad",
-      "title": "「トランプキングダム」シリーズが期間限定で登場！",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-12-07T01:00:00Z",
-      "end": "2026-12-21T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/carnival/playing-card-kingdom/2612/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/carnival/playing-card-kingdom/2612/"
-    },
-    {
-      "id": "pad-4bf6067b7b",
-      "game": "pad",
-      "title": "トランプキングダムフェス",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-12-07T01:00:00Z",
-      "end": "2026-12-21T14:59:00Z",
-      "image": "https://pad.gungho.jp/member/carnival/playing-card-kingdom/2612/gacha/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/carnival/playing-card-kingdom/2612/gacha/"
-    },
     {
       "id": "monst-714339e56a",
       "game": "monst",
@@ -326,6 +304,17 @@
       "end": "2026-12-23T18:59:00Z",
       "image": "",
       "url": "https://www.arknights.jp/news/5298"
+    },
+    {
+      "id": "monst-7f1369bf1b",
+      "game": "monst",
+      "title": "ガチャ「STARLIGHT MIRAGE」12/22より開催！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-22T03:00:00Z",
+      "end": "2026-12-24T02:59:00Z",
+      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
+      "url": "https://www.monster-strike.com/news/20261221_1.html"
     },
     {
       "id": "nyanko-76998c7bf3",
@@ -713,6 +702,17 @@
       "url": "https://news.fate-go.jp/2026/12/christmas2026_pu/"
     },
     {
+      "id": "fgo-7134f49ab4",
+      "game": "fgo",
+      "title": "「清麗の夜は仄かな淡雪のようで 天草四郎ピックアップ召喚」！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-21T09:00:00Z",
+      "end": "2026-12-31T14:59:00Z",
+      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
+      "url": "https://news.fate-go.jp/2026/12/christmas2026_pu3/"
+    },
+    {
       "id": "fgo-d3184c65e6",
       "game": "fgo",
       "title": "「清麗の夜は仄かな淡雪のようでピックアップ2召喚」！",
@@ -911,6 +911,28 @@
       "url": "https://granbluefantasy.com/ja/news/9819/"
     },
     {
+      "id": "granblue-76e07c8a56",
+      "game": "granblue",
+      "title": "スカイスコープ「ウィンターミッション」開催のお知らせ",
+      "cat": "campaign",
+      "reward": false,
+      "start": "2026-12-21T20:00:00Z",
+      "end": "2027-01-04T19:59:00Z",
+      "image": "",
+      "url": "https://granbluefantasy.com/ja/news/9801/"
+    },
+    {
+      "id": "granblue-a03c552aaf",
+      "game": "granblue",
+      "title": "「編成スターターセットプレゼントキャンペーン」開催のお知らせ",
+      "cat": "campaign",
+      "reward": false,
+      "start": "2026-12-21T15:00:00Z",
+      "end": "2027-01-04T19:59:00Z",
+      "image": "",
+      "url": "https://granbluefantasy.com/ja/news/9798/"
+    },
+    {
       "id": "umamusume-f9fc6d456d",
       "game": "umamusume",
       "title": "秋のGⅠキャンペーン第3弾 開催！",
@@ -1095,6 +1117,39 @@
       ]
     },
     {
+      "id": "pad-0365215f20",
+      "game": "pad",
+      "title": "『年末年始イベント！』開催！",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-22T07:00:00Z",
+      "end": "2027-01-11T18:59:00Z",
+      "image": "https://pad.gungho.jp/member/event/2612/img/top.jpg",
+      "url": "https://pad.gungho.jp/member/event/2612/",
+      "deadlines": [
+        {
+          "label": "新年に向けて「年末カウントダウンダンジョン」登場！",
+          "end": "2026-12-31T14:59:00Z"
+        },
+        {
+          "label": "「動画視聴ボーナス」BOXの拡張が4回にアップ！",
+          "end": "2027-01-03T18:59:00Z"
+        },
+        {
+          "label": "ドロップ交換50%OFFセール！",
+          "end": "2027-01-05T02:59:00Z"
+        },
+        {
+          "label": "ドロップ交換できるモンスターに「魔法のコンパス」が登場！",
+          "end": "2027-01-11T02:59:00Z"
+        },
+        {
+          "label": "「降臨ノーコンチャレンジ！」開催！",
+          "end": "2027-01-11T14:59:00Z"
+        }
+      ]
+    },
+    {
       "id": "zzz-1360",
       "game": "zzz",
       "title": "「放送開始」イベント詳細",
@@ -1187,6 +1242,17 @@
       "end": "2027-01-12T14:59:00Z",
       "image": "",
       "url": "https://www.arknights.jp/news/5242"
+    },
+    {
+      "id": "granblue-3136020918",
+      "game": "granblue",
+      "title": "グラパス ポスターチェックインキャンペーン開催のお知らせ",
+      "cat": "shop",
+      "reward": false,
+      "start": "2026-12-21T15:00:00Z",
+      "end": "2027-01-12T14:59:00Z",
+      "image": "",
+      "url": "https://granbluefantasy.com/ja/news/9822/"
     },
     {
       "id": "monst-bd608cbc58",
@@ -1506,27 +1572,6 @@
       ]
     },
     {
-      "id": "fgo-647dd77d78",
-      "game": "fgo",
-      "title": "「メインクエストクリア応援キャンペーン」開催！",
-      "cat": "campaign",
-      "reward": true,
-      "start": "2026-12-01T09:00:00Z",
-      "end": "2027-01-31T14:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/12/main_quest_clear_cp/",
-      "deadlines": [
-        {
-          "label": "",
-          "end": "2026-12-22T03:59:00Z"
-        },
-        {
-          "label": "",
-          "end": "2026-12-31T14:59:00Z"
-        }
-      ]
-    },
-    {
       "id": "monst-b8219fa8b3",
       "game": "monst",
       "title": "【みんなの銀行】期間限定 年末年始キャンペーンを12/17より開催！",
@@ -1536,6 +1581,23 @@
       "end": "2027-01-31T14:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/web-shop/ogp.png",
       "url": "https://www.monster-strike.com/news/20261217_1.html"
+    },
+    {
+      "id": "pad-380fe5686b",
+      "game": "pad",
+      "title": "「花嵐」称号チャレンジ開催！！",
+      "cat": "endgame",
+      "reward": true,
+      "start": "2026-12-22T07:00:00Z",
+      "end": "2027-01-31T14:59:00Z",
+      "image": "https://pad.gungho.jp/member/dungeon/2612/img/top.jpg",
+      "url": "https://pad.gungho.jp/member/dungeon/2612/",
+      "deadlines": [
+        {
+          "label": "3,600円",
+          "end": "2027-01-03T14:59:00Z"
+        }
+      ]
     },
     {
       "id": "arknights-1c2117feee",
