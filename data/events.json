@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-20T21:38:01Z",
+  "updatedAt": "2026-12-21T05:42:29Z",
   "failed": [],
   "categories": [
     {
@@ -130,50 +130,6 @@
   ],
   "events": [
     {
-      "id": "umamusume-9624b76873",
-      "game": "umamusume",
-      "title": "オグリキャップ リバイバルピックアップ プリティーダービーガチャ開催！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-30T03:00:00Z",
-      "end": "2026-12-21T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3561/Thumbnail/announce_banner_3490.png?c=20261124120849",
-      "url": "https://umamusume.jp/news/detail?id=3561"
-    },
-    {
-      "id": "pjsekai-gacha-4077",
-      "game": "pjsekai",
-      "title": "無極の業ガチャ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-11T03:00:00Z",
-      "end": "2026-12-21T02:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
-      "id": "pjsekai-gacha-4078",
-      "game": "pjsekai",
-      "title": "[復刻]想望の星追い人ガチャ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-12T03:00:00Z",
-      "end": "2026-12-21T02:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
-      "id": "pjsekai-gacha-4079",
-      "game": "pjsekai",
-      "title": "[復刻]Papilio Vinculatusガチャ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-12T03:00:00Z",
-      "end": "2026-12-21T02:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
       "id": "pad-3824397ae9",
       "game": "pad",
       "title": "「トランプキングダム」シリーズが期間限定で登場！",
@@ -182,13 +138,7 @@
       "start": "2026-12-07T01:00:00Z",
       "end": "2026-12-21T14:59:00Z",
       "image": "https://pad.gungho.jp/member/carnival/playing-card-kingdom/2612/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/carnival/playing-card-kingdom/2612/",
-      "deadlines": [
-        {
-          "label": "トランプキングダムフェス開催！",
-          "end": "2026-12-21T00:59:00Z"
-        }
-      ]
+      "url": "https://pad.gungho.jp/member/carnival/playing-card-kingdom/2612/"
     },
     {
       "id": "pad-4bf6067b7b",
@@ -199,13 +149,7 @@
       "start": "2026-12-07T01:00:00Z",
       "end": "2026-12-21T14:59:00Z",
       "image": "https://pad.gungho.jp/member/carnival/playing-card-kingdom/2612/gacha/img/top.jpg",
-      "url": "https://pad.gungho.jp/member/carnival/playing-card-kingdom/2612/gacha/",
-      "deadlines": [
-        {
-          "label": "2026.12.04",
-          "end": "2026-12-21T00:59:00Z"
-        }
-      ]
+      "url": "https://pad.gungho.jp/member/carnival/playing-card-kingdom/2612/gacha/"
     },
     {
       "id": "monst-714339e56a",
@@ -956,6 +900,17 @@
       "url": "https://pokemongo.com/ja/news/new-years-2027"
     },
     {
+      "id": "granblue-5a671b0804",
+      "game": "granblue",
+      "title": "「サプライズ！！カムバックキャンペーン」開催のお知らせ",
+      "cat": "campaign",
+      "reward": false,
+      "start": "2026-12-21T05:00:00Z",
+      "end": "2027-01-04T19:59:00Z",
+      "image": "",
+      "url": "https://granbluefantasy.com/ja/news/9819/"
+    },
+    {
       "id": "umamusume-f9fc6d456d",
       "game": "umamusume",
       "title": "秋のGⅠキャンペーン第3弾 開催！",
@@ -1151,6 +1106,39 @@
       "url": ""
     },
     {
+      "id": "zzz-1362",
+      "game": "zzz",
+      "title": "「星路を辿って、約束へ」イベント詳細",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-21T04:15:00Z",
+      "end": "2027-01-11T19:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/21/e1bf2dda18a2faa49b91251f1dbc7455_6976290080050816788_transformed.png",
+      "url": ""
+    },
+    {
+      "id": "zzz-1365",
+      "game": "zzz",
+      "title": "「フルボリュームバトル！」イベント詳細",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-21T04:30:00Z",
+      "end": "2027-01-11T19:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/21/8fcee69e2d4f3a5c959a8113aef26bdb_8279101540865247307_transformed.png",
+      "url": ""
+    },
+    {
+      "id": "zzz-1369",
+      "game": "zzz",
+      "title": "「棚から『ンナンナ』」イベント詳細",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-21T04:00:00Z",
+      "end": "2027-01-11T19:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/21/330367a1e6489ff057aad8876ee9e1b9_3232713411608712731_transformed.jpg",
+      "url": ""
+    },
+    {
       "id": "zzz-267",
       "game": "zzz",
       "title": "「泡沫の劇はいずこへ帰る」イベント詳細",
@@ -1171,6 +1159,23 @@
       "end": "2027-01-12T06:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/26/b37fd809097eae961219fd7e1431b039_4470135621653435436_transformed.jpg",
       "url": ""
+    },
+    {
+      "id": "granblue-7ef7ad7108",
+      "game": "granblue",
+      "title": "グランデフェス開催＆新キャラクタークリスマスバージョン「クビラ」「ネハン」紹介＆「トゥインクルナイトスキンセット」販売のお知らせ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-21T05:00:00Z",
+      "end": "2027-01-12T09:59:00Z",
+      "image": "",
+      "url": "https://granbluefantasy.com/ja/news/9802/",
+      "deadlines": [
+        {
+          "label": "グランデフェス開催！",
+          "end": "2026-12-24T09:59:00Z"
+        }
+      ]
     },
     {
       "id": "arknights-23b9375c1d",
@@ -1418,6 +1423,17 @@
       "url": "https://pokemongo.com/ja/news/gone-fishing-2027"
     },
     {
+      "id": "genshin-21168",
+      "game": "genshin",
+      "title": "イベント「幽境の激戦」：乱れた地脈に挑戦",
+      "cat": "endgame",
+      "reward": true,
+      "start": "2026-12-20T15:00:00Z",
+      "end": "2027-01-25T19:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/6eee243f86d303c0978d5da20a526839_4347947823368352253_transformed.jpg",
+      "url": ""
+    },
+    {
       "id": "genshin-22039",
       "game": "genshin",
       "title": "期間中に魔神任務「彼女が愛する世界」をクリアすると、追加で原石、キャラクター突破素材などの報酬を獲得可能",
@@ -1533,6 +1549,47 @@
       "url": "https://www.arknights.jp/news/5365"
     },
     {
+      "id": "granblue-aa752c2a31",
+      "game": "granblue",
+      "title": "ゆく年くる年キャンペーン開催のお知らせ",
+      "cat": "campaign",
+      "reward": true,
+      "start": "2026-12-21T05:00:00Z",
+      "end": "2027-01-31T19:59:00Z",
+      "image": "",
+      "url": "https://granbluefantasy.com/ja/news/9806/",
+      "deadlines": [
+        {
+          "label": "【1】毎日最高200連ガチャ無料ルーレットキャンペーン",
+          "end": "2026-12-22T19:59:00Z"
+        },
+        {
+          "label": "",
+          "end": "2026-12-27T19:59:00Z"
+        },
+        {
+          "label": "",
+          "end": "2027-01-03T19:59:00Z"
+        },
+        {
+          "label": "",
+          "end": "2027-01-04T19:59:00Z"
+        },
+        {
+          "label": "",
+          "end": "2027-01-10T19:59:00Z"
+        },
+        {
+          "label": "",
+          "end": "2027-01-17T19:59:00Z"
+        },
+        {
+          "label": "",
+          "end": "2027-01-24T19:59:00Z"
+        }
+      ]
+    },
+    {
       "id": "starrail-1437",
       "game": "starrail",
       "title": "Ver.4.8ショップ更新",
@@ -1552,6 +1609,17 @@
       "start": "2026-12-19T05:00:00Z",
       "end": "2027-01-31T19:59:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/20/8d410ed7506e3e331045a50e7911a108_2766911761364809980_transformed.png",
+      "url": ""
+    },
+    {
+      "id": "starrail-1495",
+      "game": "starrail",
+      "title": "開拓クエスト「フィルムから来た旅人」について",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-21T03:00:00Z",
+      "end": "2027-01-31T22:00:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/24/5f6479dffa548b811a4dcd9b1624066f_4028353920661531127_transformed.png",
       "url": ""
     },
     {
