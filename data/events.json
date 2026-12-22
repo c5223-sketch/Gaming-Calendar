@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T14:03:17Z",
+  "updatedAt": "2026-12-22T23:08:49Z",
   "failed": [],
   "categories": [
     {
@@ -129,83 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "starrail-1456",
-      "game": "starrail",
-      "title": "Ver.4.7ショップ更新",
-      "cat": "shop",
-      "reward": false,
-      "start": "2026-12-20T04:00:00Z",
-      "end": "2026-12-22T16:00:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/18/560b296e05bf80463ec1fbe4379cdbfd_5494437809072067796_transformed.png",
-      "url": ""
-    },
-    {
-      "id": "bluearchive-6d05f1e405",
-      "game": "bluearchive",
-      "title": "（4）大決戦 「市街地戦・KAITEN FX Mk.0」開催",
-      "cat": "endgame",
-      "reward": true,
-      "start": "2026-12-16T02:00:00Z",
-      "end": "2026-12-22T18:59:00Z",
-      "image": "",
-      "url": "https://bluearchive.jp/news/newsJump"
-    },
-    {
-      "id": "bluearchive-de7916c60f",
-      "game": "bluearchive",
-      "title": "（3）制約解除決戦「コクマー」開催",
-      "cat": "endgame",
-      "reward": true,
-      "start": "2026-11-26T02:00:00Z",
-      "end": "2026-12-22T18:59:00Z",
-      "image": "",
-      "url": "https://bluearchive.jp/news/newsJump"
-    },
-    {
-      "id": "starrail-1402",
-      "game": "starrail",
-      "title": "「劇場版もふもふ号：ドタバタキッチン」：スイーツ店を経営しながら、漫画原稿を完成させて、自塑樹脂などの報酬を獲得しましょう！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-10T06:00:00Z",
-      "end": "2026-12-22T19:59:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/04/371ac5521b4253764ef06cd0e308455e_4937237910467313378_transformed.png",
-      "url": ""
-    },
-    {
-      "id": "starrail-1404",
-      "game": "starrail",
-      "title": "コスチューム獲得イベント「スペース美学・幻楽のファッションショー」について",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-10-30T12:45:00Z",
-      "end": "2026-12-22T19:59:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/22/af0e3107a9123d33a7d9fd0c0c02146b_4941571620391200889_transformed.png",
-      "url": ""
-    },
-    {
-      "id": "starrail-1414",
-      "game": "starrail",
-      "title": "「スターピースフェスティバル：スターへの道」 強敵を倒して、運命の足跡などの報酬を獲得しましょう！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-11-10T07:00:00Z",
-      "end": "2026-12-22T19:59:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/18/1675cc6b62a4966433d4c9e40752b549_3846997927858429424_transformed.png",
-      "url": ""
-    },
-    {
-      "id": "starrail-1411",
-      "game": "starrail",
-      "title": "イベント「つかめ、開幕の贈り物！」について",
-      "cat": "campaign",
-      "reward": false,
-      "start": "2026-10-30T12:20:00Z",
-      "end": "2026-12-22T21:59:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/10/19/6779cb5d1ef8777321793373ab070b39_1170361812769161067_transformed.png",
-      "url": ""
-    },
     {
       "id": "bluearchive-3a162a22c4",
       "game": "bluearchive",
@@ -734,10 +657,6 @@
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
       "url": "https://www.monster-strike.com/news/20261217_3.html",
       "deadlines": [
-        {
-          "label": "マルチの参加人数が多いほど、よりたくさんスタミナがバック！",
-          "end": "2026-12-22T14:59:00Z"
-        },
         {
           "label": "消費ポイントを気にせず「追憶の書庫」をプレイするチャンス！",
           "end": "2026-12-23T14:59:00Z"
@@ -1630,10 +1549,6 @@
       "image": "",
       "url": "https://granbluefantasy.com/ja/news/9806/",
       "deadlines": [
-        {
-          "label": "【1】毎日最高200連ガチャ無料ルーレットキャンペーン",
-          "end": "2026-12-22T19:59:00Z"
-        },
         {
           "label": "",
           "end": "2026-12-27T19:59:00Z"
