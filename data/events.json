@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-23T13:50:56Z",
+  "updatedAt": "2026-12-23T22:57:38Z",
   "failed": [],
   "categories": [
     {
@@ -129,17 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "arknights-7eadfc10ff",
-      "game": "arknights",
-      "title": "危機契約#5 作戦コード「澄墨」",
-      "cat": "endgame",
-      "reward": true,
-      "start": "2026-12-10T07:00:00Z",
-      "end": "2026-12-23T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5298"
-    },
     {
       "id": "monst-7f1369bf1b",
       "game": "monst",
@@ -477,10 +466,6 @@
       "url": "https://www.arknights.jp/news/5335",
       "deadlines": [
         {
-          "label": "「猟犬の糜汁」を集めることで、インサイダー専用コーデ「ホリデーHDm25」をはじめ、様々な報酬を入手できます！",
-          "end": "2026-12-23T18:59:00Z"
-        },
-        {
           "label": "2026年12月17日（木）16:00 ~ 2026年12月24日（木）3:59",
           "end": "2026-12-26T18:59:00Z"
         },
@@ -516,13 +501,7 @@
       "start": "2026-12-09T09:00:00Z",
       "end": "2026-12-31T03:59:00Z",
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/12/christmas2026_cp/",
-      "deadlines": [
-        {
-          "label": "",
-          "end": "2026-12-23T18:59:00Z"
-        }
-      ]
+      "url": "https://news.fate-go.jp/2026/12/christmas2026_cp/"
     },
     {
       "id": "fgo-3e7902fe40",
@@ -567,17 +546,6 @@
       "end": "2026-12-31T14:59:00Z",
       "image": "https://pad.gungho.jp/member/event/2610_pad_thanks/img/top.jpg",
       "url": "https://pad.gungho.jp/member/event/2610_pad_thanks/"
-    },
-    {
-      "id": "monst-ce8de7d1cf",
-      "game": "monst",
-      "title": "【2026年12月のガチャギフト】★6キャラ1体確定10連ガチャがフレンドに贈れる！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-30T19:00:00Z",
-      "end": "2026-12-31T18:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261130_1.html"
     },
     {
       "id": "pad-b255c8d76d",
@@ -635,10 +603,6 @@
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
       "url": "https://www.monster-strike.com/news/20261217_3.html",
       "deadlines": [
-        {
-          "label": "消費ポイントを気にせず「追憶の書庫」をプレイするチャンス！",
-          "end": "2026-12-23T14:59:00Z"
-        },
         {
           "label": "クエストサーチから参加したクエストであれば、全てのクエストが対象！",
           "end": "2026-12-25T18:59:00Z"
@@ -1092,17 +1056,6 @@
       "end": "2027-01-12T14:59:00Z",
       "image": "",
       "url": "https://granbluefantasy.com/ja/news/9822/"
-    },
-    {
-      "id": "monst-bd608cbc58",
-      "game": "monst",
-      "title": "モンストWebショップで「d払い」決済キャンペーン開催！オーブ50個等の交換回数もリセット！",
-      "cat": "shop",
-      "reward": false,
-      "start": "2026-12-11T01:00:00Z",
-      "end": "2027-01-12T14:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/web-shop/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261210_6.html"
     },
     {
       "id": "bluearchive-66e383765d",
