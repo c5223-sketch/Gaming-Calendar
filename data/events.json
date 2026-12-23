@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-22T23:08:49Z",
+  "updatedAt": "2026-12-23T06:02:15Z",
   "failed": [],
   "categories": [
     {
@@ -129,39 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "bluearchive-3a162a22c4",
-      "game": "bluearchive",
-      "title": "ピックアップ募集紹介：★3「シミコ(マジカル)」、★3「レイサ(マジカル)」、★3「スズミ(マ…",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-09T07:00:00Z",
-      "end": "2026-12-23T01:59:00Z",
-      "image": "",
-      "url": "https://bluearchive.jp/news/newsJump"
-    },
-    {
-      "id": "fgo-75833a2ee5",
-      "game": "fgo",
-      "title": "『「クリスマス2026」開幕直前 ジャンヌ･ダルク(アーチャー)ピックアップ召喚』！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-11T09:00:00Z",
-      "end": "2026-12-23T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/12/christmas2026_cp_pu2/"
-    },
-    {
-      "id": "fgo-e3841ab76a",
-      "game": "fgo",
-      "title": "『「クリスマス2026」開幕直前ピックアップ召喚』！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-09T09:00:00Z",
-      "end": "2026-12-23T03:59:00Z",
-      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
-      "url": "https://news.fate-go.jp/2026/12/christmas2026_cp_pu/"
-    },
     {
       "id": "arknights-7eadfc10ff",
       "game": "arknights",
@@ -379,6 +346,27 @@
       "url": "https://battlecats.club/news/game/20261214_christmas/"
     },
     {
+      "id": "umamusume-6bdde77f7b",
+      "game": "umamusume",
+      "title": "「クリスマスキャンペーン」開催！",
+      "cat": "campaign",
+      "reward": false,
+      "start": "2026-12-23T03:00:00Z",
+      "end": "2026-12-28T02:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3603/Thumbnail/banner_CP_20261211_002.png?c=20261222181536",
+      "url": "https://umamusume.jp/news/detail?id=3603",
+      "deadlines": [
+        {
+          "label": "",
+          "end": "2026-12-25T14:59:00Z"
+        },
+        {
+          "label": "",
+          "end": "2026-12-27T19:59:00Z"
+        }
+      ]
+    },
+    {
       "id": "pjsekai-gacha-4080",
       "game": "pjsekai",
       "title": "[FEEL Pure Harmony 開催記念]プレミアムプレゼントガチャ",
@@ -475,13 +463,7 @@
       "start": "2026-12-09T07:00:00Z",
       "end": "2026-12-30T01:59:00Z",
       "image": "",
-      "url": "https://bluearchive.jp/news/newsJump",
-      "deadlines": [
-        {
-          "label": "",
-          "end": "2026-12-23T01:59:00Z"
-        }
-      ]
+      "url": "https://bluearchive.jp/news/newsJump"
     },
     {
       "id": "arknights-0712662209",
@@ -536,10 +518,6 @@
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
       "url": "https://news.fate-go.jp/2026/12/christmas2026_cp/",
       "deadlines": [
-        {
-          "label": "",
-          "end": "2026-12-23T03:59:00Z"
-        },
         {
           "label": "",
           "end": "2026-12-23T18:59:00Z"
@@ -844,6 +822,17 @@
           "end": "2026-12-26T18:59:00Z"
         }
       ]
+    },
+    {
+      "id": "umamusume-527481418f",
+      "game": "umamusume",
+      "title": "「Cygames WebStore」にてCygames ID 2周年記念商品の販売開始！",
+      "cat": "shop",
+      "reward": false,
+      "start": "2026-12-23T03:00:00Z",
+      "end": "2027-01-06T19:59:00Z",
+      "image": "",
+      "url": "https://umamusume.jp/news/detail?id=3605"
     },
     {
       "id": "fgo-b652ba1d30",
@@ -1223,9 +1212,9 @@
       "url": ""
     },
     {
-      "id": "bluearchive-d38b7f19b2",
+      "id": "bluearchive-a860c50783",
       "game": "bluearchive",
-      "title": "【イベント】「ENGAGE! ～トリニティフォレストに隠された秘密～」紹介",
+      "title": "【イベント】「ENGAGE! ～トリニティ・フォレストに潜む謎～」紹介",
       "cat": "event",
       "reward": false,
       "start": "2026-12-23T07:00:00Z",
