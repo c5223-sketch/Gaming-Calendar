@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-24T22:56:31Z",
+  "updatedAt": "2026-12-25T06:01:41Z",
   "failed": [],
   "categories": [
     {
@@ -130,28 +130,6 @@
   ],
   "events": [
     {
-      "id": "nyanko-76998c7bf3",
-      "game": "nyanko",
-      "title": "『にゃんこ大戦争』14周年記念イベント第2弾開催！ 「ネコカン」1014個以上が必ず当たる「にゃんこスロットⅡ」再び登場！",
-      "cat": "campaign",
-      "reward": true,
-      "start": "2026-11-12T02:00:00Z",
-      "end": "2026-12-25T01:59:00Z",
-      "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261126_14th-event/"
-    },
-    {
-      "id": "nyanko-deeecba995",
-      "game": "nyanko",
-      "title": "『にゃんこ大戦争』14周年記念イベント第3弾開催！ 「ネコカン」1014個以上が必ず当たる「にゃんこスロットⅡ」ラストチャンス！",
-      "cat": "campaign",
-      "reward": true,
-      "start": "2026-11-12T02:00:00Z",
-      "end": "2026-12-25T01:59:00Z",
-      "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261210_14th-event/"
-    },
-    {
       "id": "pjsekai-event-230",
       "game": "pjsekai",
       "title": "25時、ナイトコードで。 Memories",
@@ -193,13 +171,7 @@
       "start": "2026-11-12T02:00:00Z",
       "end": "2026-12-25T14:59:00Z",
       "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261112_14th/",
-      "deadlines": [
-        {
-          "label": "14周年記念イベント開催期間",
-          "end": "2026-12-25T01:59:00Z"
-        }
-      ]
+      "url": "https://battlecats.club/news/game/20261112_14th/"
     },
     {
       "id": "nyanko-d56952d08e",
@@ -244,23 +216,6 @@
       "end": "2026-12-26T02:59:59Z",
       "image": "",
       "url": ""
-    },
-    {
-      "id": "monst-6ceceb8e99",
-      "game": "monst",
-      "title": "「覇者の塔」「覇者の塔シーズンズ」12/7 12時より期間限定で登場！ミッションクリアで「★6確定ガチャ」も！",
-      "cat": "endgame",
-      "reward": true,
-      "start": "2026-12-07T03:00:00Z",
-      "end": "2026-12-27T02:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261203_2.html",
-      "deadlines": [
-        {
-          "label": "適正モンスターを所持していない場合は、「お助けデッキ」を使用して挑戦可能！",
-          "end": "2026-12-25T02:59:00Z"
-        }
-      ]
     },
     {
       "id": "genshin-22044",
@@ -350,6 +305,17 @@
       "url": "https://granbluefantasy.com/ja/news/9792/"
     },
     {
+      "id": "monst-b1b7fa3506",
+      "game": "monst",
+      "title": "ガチャ「モンコレDX」12/26より開催！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-25T15:00:00Z",
+      "end": "2026-12-29T14:59:00Z",
+      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
+      "url": "https://www.monster-strike.com/news/20261225_1.html"
+    },
+    {
       "id": "pjsekai-gacha-4085",
       "game": "pjsekai",
       "title": "[鏡音リン]HAPPY ANNIVERSARY2026ガチャ",
@@ -405,6 +371,17 @@
       "url": "https://bluearchive.jp/news/newsJump"
     },
     {
+      "id": "pjsekai-event-231",
+      "game": "pjsekai",
+      "title": "バーチャル・シンガー Memories",
+      "cat": "event",
+      "reward": true,
+      "start": "2026-12-26T06:00:00Z",
+      "end": "2026-12-30T11:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
       "id": "arknights-0712662209",
       "game": "arknights",
       "title": "オムニバスストーリー「密林の腫瘍」",
@@ -441,6 +418,50 @@
           "end": "2026-12-29T02:59:00Z"
         }
       ]
+    },
+    {
+      "id": "pjsekai-gacha-4089",
+      "game": "pjsekai",
+      "title": "バーチャル・シンガー Memoriesガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-26T03:00:00Z",
+      "end": "2026-12-31T02:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
+      "id": "pjsekai-gacha-4090",
+      "game": "pjsekai",
+      "title": "[100回限定]バーチャル・シンガー Memories 育成応援プライズガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-26T03:00:00Z",
+      "end": "2026-12-31T02:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
+      "id": "pjsekai-gacha-4091",
+      "game": "pjsekai",
+      "title": "[初心者応援]バーチャル・シンガー Memories グローアップギフトガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-26T03:00:00Z",
+      "end": "2026-12-31T02:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
+      "id": "pjsekai-gacha-4093",
+      "game": "pjsekai",
+      "title": "行く年来る年スペシャルプライズガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-28T03:00:00Z",
+      "end": "2026-12-31T02:59:59Z",
+      "image": "",
+      "url": ""
     },
     {
       "id": "fgo-87324654f6",
@@ -485,6 +506,17 @@
       "end": "2026-12-31T14:59:00Z",
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
       "url": "https://news.fate-go.jp/2026/12/christmas2026_pu2/"
+    },
+    {
+      "id": "nyanko-d1dd50be38",
+      "game": "nyanko",
+      "title": "『にゃんこ大戦争』季節限定イベント「年末特別番組」開催！",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-25T02:00:00Z",
+      "end": "2026-12-31T14:59:00Z",
+      "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
+      "url": "https://battlecats.club/news/game/20261225_nenmatsu/"
     },
     {
       "id": "genshin-theater-202612",
@@ -1466,17 +1498,6 @@
       ]
     },
     {
-      "id": "monst-b8219fa8b3",
-      "game": "monst",
-      "title": "【みんなの銀行】期間限定 年末年始キャンペーンを12/17より開催！",
-      "cat": "campaign",
-      "reward": false,
-      "start": "2026-12-16T15:00:00Z",
-      "end": "2027-01-31T14:59:00Z",
-      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/web-shop/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261217_1.html"
-    },
-    {
       "id": "pad-380fe5686b",
       "game": "pad",
       "title": "「花嵐」称号チャレンジ開催！！",
@@ -1610,6 +1631,17 @@
       "reward": false,
       "start": "2026-12-21T03:00:00Z",
       "end": "2027-02-09T14:59:59Z",
+      "image": "",
+      "url": ""
+    },
+    {
+      "id": "pjsekai-gacha-4092",
+      "game": "pjsekai",
+      "title": "[バーチャル・シンガー]★4メンバー確定ガチャ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-26T03:00:00Z",
+      "end": "2027-02-14T14:59:59Z",
       "image": "",
       "url": ""
     },
