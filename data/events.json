@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-25T06:01:41Z",
+  "updatedAt": "2026-12-25T13:48:57Z",
   "failed": [],
   "categories": [
     {
@@ -129,17 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "pjsekai-event-230",
-      "game": "pjsekai",
-      "title": "25時、ナイトコードで。 Memories",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-12-21T06:00:00Z",
-      "end": "2026-12-25T11:59:59Z",
-      "image": "",
-      "url": ""
-    },
     {
       "id": "monst-45f4c2c45b",
       "game": "monst",
@@ -1307,6 +1296,17 @@
       "end": "2027-01-19T18:59:00Z",
       "image": "",
       "url": "https://bluearchive.jp/news/newsJump"
+    },
+    {
+      "id": "monst-2b9300f34f",
+      "game": "monst",
+      "title": "「破界の星墓」が12/27より期間限定で登場！",
+      "cat": "endgame",
+      "reward": true,
+      "start": "2026-12-27T03:00:00Z",
+      "end": "2027-01-21T02:59:00Z",
+      "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
+      "url": "https://www.monster-strike.com/news/20261225_2.html"
     },
     {
       "id": "umamusume-9a875f5118",
