@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T05:54:47Z",
+  "updatedAt": "2026-12-26T21:50:56Z",
   "failed": [],
   "categories": [
     {
@@ -300,10 +300,6 @@
       "image": "",
       "url": "https://www.arknights.jp/news/5335",
       "deadlines": [
-        {
-          "label": "2026年12月17日（木）16:00 ~ 2026年12月24日（木）3:59",
-          "end": "2026-12-26T18:59:00Z"
-        },
         {
           "label": "イベントスカウト券 × 2",
           "end": "2026-12-30T14:59:00Z"
@@ -642,13 +638,7 @@
       "start": "2026-12-17T07:00:00Z",
       "end": "2027-01-06T18:59:00Z",
       "image": "",
-      "url": "https://www.arknights.jp/news/5331",
-      "deadlines": [
-        {
-          "label": "以降に受取可能：家具「友情の黒板」、龍門幣 × 50,000、上級作戦記録 × 30",
-          "end": "2026-12-26T18:59:00Z"
-        }
-      ]
+      "url": "https://www.arknights.jp/news/5331"
     },
     {
       "id": "umamusume-527481418f",
