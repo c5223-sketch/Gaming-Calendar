@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T13:19:31Z",
+  "updatedAt": "2026-12-27T22:17:00Z",
   "failed": [],
   "categories": [
     {
@@ -130,17 +130,6 @@
   ],
   "events": [
     {
-      "id": "genshin-22044",
-      "game": "genshin",
-      "title": "イベント「相違探求の理」：まちがい探しチャレンジ",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-16T04:00:00Z",
-      "end": "2026-12-27T19:59:59Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/ad27e8033aef25c68ee2e6d32128867e_9004325034858827520_transformed.jpg",
-      "url": ""
-    },
-    {
       "id": "nyanko-648644e8f7",
       "game": "nyanko",
       "title": "『にゃんこ大戦争』期間限定イベント「働くニャンタクロース！」開催！",
@@ -160,13 +149,7 @@
       "start": "2026-12-23T03:00:00Z",
       "end": "2026-12-28T02:59:00Z",
       "image": "https://prd-info-umamusume.akamaized.net/announce/3603/Thumbnail/banner_CP_20261211_002.png?c=20261222181536",
-      "url": "https://umamusume.jp/news/detail?id=3603",
-      "deadlines": [
-        {
-          "label": "",
-          "end": "2026-12-27T19:59:00Z"
-        }
-      ]
+      "url": "https://umamusume.jp/news/detail?id=3603"
     },
     {
       "id": "pjsekai-gacha-4080",
@@ -977,10 +960,6 @@
       "url": "https://www.monster-strike.com/news/20261217_5.html",
       "deadlines": [
         {
-          "label": "豪華賞品が毎日当たるチャンス！",
-          "end": "2026-12-27T18:59:00Z"
-        },
-        {
           "label": "さらに、獣神竜やオクケンチー等のアイテムもゲットできる！",
           "end": "2026-12-29T14:59:00Z"
         },
@@ -1444,10 +1423,6 @@
       "image": "",
       "url": "https://granbluefantasy.com/ja/news/9806/",
       "deadlines": [
-        {
-          "label": "",
-          "end": "2026-12-27T19:59:00Z"
-        },
         {
           "label": "",
           "end": "2027-01-03T19:59:00Z"
