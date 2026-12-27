@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T05:47:31Z",
+  "updatedAt": "2026-12-27T13:19:31Z",
   "failed": [],
   "categories": [
     {
@@ -189,17 +189,6 @@
       "end": "2026-12-28T11:00:00Z",
       "image": "",
       "url": "https://pokemongo.com/ja/news/winter-holiday-2026"
-    },
-    {
-      "id": "granblue-46527ffe6f",
-      "game": "granblue",
-      "title": "これからの『グランブルーファンタジー』2026年12月号",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-12-07T08:00:00Z",
-      "end": "2026-12-29T09:59:00Z",
-      "image": "",
-      "url": "https://granbluefantasy.com/ja/news/9792/"
     },
     {
       "id": "monst-b1b7fa3506",
