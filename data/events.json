@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-26T21:50:56Z",
+  "updatedAt": "2026-12-27T05:47:31Z",
   "failed": [],
   "categories": [
     {
@@ -466,10 +466,6 @@
       "url": "https://www.monster-strike.com/news/20261217_2.html",
       "deadlines": [
         {
-          "label": "チャレンジ内容",
-          "end": "2026-12-27T02:59:00Z"
-        },
-        {
           "label": "ログインスタンプ開催期間",
           "end": "2026-12-28T18:59:00Z"
         }
@@ -874,6 +870,17 @@
       "end": "2027-01-11T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/fa2585ec8a917ba4da34626e32d4a15d_2815918388258194534.jpg",
       "url": ""
+    },
+    {
+      "id": "umamusume-206d609923",
+      "game": "umamusume",
+      "title": "ストーリーイベント「限界突破∞ ニューイヤーへ辿り着け」開催決定！",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-28T03:00:00Z",
+      "end": "2027-01-12T02:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3634/Thumbnail/banner_EV_20261227_011.png?c=20261224191853",
+      "url": "https://umamusume.jp/news/detail?id=3634"
     },
     {
       "id": "umamusume-94b91c23e3",
@@ -1346,13 +1353,7 @@
       "start": "2026-12-26T10:00:00Z",
       "end": "2027-01-26T14:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261217_6.html",
-      "deadlines": [
-        {
-          "label": "「M4 FIGHT CLUB vs 黎絶アンビリデ」のライブ配信も実施！",
-          "end": "2026-12-27T02:59:00Z"
-        }
-      ]
+      "url": "https://www.monster-strike.com/news/20261217_6.html"
     },
     {
       "id": "genshin-20661",
