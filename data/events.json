@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-27T22:17:00Z",
+  "updatedAt": "2026-12-28T06:37:45Z",
   "failed": [],
   "categories": [
     {
@@ -130,39 +130,6 @@
   ],
   "events": [
     {
-      "id": "nyanko-648644e8f7",
-      "game": "nyanko",
-      "title": "『にゃんこ大戦争』期間限定イベント「働くニャンタクロース！」開催！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-14T02:00:00Z",
-      "end": "2026-12-28T01:59:00Z",
-      "image": "https://battlecatsclub-portal-prd.battlecats.club/wp-content/uploads/2026/09/PC表示用.png",
-      "url": "https://battlecats.club/news/game/20261214_christmas/"
-    },
-    {
-      "id": "umamusume-6bdde77f7b",
-      "game": "umamusume",
-      "title": "「クリスマスキャンペーン」開催！",
-      "cat": "campaign",
-      "reward": false,
-      "start": "2026-12-23T03:00:00Z",
-      "end": "2026-12-28T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3603/Thumbnail/banner_CP_20261211_002.png?c=20261222181536",
-      "url": "https://umamusume.jp/news/detail?id=3603"
-    },
-    {
-      "id": "pjsekai-gacha-4080",
-      "game": "pjsekai",
-      "title": "[FEEL Pure Harmony 開催記念]プレミアムプレゼントガチャ",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-19T03:00:00Z",
-      "end": "2026-12-28T02:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
       "id": "pokemongo-9ee4745bb2",
       "game": "pokemongo",
       "title": "『Pokémon GO』の「ウィンターイベント」で、冬らしい出会いを楽しもう",
@@ -277,6 +244,17 @@
           "end": "2026-12-30T14:59:00Z"
         }
       ]
+    },
+    {
+      "id": "granblue-3d3d7b2cc1",
+      "game": "granblue",
+      "title": "グランデフェス開催＆新キャラクター「マプラ」(リミテッドシリーズ)「ノヅチ」紹介のお知らせ",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2026-12-28T03:00:00Z",
+      "end": "2026-12-31T02:59:00Z",
+      "image": "",
+      "url": "https://granbluefantasy.com/ja/news/9823/"
     },
     {
       "id": "monst-01268d3c10",
@@ -477,6 +455,17 @@
       "url": ""
     },
     {
+      "id": "granblue-0f688681e0",
+      "game": "granblue",
+      "title": "「年末年始限定！グラブルスペシャル年越しセット」販売のお知らせ",
+      "cat": "shop",
+      "reward": false,
+      "start": "2026-12-28T03:00:00Z",
+      "end": "2027-01-04T09:59:00Z",
+      "image": "",
+      "url": "https://granbluefantasy.com/ja/news/9832/"
+    },
+    {
       "id": "pokemongo-73db74eb3f",
       "game": "pokemongo",
       "title": "『Pokémon GO』のお正月イベントで2027年の始まりをお祝いしよう",
@@ -609,15 +598,15 @@
       "url": "https://www.arknights.jp/news/5331"
     },
     {
-      "id": "umamusume-527481418f",
+      "id": "umamusume-9551de17af",
       "game": "umamusume",
-      "title": "「Cygames WebStore」にてCygames ID 2周年記念商品の販売開始！",
-      "cat": "shop",
+      "title": "ガチャ最大100回分無料！「1日1回10連ガチャ無料キャンペーン」開催！",
+      "cat": "gacha",
       "reward": false,
-      "start": "2026-12-23T03:00:00Z",
+      "start": "2026-12-28T03:00:00Z",
       "end": "2027-01-06T19:59:00Z",
-      "image": "",
-      "url": "https://umamusume.jp/news/detail?id=3605"
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3616/Thumbnail/banner_CP_20261228_07.png?c=20261225143842",
+      "url": "https://umamusume.jp/news/detail?id=3616"
     },
     {
       "id": "fgo-b652ba1d30",
@@ -855,43 +844,15 @@
       "url": "https://umamusume.jp/news/detail?id=3634"
     },
     {
-      "id": "umamusume-94b91c23e3",
+      "id": "umamusume-e8f4045e1a",
       "game": "umamusume",
       "title": "育成ウマ娘&サポートカード新登場！ピックアップガチャ開催！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-11-30T03:00:00Z",
+      "start": "2026-12-28T03:00:00Z",
       "end": "2027-01-12T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3567/Thumbnail/announce_banner_3486.png?c=20261222181229",
-      "url": "https://umamusume.jp/news/detail?id=3567"
-    },
-    {
-      "id": "umamusume-f6b023fa6c",
-      "game": "umamusume",
-      "title": "★3確定クリスマスガチャ開催！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-11-30T03:00:00Z",
-      "end": "2027-01-12T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3562/Thumbnail/gacha_banner_50253.png?c=20261222181438",
-      "url": "https://umamusume.jp/news/detail?id=3562"
-    },
-    {
-      "id": "umamusume-f9fc6d456d",
-      "game": "umamusume",
-      "title": "秋のGⅠキャンペーン第3弾 開催！",
-      "cat": "campaign",
-      "reward": true,
-      "start": "2026-11-30T03:00:00Z",
-      "end": "2027-01-12T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3570/Thumbnail/banner_CP_20261130_001.png?c=20261222180325",
-      "url": "https://umamusume.jp/news/detail?id=3570",
-      "deadlines": [
-        {
-          "label": "【阪神ジュベナイルフィリーズ応援の期間限定ミッション】",
-          "end": "2027-01-11T19:59:00Z"
-        }
-      ]
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3628/Thumbnail/announce_banner_3498.png?c=20261225144002",
+      "url": "https://umamusume.jp/news/detail?id=3628"
     },
     {
       "id": "zzz-266",
@@ -1087,6 +1048,34 @@
       "url": ""
     },
     {
+      "id": "genshin-22052",
+      "game": "genshin",
+      "title": "「ワクワクあったか冬めぐり」任務をクリアして冬の限定報酬を開放",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-28T04:00:00Z",
+      "end": "2027-01-14T19:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/2b18ef7ad3f3413d9e3fe7382ae525e6_6190373396166685317_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "umamusume-c632014912",
+      "game": "umamusume",
+      "title": "ストーリーイベント「限界突破∞ ニューイヤーへ辿り着け」開催！",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-28T03:00:00Z",
+      "end": "2027-01-15T02:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3635/Thumbnail/banner_EV_20261228_011.png?c=20261224192125",
+      "url": "https://umamusume.jp/news/detail?id=3635",
+      "deadlines": [
+        {
+          "label": "12/28 12:00から、ストーリーイベント「限界突破∞ ニューイヤーへ辿り着け」を開催中です！",
+          "end": "2027-01-12T02:59:00Z"
+        }
+      ]
+    },
+    {
       "id": "fgo-d42aa11e3a",
       "game": "fgo",
       "title": "『アニプレックス オンライン』聖晶石増量キャンペーン！",
@@ -1183,23 +1172,6 @@
       "end": "2027-01-21T02:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
       "url": "https://www.monster-strike.com/news/20261225_2.html"
-    },
-    {
-      "id": "umamusume-9a875f5118",
-      "game": "umamusume",
-      "title": "トゥインクルコレクション プリティーダービーガチャとSSR確定パワーガチャ開催！",
-      "cat": "gacha",
-      "reward": false,
-      "start": "2026-12-01T03:00:00Z",
-      "end": "2027-01-21T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3569/Thumbnail/announce_banner_3488.png?c=20261222181333",
-      "url": "https://umamusume.jp/news/detail?id=3569",
-      "deadlines": [
-        {
-          "label": "SSR確定パワーガチャ",
-          "end": "2027-01-12T02:59:00Z"
-        }
-      ]
     },
     {
       "id": "arknights-2b1a7e1193",
@@ -1490,6 +1462,17 @@
       "url": ""
     },
     {
+      "id": "umamusume-7529fbc085",
+      "game": "umamusume",
+      "title": "『10回引く!』の10回目には、SSRサポートカードが確定で出現します！",
+      "cat": "event",
+      "reward": true,
+      "start": "2027-01-04T03:00:00Z",
+      "end": "2027-02-01T02:59:00Z",
+      "image": "",
+      "url": "https://umamusume.jp/news/detail?id=3632"
+    },
+    {
       "id": "pjsekai-gacha-4084",
       "game": "pjsekai",
       "title": "[25時、ナイトコードで。]★4メンバー確定ガチャ",
@@ -1521,6 +1504,70 @@
       "end": "2027-02-17T02:59:00Z",
       "image": "",
       "url": "https://umamusume.jp/news/detail?id=3607"
+    },
+    {
+      "id": "umamusume-fa67b0ab74",
+      "game": "umamusume",
+      "title": "「Cygames WebStore」にてゆく年くる年キャンペーン商品の販売開始！",
+      "cat": "shop",
+      "reward": false,
+      "start": "2026-12-28T03:00:00Z",
+      "end": "2027-02-27T19:59:00Z",
+      "image": "",
+      "url": "https://umamusume.jp/news/detail?id=3623"
+    },
+    {
+      "id": "umamusume-e87a09043b",
+      "game": "umamusume",
+      "title": "「ゆく年くる年キャンペーン第1弾」開催！",
+      "cat": "campaign",
+      "reward": true,
+      "start": "2026-12-28T03:00:00Z",
+      "end": "2027-02-28T02:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3615/Thumbnail/banner_CP_20261228_06.png?c=20261225143916",
+      "url": "https://umamusume.jp/news/detail?id=3615",
+      "deadlines": [
+        {
+          "label": "",
+          "end": "2026-12-31T19:59:00Z"
+        },
+        {
+          "label": "ピックアップ サポートカードガチャ",
+          "end": "2027-01-06T19:59:00Z"
+        },
+        {
+          "label": "この機会に、フレンドのウマ娘をレンタルして育成を進めてみましょう！",
+          "end": "2027-01-11T19:59:00Z"
+        },
+        {
+          "label": "開催期間中は、シニア級1月前半で発生する育成イベント「福引チャンス！」にて、温泉旅行券が当選しやすくなります！",
+          "end": "2027-01-12T02:59:00Z"
+        },
+        {
+          "label": "アーモンドアイ リバイバルピックアップ プリティーダービーガチャ",
+          "end": "2027-01-21T02:59:00Z"
+        },
+        {
+          "label": "",
+          "end": "2027-01-28T19:59:00Z"
+        },
+        {
+          "label": "SSR確定未年ガチャ",
+          "end": "2027-01-29T02:59:00Z"
+        },
+        {
+          "label": "開催期間中は、育成開始時に消費するTPが1/3になります！",
+          "end": "2027-02-13T19:59:00Z"
+        },
+        {
+          "label": "",
+          "end": "2027-02-14T02:59:00Z"
+        },
+        {
+          "label": "ゆく年くる年キャンペーン 4回限定 ジュエル 1500個",
+          "end": "2027-02-27T19:59:00Z"
+        }
+      ]
     }
   ]
 }
