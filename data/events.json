@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T06:30:56Z",
+  "updatedAt": "2026-12-30T19:33:34Z",
   "failed": [],
   "categories": [
     {
@@ -129,34 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "pjsekai-event-231",
-      "game": "pjsekai",
-      "title": "バーチャル・シンガー Memories",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-12-26T06:00:00Z",
-      "end": "2026-12-30T11:59:59Z",
-      "image": "",
-      "url": ""
-    },
-    {
-      "id": "arknights-0712662209",
-      "game": "arknights",
-      "title": "オムニバスストーリー「密林の腫瘍」",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-12-17T07:00:00Z",
-      "end": "2026-12-30T18:59:00Z",
-      "image": "",
-      "url": "https://www.arknights.jp/news/5335",
-      "deadlines": [
-        {
-          "label": "イベントスカウト券 × 2",
-          "end": "2026-12-30T14:59:00Z"
-        }
-      ]
-    },
     {
       "id": "granblue-3d3d7b2cc1",
       "game": "granblue",
@@ -304,13 +276,7 @@
       "start": "2026-12-17T15:00:00Z",
       "end": "2027-01-02T02:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
-      "url": "https://www.monster-strike.com/news/20261217_3.html",
-      "deadlines": [
-        {
-          "label": "タイムシフトの方法はトラベルベル、オーブ、CM視聴のいずれも対象！",
-          "end": "2026-12-30T18:59:00Z"
-        }
-      ]
+      "url": "https://www.monster-strike.com/news/20261217_3.html"
     },
     {
       "id": "monst-22136be6b2",
@@ -928,7 +894,7 @@
       "title": "「プレゼントお届け中」イベント詳細",
       "cat": "campaign",
       "reward": true,
-      "start": "2026-12-29T21:15:00Z",
+      "start": "2026-12-30T04:15:00Z",
       "end": "2027-01-11T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/30/d35d78b243fe67f8281be92a49100112_3177847106756184263_transformed.jpg",
       "url": ""
@@ -939,7 +905,7 @@
       "title": "「パシャリ！特ダネ最前線！」イベント詳細",
       "cat": "event",
       "reward": true,
-      "start": "2026-12-29T21:30:00Z",
+      "start": "2026-12-30T04:30:00Z",
       "end": "2027-01-11T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/30/fc56ca45a8dbba8feba69ff2dd06a7c6_5311823287332983193_transformed.jpg",
       "url": ""
@@ -1692,17 +1658,6 @@
       "end": "2027-02-14T14:59:59Z",
       "image": "",
       "url": ""
-    },
-    {
-      "id": "umamusume-bad3ff51f0",
-      "game": "umamusume",
-      "title": "デイリーレジェンドレースチケット×16",
-      "cat": "event",
-      "reward": true,
-      "start": "2026-12-23T03:00:00Z",
-      "end": "2027-02-17T02:59:00Z",
-      "image": "",
-      "url": "https://umamusume.jp/news/detail?id=3607"
     },
     {
       "id": "umamusume-fa67b0ab74",
