@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T06:56:54Z",
+  "updatedAt": "2027-01-01T19:53:07Z",
   "failed": [],
   "categories": [
     {
@@ -278,7 +278,7 @@
       "title": "イベント祈願「極夜の明ける時」：「蘇る霜冠・アナスターシャ（氷）」確率UP！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
+      "start": "2026-12-13T15:00:00Z",
       "end": "2027-01-05T09:59:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/67b8121d39e6cdd2b167aa27bee77fa6_7995634446092695233_transformed.jpg",
       "url": ""
@@ -289,7 +289,7 @@
       "title": "イベント祈願「星に仕える者」：「スネージナヤパレスに侍る影・ダニカ（雷）」確率UP！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
+      "start": "2026-12-13T15:00:00Z",
       "end": "2027-01-05T09:59:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/00961079e288a4be89a160b6f24d1cfd_6950274119827598555_transformed.jpg",
       "url": ""
@@ -300,7 +300,7 @@
       "title": "イベント祈願「神鋳賦形」：「弓・白銀の夜明け」「両手剣・春の水」確率UP！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
+      "start": "2026-12-13T15:00:00Z",
       "end": "2027-01-05T09:59:00Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/09/f172714f3cd121272678bf081d6bca82_7524245429614594672_transformed.jpg",
       "url": ""
@@ -925,6 +925,17 @@
       "url": ""
     },
     {
+      "id": "genshin-22034",
+      "game": "genshin",
+      "title": "「原神-テイワットメモリアル-」が公開！一緒にテイワットの思い出を振り返ってみましょう。",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-03T23:30:00Z",
+      "end": "2027-01-14T02:59:59Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/9a0a0d890a515a60ca9e4e07010e83c0_1454560756037255484_transformed.jpg",
+      "url": ""
+    },
+    {
       "id": "pjsekai-gacha-4071",
       "game": "pjsekai",
       "title": "[Leo/need]★4メンバー確定ガチャ",
@@ -933,17 +944,6 @@
       "start": "2026-11-25T03:00:00Z",
       "end": "2027-01-14T14:59:59Z",
       "image": "",
-      "url": ""
-    },
-    {
-      "id": "genshin-22034",
-      "game": "genshin",
-      "title": "「原神-テイワットメモリアル-」が公開！一緒にテイワットの思い出を振り返ってみましょう。",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-04T12:30:00Z",
-      "end": "2027-01-14T15:59:59Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/11/30/9a0a0d890a515a60ca9e4e07010e83c0_1454560756037255484_transformed.jpg",
       "url": ""
     },
     {
@@ -957,10 +957,6 @@
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
       "url": "https://www.monster-strike.com/news/20261228_4.html",
       "deadlines": [
-        {
-          "label": "アニメ1話・2話をプレミア公開にて先行配信！",
-          "end": "2027-01-01T14:59:00Z"
-        },
         {
           "label": "デイリーミッション開催期間",
           "end": "2027-01-11T18:59:00Z"
@@ -1109,7 +1105,7 @@
       "title": "「七聖召喚」熱闘モード：オートメーション対局",
       "cat": "event",
       "reward": false,
-      "start": "2026-12-31T04:00:00Z",
+      "start": "2026-12-30T15:00:00Z",
       "end": "2027-01-17T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2025/10/10/00f9c546b8745d656411c73eca7bd890_2486325472653923327_transformed.jpg",
       "url": ""
@@ -1120,7 +1116,7 @@
       "title": "イベント「風の歌と花の名」：限定武器「両手剣・炎烈獅牙」を獲得可能",
       "cat": "event",
       "reward": true,
-      "start": "2026-12-29T04:00:00Z",
+      "start": "2026-12-28T15:00:00Z",
       "end": "2027-01-17T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/f45c6f36fb3b63f9850bedc9395bbe6a_3362781560322585542_transformed.jpg",
       "url": ""
@@ -1214,7 +1210,7 @@
       "title": "イベント「恵贈紀行」",
       "cat": "shop",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
+      "start": "2026-12-13T15:00:00Z",
       "end": "2027-01-24T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/0b9eb576ada5be9dbb83dd06757dfdbf_3123952596842590196_transformed.jpg",
       "url": ""
@@ -1225,7 +1221,7 @@
       "title": "「幻境奥秘・盤上の駆け引き」新作おしゃれアイテムが登場",
       "cat": "shop",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
+      "start": "2026-12-13T15:00:00Z",
       "end": "2027-01-24T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/ebc028d172c8c245893013939a628742_6889305530410057723_transformed.jpg",
       "url": ""
@@ -1236,7 +1232,7 @@
       "title": "「幻境奥秘・雲間の光と流れる霞」おしゃれアイテムが登場",
       "cat": "shop",
       "reward": false,
-      "start": "2026-12-14T04:00:00Z",
+      "start": "2026-12-13T15:00:00Z",
       "end": "2027-01-24T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/d73d2efc33458aab33a478feb1be93c2_2443805999443363410_transformed.jpg",
       "url": ""
@@ -1275,7 +1271,7 @@
       "title": "イベント「幽境の激戦」：乱れた地脈に挑戦",
       "cat": "endgame",
       "reward": true,
-      "start": "2026-12-21T04:00:00Z",
+      "start": "2026-12-20T15:00:00Z",
       "end": "2027-01-25T19:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2025/10/23/6eee243f86d303c0978d5da20a526839_4347947823368352253_transformed.jpg",
       "url": ""
@@ -1286,7 +1282,7 @@
       "title": "期間中に魔神任務「彼女が愛する世界」をクリアすると、追加で原石、キャラクター突破素材などの報酬を獲得可能",
       "cat": "event",
       "reward": true,
-      "start": "2026-12-14T04:00:00Z",
+      "start": "2026-12-13T15:00:00Z",
       "end": "2027-01-26T06:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/e1b04977880e3f0a0ccb232e48d96eab_5132506004536732636_transformed.jpg",
       "url": ""
@@ -1297,7 +1293,7 @@
       "title": "イベント祈願「北風の凱旋歌」：「北風騎士・ファルカ（風）」確率UP！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-12-31T08:00:00Z",
+      "start": "2026-12-30T19:00:00Z",
       "end": "2027-01-26T06:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/8122b3496bf8b74f02ef9c4778c66b56_7977930441183531655_transformed.jpg",
       "url": ""
@@ -1308,7 +1304,7 @@
       "title": "イベント祈願「さざめく熾天の黙想曲」：「心に宿る静寂と喧騒・ニコ（炎）」確率UP！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-12-31T08:00:00Z",
+      "start": "2026-12-30T19:00:00Z",
       "end": "2027-01-26T06:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/79d31e07128fa01b2f29cf2f157e573f_8702167519779231155_transformed.jpg",
       "url": ""
@@ -1319,9 +1315,53 @@
       "title": "イベント祈願「神鋳賦形」：「法器・塵と光の七つの誓約」「両手剣・狼の武勲詩」確率UP！",
       "cat": "gacha",
       "reward": false,
-      "start": "2026-12-31T08:00:00Z",
+      "start": "2026-12-30T19:00:00Z",
       "end": "2027-01-26T06:59:59Z",
       "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/22/b337b1accf277f25c102b1fa0505e734_7344424084823949479_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-20661",
+      "game": "genshin",
+      "title": "「七聖召喚」鋳境の研鑽：巧妙なる思考の戦い",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-13T15:00:00Z",
+      "end": "2027-01-26T10:00:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/970dc4e9906fd1639d7228d8e911506e_8960508004541496913.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-22040",
+      "game": "genshin",
+      "title": "世界任務「宮廷メイドの心得」",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-13T15:00:00Z",
+      "end": "2027-01-26T10:00:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/61783f2fb67c774c272fc5689c2d2fcc_4594339834114117119_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-22053",
+      "game": "genshin",
+      "title": "「美しき褒賞・颯爽」に参加して、選べるおしゃれセット「アイスエッジ」を獲得しよう",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-13T15:00:00Z",
+      "end": "2027-01-26T10:00:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/9000cd83514f581d1ea34343c769c559_150573745815162585_transformed.jpg",
+      "url": ""
+    },
+    {
+      "id": "genshin-22055",
+      "game": "genshin",
+      "title": "「棋戯シーズン」の開放について",
+      "cat": "event",
+      "reward": false,
+      "start": "2026-12-13T15:00:00Z",
+      "end": "2027-01-26T10:00:00Z",
+      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/25830b59767d225919f5e2f061036dde_4318303513934696076_transformed.jpg",
       "url": ""
     },
     {
@@ -1334,50 +1374,6 @@
       "end": "2027-01-26T14:59:00Z",
       "image": "https://www.monster-strike.com/assets/news/img/ogp/game_news/ogp.png",
       "url": "https://www.monster-strike.com/news/20261217_6.html"
-    },
-    {
-      "id": "genshin-20661",
-      "game": "genshin",
-      "title": "「七聖召喚」鋳境の研鑽：巧妙なる思考の戦い",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-14T04:00:00Z",
-      "end": "2027-01-26T23:00:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2024/08/15/970dc4e9906fd1639d7228d8e911506e_8960508004541496913.jpg",
-      "url": ""
-    },
-    {
-      "id": "genshin-22040",
-      "game": "genshin",
-      "title": "世界任務「宮廷メイドの心得」",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-14T04:00:00Z",
-      "end": "2027-01-26T23:00:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/03/61783f2fb67c774c272fc5689c2d2fcc_4594339834114117119_transformed.jpg",
-      "url": ""
-    },
-    {
-      "id": "genshin-22053",
-      "game": "genshin",
-      "title": "「美しき褒賞・颯爽」に参加して、選べるおしゃれセット「アイスエッジ」を獲得しよう",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-14T04:00:00Z",
-      "end": "2027-01-26T23:00:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/04/9000cd83514f581d1ea34343c769c559_150573745815162585_transformed.jpg",
-      "url": ""
-    },
-    {
-      "id": "genshin-22055",
-      "game": "genshin",
-      "title": "「棋戯シーズン」の開放について",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-14T04:00:00Z",
-      "end": "2027-01-26T23:00:00Z",
-      "image": "https://sdk.hoyoverse.com/upload/ann/2026/12/02/25830b59767d225919f5e2f061036dde_4318303513934696076_transformed.jpg",
-      "url": ""
     },
     {
       "id": "fgo-0975ecd232",
@@ -1613,6 +1609,23 @@
         {
           "label": "【「冠位戴冠戦：Saber」&「冠位戴冠戦：Archer」&「冠位戴冠戦：Lancer」ストーム･ポッド消費0！キャンペーン】",
           "end": "2027-01-27T03:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "fgo-0c3bae85de",
+      "game": "fgo",
+      "title": "アズライールの廟に新たな「地獄の試練」を開放！(2027年1月クエスト)",
+      "cat": "event",
+      "reward": false,
+      "start": "2027-01-01T09:00:00Z",
+      "end": "2027-02-08T08:59:00Z",
+      "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
+      "url": "https://news.fate-go.jp/2027/01/hellish_ordeal/",
+      "deadlines": [
+        {
+          "label": "",
+          "end": "2027-02-01T08:59:00Z"
         }
       ]
     },
