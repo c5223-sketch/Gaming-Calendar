@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-31T19:52:12Z",
+  "updatedAt": "2027-01-01T06:56:54Z",
   "failed": [],
   "categories": [
     {
@@ -129,17 +129,6 @@
     }
   ],
   "events": [
-    {
-      "id": "genshin-theater-202612",
-      "game": "genshin",
-      "title": "幻想シアター（今期の報酬）",
-      "cat": "endgame",
-      "reward": true,
-      "start": "2026-11-30T20:00:00Z",
-      "end": "2026-12-31T20:00:00Z",
-      "image": "",
-      "url": ""
-    },
     {
       "id": "monst-000ae21f10",
       "game": "monst",
@@ -745,17 +734,6 @@
       "url": ""
     },
     {
-      "id": "umamusume-206d609923",
-      "game": "umamusume",
-      "title": "ストーリーイベント「限界突破∞ ニューイヤーへ辿り着け」開催決定！",
-      "cat": "event",
-      "reward": false,
-      "start": "2026-12-28T03:00:00Z",
-      "end": "2027-01-12T02:59:00Z",
-      "image": "https://prd-info-umamusume.akamaized.net/announce/3634/Thumbnail/banner_EV_20261227_011.png?c=20261224191853",
-      "url": "https://umamusume.jp/news/detail?id=3634"
-    },
-    {
       "id": "umamusume-e8f4045e1a",
       "game": "umamusume",
       "title": "育成ウマ娘&サポートカード新登場！ピックアップガチャ開催！",
@@ -1192,6 +1170,17 @@
       "url": "https://www.monster-strike.com/news/20261225_2.html"
     },
     {
+      "id": "umamusume-218c46d924",
+      "game": "umamusume",
+      "title": "リバイバルピックアップ プリティーダービーガチャ開催！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2027-01-01T03:00:00Z",
+      "end": "2027-01-21T02:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3630/Thumbnail/announce_banner_3502.png?c=20261224184911",
+      "url": "https://umamusume.jp/news/detail?id=3630"
+    },
+    {
       "id": "pjsekai-gacha-4105",
       "game": "pjsekai",
       "title": "[25時、ナイトコードで。]ワールドクラウンイベントサポートガチャ",
@@ -1268,17 +1257,6 @@
           "end": "2027-01-10T04:00:00Z"
         }
       ]
-    },
-    {
-      "id": "umamusume-acb843e331",
-      "game": "umamusume",
-      "title": "トレーニングパス更新！",
-      "cat": "shop",
-      "reward": false,
-      "start": "2026-12-24T03:00:00Z",
-      "end": "2027-01-25T02:59:00Z",
-      "image": "",
-      "url": "https://umamusume.jp/news/detail?id=3610"
     },
     {
       "id": "pokemongo-3ed460b421",
@@ -1411,6 +1389,17 @@
       "end": "2027-01-27T03:59:00Z",
       "image": "https://www.fate-go.jp/images/fate_ogp_3500.png",
       "url": "https://news.fate-go.jp/2027/01/re_mahoyo_after_night/"
+    },
+    {
+      "id": "umamusume-e903649ed0",
+      "game": "umamusume",
+      "title": "「★3確定」「SSR確定」未年ガチャ開催！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2027-01-01T03:00:00Z",
+      "end": "2027-01-29T02:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3631/Thumbnail/announce_banner_5261.png?c=20261224185107",
+      "url": "https://umamusume.jp/news/detail?id=3631"
     },
     {
       "id": "umamusume-9207a7b06c",
@@ -1574,6 +1563,17 @@
       "url": ""
     },
     {
+      "id": "genshin-theater-202701",
+      "game": "genshin",
+      "title": "幻想シアター（今期の報酬）",
+      "cat": "endgame",
+      "reward": true,
+      "start": "2026-12-31T20:00:00Z",
+      "end": "2027-01-31T20:00:00Z",
+      "image": "",
+      "url": ""
+    },
+    {
       "id": "starrail-1495",
       "game": "starrail",
       "title": "開拓クエスト「フィルムから来た旅人」について",
@@ -1650,6 +1650,17 @@
       "url": "https://umamusume.jp/news/detail?id=3623"
     },
     {
+      "id": "umamusume-6e597e7cca",
+      "game": "umamusume",
+      "title": "リリース時期別「★3確定」「SSR確定」2027年新春ガチャ開催！",
+      "cat": "gacha",
+      "reward": false,
+      "start": "2027-01-01T03:00:00Z",
+      "end": "2027-02-28T02:59:00Z",
+      "image": "https://prd-info-umamusume.akamaized.net/announce/3640/Thumbnail/announce_banner_5257.png?c=20261225110401",
+      "url": "https://umamusume.jp/news/detail?id=3640"
+    },
+    {
       "id": "umamusume-e87a09043b",
       "game": "umamusume",
       "title": "「ゆく年くる年キャンペーン第1弾」開催！",
@@ -1660,10 +1671,6 @@
       "image": "https://prd-info-umamusume.akamaized.net/announce/3615/Thumbnail/banner_CP_20261228_06.png?c=20261225143916",
       "url": "https://umamusume.jp/news/detail?id=3615",
       "deadlines": [
-        {
-          "label": "",
-          "end": "2026-12-31T19:59:00Z"
-        },
         {
           "label": "ピックアップ サポートカードガチャ",
           "end": "2027-01-06T19:59:00Z"
@@ -1798,6 +1805,23 @@
         {
           "label": "初出現に合わせて、「M4 RAID BATTLE -滅絶- vs カタルシス」のライブ配信を実施！",
           "end": "2027-01-03T02:59:00Z"
+        }
+      ]
+    },
+    {
+      "id": "granblue-face914689",
+      "game": "granblue",
+      "title": "これからの『グランブルーファンタジー』2027年1月号",
+      "cat": "event",
+      "reward": false,
+      "start": "2027-02-01T03:00:00Z",
+      "end": "2027-03-15T05:59:00Z",
+      "image": "",
+      "url": "https://granbluefantasy.com/ja/news/9807/",
+      "deadlines": [
+        {
+          "label": "バレンタインキャンペーン",
+          "end": "2027-02-15T05:59:00Z"
         }
       ]
     }
